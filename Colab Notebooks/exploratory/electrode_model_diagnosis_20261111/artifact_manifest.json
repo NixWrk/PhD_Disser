@@ -1,0 +1,334 @@
+{
+  "files": [
+    {
+      "path": "apparent_values.csv",
+      "bytes": 9714,
+      "sha256": "8381d07c56b609d023d61727554b7fa344fe021a5207c6cbb944ffcd258058fb"
+    },
+    {
+      "path": "bmstu_georg_apparent.png",
+      "bytes": 175155,
+      "sha256": "0ec02537a47daf72aeec8f21a9488733cb088765a3bcade947afce3801a5fb03"
+    },
+    {
+      "path": "bmstu_georg_inverse_methods.png",
+      "bytes": 135970,
+      "sha256": "f5dde20a2e15eeea1b8269d87218d14931d16b07eede67563a906fe814a292d8"
+    },
+    {
+      "path": "bmstu_georg_pulse_waves.png",
+      "bytes": 910065,
+      "sha256": "65062eac210e7c0638db9b7a06896be88bfeb1ef0432815157b8b3fea831f33b"
+    },
+    {
+      "path": "bmstu_nik_apparent.png",
+      "bytes": 179024,
+      "sha256": "6c4f7ca68a979255c4da63ed43d7c0c71039e49742c82589393ae84b57e8ee19"
+    },
+    {
+      "path": "bmstu_nik_inverse_methods.png",
+      "bytes": 133444,
+      "sha256": "6ac8211f6127f95a17feccc52a285a0c1a5cd25540db8e6e187a784d6a53f4df"
+    },
+    {
+      "path": "bmstu_nik_pulse_waves.png",
+      "bytes": 635784,
+      "sha256": "f14d1f2284893ded606c8480fc79e17697c6c770b4cebca9d288d2cd85e285c5"
+    },
+    {
+      "path": "common.py",
+      "bytes": 971,
+      "sha256": "ba7e3a856711b6f3a327c59011a4af515b0c1911f32b88af48aeb2117a4f2877"
+    },
+    {
+      "path": "compare_phantom.py",
+      "bytes": 5596,
+      "sha256": "88ca158b435b3ac70e43f7b4787983b9a25d0065c3fb397fc055574a6931b40a"
+    },
+    {
+      "path": "compare_uniform.py",
+      "bytes": 4064,
+      "sha256": "46c614b47424d7fb37370b34b122d4b99a5199e6ad02cd9bfa7ea2fb85e93494"
+    },
+    {
+      "path": "controlled_CT_signals.csv",
+      "bytes": 6741,
+      "sha256": "86d8376c2c0b23594cc8672aaa0ec171fc86ab5088465ca0aa22bdf1cf307699"
+    },
+    {
+      "path": "cross_timebase.py",
+      "bytes": 4730,
+      "sha256": "801675a3802671e79f599795a1669c95b99458472c1a5f2319394de7294a9598"
+    },
+    {
+      "path": "cross_timebase_comparison.png",
+      "bytes": 469484,
+      "sha256": "426f204c9b12d1a483037057cb3f35da81fe175077b23399e44974b3d791cc8e"
+    },
+    {
+      "path": "cross_timebase_scenarios.csv",
+      "bytes": 852,
+      "sha256": "4cb9a73621ed587abddc9114ce70542a2b67a5c8985e6fb4c99dbbac3eed1bed"
+    },
+    {
+      "path": "CT_factor_recovery.png",
+      "bytes": 258623,
+      "sha256": "4c565a227453b3bd48df1b8cbd71c69e14db39af387fe045aad89c016a5be7be"
+    },
+    {
+      "path": "diagnostic_summary.py",
+      "bytes": 6408,
+      "sha256": "9081d5110c79dccb562ca39776ba338dd093c7410c582249cf2b0e174d476616"
+    },
+    {
+      "path": "electrode_and_tissue_controls.csv",
+      "bytes": 10809,
+      "sha256": "10eedfe7a9b037f3dc4f87afa7a96758a404372c3623efacf4907cdb149ff74b"
+    },
+    {
+      "path": "estimated_tissue_waveforms.csv",
+      "bytes": 4589893,
+      "sha256": "425d03cc562d7b2c8738f9258ee4ac98f12152ec99835cb77d1b0dec2c894d72"
+    },
+    {
+      "path": "export_inverse.py",
+      "bytes": 7837,
+      "sha256": "9f064dbc5cd36a05f3dadf7323b367b2a08070ffa2ccf586c25ba69b85c72b24"
+    },
+    {
+      "path": "extra_size.py",
+      "bytes": 1751,
+      "sha256": "e2d3bf2af61cf7fee4723237c3e45c92164571f0afd9c479cacc0723ea1a59aa"
+    },
+    {
+      "path": "finalize_inverse.py",
+      "bytes": 8743,
+      "sha256": "3ed9257da7d94e6ed43729659ecf3ef81517ef3b8fabcf8b44b1b5bf2dc7a319"
+    },
+    {
+      "path": "georg_h_by_size.csv",
+      "bytes": 1226,
+      "sha256": "d5338908ec4d362be1efe9fc81456b8ad816a4360f18861146ef7af2cba1c441"
+    },
+    {
+      "path": "georg_left_electrode_plane.png",
+      "bytes": 717173,
+      "sha256": "a5a230530e87a6e6d460a76031004722bda908753183ff598f458600dadb2cf2"
+    },
+    {
+      "path": "georg_right_electrode_plane.png",
+      "bytes": 746162,
+      "sha256": "35fdc8e2726d48bd1b5729121af238e1fa45d595fffd9a5fc615117036a14bba"
+    },
+    {
+      "path": "georg_sensitivity_all_placements.png",
+      "bytes": 395053,
+      "sha256": "9fbd50a4bf0d10f6213d340edd41f3f51ced28f2789de2841528f503a006831a"
+    },
+    {
+      "path": "inverse_method_comparison.csv",
+      "bytes": 11399,
+      "sha256": "55995c7092801cdb235d572c033d056ce47810ea5898e8a9dbe38c4aab8d328d"
+    },
+    {
+      "path": "inverse_methods.py",
+      "bytes": 8678,
+      "sha256": "1e24a6e9eb82c3d07c5feb36b7a73e7ed21a0293b3c9bb5faab0cbaf0f65f0b6"
+    },
+    {
+      "path": "inverse_numerical_checks.csv",
+      "bytes": 4188,
+      "sha256": "139bc4c939d5dc7acc2379d67f09c7a3eb0dd686e6b33e1b2c0c7de894cb68e6"
+    },
+    {
+      "path": "layer_factor_controls.csv",
+      "bytes": 6669,
+      "sha256": "6d353d83f8eaa216fbfd17a5f4d0e36cde3926e97e828b0d2a917c1e9aeee52a"
+    },
+    {
+      "path": "layer_factor_recovery.png",
+      "bytes": 257437,
+      "sha256": "1aaba6cc64a61ff337d1ce778c0ea986560cee7eb6a64467ba5afeddf49381e0"
+    },
+    {
+      "path": "layer_numerical_controls.csv",
+      "bytes": 2713,
+      "sha256": "03436365a23cbd6c2d1907d7732d9ab90988906419c31f1d54b800c4f0b21c85"
+    },
+    {
+      "path": "layer_phantom.py",
+      "bytes": 8351,
+      "sha256": "a87437ed4f3f5aa8b5300be1382704d2769e4277219085046c8c00a371ad5c78"
+    },
+    {
+      "path": "matlab_job.py",
+      "bytes": 1601,
+      "sha256": "a93241997081d00bdfd6ad50d4a1b0d3e2b2d9fa67292deaf7dfa7ccda5f26b2"
+    },
+    {
+      "path": "METHODS.md",
+      "bytes": 26410,
+      "sha256": "2e9576ebafd77574c0562776dedb7e04febf50306cdc61ed1f5cbb1baf272e4f"
+    },
+    {
+      "path": "model_transfer_coefficients.csv",
+      "bytes": 89751,
+      "sha256": "a97216c51830a211679992e025bf830443aca0e567d647d930ac173b10834773"
+    },
+    {
+      "path": "nik_h_by_size.csv",
+      "bytes": 1199,
+      "sha256": "df4bd24f95810b9504d592b0b167d3ac394f1b02b03a706a85dceac29dae7b31"
+    },
+    {
+      "path": "nik_left_electrode_plane.png",
+      "bytes": 564492,
+      "sha256": "cce8a5da75573e712cd061301169d46bd31dcab2de3d8a018948858b25b0b8cd"
+    },
+    {
+      "path": "nik_right_electrode_plane.png",
+      "bytes": 529617,
+      "sha256": "80ee15adc0ba9963f62f7b48350453d2374b653e408ce9c0485927338b3bf2f6"
+    },
+    {
+      "path": "nik_sensitivity_all_placements.png",
+      "bytes": 462615,
+      "sha256": "9ebfd4c7babd6b1070b6ca3d669ad0fb4013043287134444e5cd0f14d4d0b27f"
+    },
+    {
+      "path": "observed.py",
+      "bytes": 15378,
+      "sha256": "44bc77d2d194437b57e41384942753654cb884148573b027e0d6e705a3f2e280"
+    },
+    {
+      "path": "phantom_R400_s0.7_layer_factor_controls.csv",
+      "bytes": 6663,
+      "sha256": "95bf8a6a5f44028a69a12c9d8d496c6f5e1835eb9b8294829093499ac0928ff4"
+    },
+    {
+      "path": "phantom_R400_s0.7_layer_factor_recovery.png",
+      "bytes": 261561,
+      "sha256": "bd8fdd789491c150551e2604de362cb8e0ba8c7d69afb5b75a5b5ebb7bf6cade"
+    },
+    {
+      "path": "phantom_R800_s1_layer_factor_controls.csv",
+      "bytes": 6661,
+      "sha256": "a06c86e397aa289799f69a011388d4b2293b0f003b599a5b1d70862b5d98b4fa"
+    },
+    {
+      "path": "phantom_R800_s1_layer_factor_recovery.png",
+      "bytes": 260656,
+      "sha256": "1535fef7f760b98c2bf3fe0c794c8eaf7c1713d363c9e2b8bde80b924085534b"
+    },
+    {
+      "path": "planes.py",
+      "bytes": 8546,
+      "sha256": "ea3bb82455c57fab7f2cca3eca854e9cf1a1e5277a2a46ed6998fe7d7263fa4d"
+    },
+    {
+      "path": "pulse_ensemble_values.csv",
+      "bytes": 962091,
+      "sha256": "98759a747747552c19a5bc747dbb7a1409e61c4c6447cc35e6b7913b6d0ea837"
+    },
+    {
+      "path": "README.md",
+      "bytes": 42238,
+      "sha256": "6d043e7317d38b1e0954fa7ee868164a0a9dea93c2fb3ececa2e34d08f73329d"
+    },
+    {
+      "path": "refine_five.py",
+      "bytes": 2051,
+      "sha256": "dec6aba35b3da7f85480ebf871cbc85040ce35b368823fe0243e71c9c17d22a3"
+    },
+    {
+      "path": "refine_full_five.py",
+      "bytes": 3669,
+      "sha256": "51d5229d8e796ecc7af5bfad1674165d3cdc51d148a633ae5c5fff2e9ad8ddad"
+    },
+    {
+      "path": "scorpion_georg_apparent.png",
+      "bytes": 215494,
+      "sha256": "7fe803078b92849e8c939c481f0ca6044a311739eabba39c5dfe3ca16ff1c48b"
+    },
+    {
+      "path": "scorpion_georg_cross_ensembles.png",
+      "bytes": 198344,
+      "sha256": "3bc1f4fb86d5b07ef1dfa463daa835e67a074b7ab6974ad063879688073ddbbf"
+    },
+    {
+      "path": "scorpion_georg_cross_pulses.png",
+      "bytes": 352078,
+      "sha256": "f147429b2937b361ff46f13c966f235a0eaee867ceb1fd2f6139e87af664dadc"
+    },
+    {
+      "path": "scorpion_georg_inverse_methods.png",
+      "bytes": 133902,
+      "sha256": "640a4a277b87fa23bf8cf4c7a7f501193d219787b7478fc54005f6c42b61b56c"
+    },
+    {
+      "path": "scorpion_georg_pulse_waves.png",
+      "bytes": 603828,
+      "sha256": "7de5d3b73c3245014cd71d46f231469f53b238c23ff42bef0c9d35f203c4a7b6"
+    },
+    {
+      "path": "scorpion_nik_apparent.png",
+      "bytes": 197259,
+      "sha256": "3cb7823addc2820630deb63e8debb5c390b8f51c8ed990efe534f27b6c0dd063"
+    },
+    {
+      "path": "scorpion_nik_inverse_methods.png",
+      "bytes": 127630,
+      "sha256": "cfad15a224d5c00bf714ad8072bbea34b58a3c75a65eb47219dd8795fcb68af8"
+    },
+    {
+      "path": "scorpion_nik_pulse_waves.png",
+      "bytes": 409813,
+      "sha256": "733c3349f961028d4f3c2cf3d95ad34eae15cc31513c14cd5af1fb19b60f8b59"
+    },
+    {
+      "path": "sensitivities.py",
+      "bytes": 4859,
+      "sha256": "ab5c6e983ad06cd61de2ac055b893aca1f902bb3a61b886f6a78a818cf537ecb"
+    },
+    {
+      "path": "sensitivity_all_placements.csv",
+      "bytes": 43118,
+      "sha256": "ecd13760f96e65b34159c231e9a1968126559651e63496a8c1a43dd2c189d582"
+    },
+    {
+      "path": "source_hashes.json",
+      "bytes": 118478,
+      "sha256": "da7ab5d6ebe8c0465afc9382abec3537116f5b68f3da98d6e88a843839ac606d"
+    },
+    {
+      "path": "TASK.md",
+      "bytes": 5333,
+      "sha256": "fdc7b8fe95e5c2ac2818d94c3920fa6c8d2b92a19a9a3b7951e89c60d7851fa9"
+    },
+    {
+      "path": "tissue_estimates_and_pulses.csv",
+      "bytes": 29808,
+      "sha256": "b4d42ba0858a46ac29aa531238e1627c08399602964bf94b1ed069c40fdb4d4f"
+    },
+    {
+      "path": "uniform.py",
+      "bytes": 2329,
+      "sha256": "ad3487b63b14534f5441a36c781f57b60d92ca315a7f71b01247110af7c9031b"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 4210,
+      "sha256": "e980c0ea17f45c684ac90172d5be5b54576fecd4726a3ace4ce99c6556b2aaef"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 12394,
+      "sha256": "ae3c344ba3ea903d47b29829918fd54cee46aa120d03ee80b54eeb4aa4c1683b"
+    },
+    {
+      "path": "nik_sampling_check.py",
+      "bytes": 18601,
+      "sha256": "fedbc786d3a3448300370a722be364c957a13fe0bfc78938dd032dd8b393e853"
+    }
+  ]
+}

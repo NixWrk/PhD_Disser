@@ -1,0 +1,129 @@
+{
+  "figures": [
+    {
+      "key": "bmstu_nik_point_h_mm",
+      "title": "Ник · МГТУ / реокардиомонитор · Глубина h",
+      "source": "point",
+      "field": "h_mm"
+    },
+    {
+      "key": "bmstu_nik_point_rho_lung_ohm_m",
+      "title": "Ник · МГТУ / реокардиомонитор · Базовое ρ лёгких",
+      "source": "point",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "bmstu_nik_point_delta_lung_p2p_ohm_m",
+      "title": "Ник · МГТУ / реокардиомонитор · Пульсовой размах Δρ лёгких",
+      "source": "point",
+      "field": "delta_lung_p2p_ohm_m"
+    },
+    {
+      "key": "bmstu_nik_CT_rho_lung_ohm_m",
+      "title": "Ник · МГТУ / реокардиомонитор · Базовое ρ лёгких",
+      "source": "CT",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "bmstu_nik_CT_delta_lung_p2p_ohm_m",
+      "title": "Ник · МГТУ / реокардиомонитор · Пульсовой размах Δρ лёгких",
+      "source": "CT",
+      "field": "delta_lung_p2p_ohm_m"
+    },
+    {
+      "key": "bmstu_georg_point_h_mm",
+      "title": "Георгий · МГТУ / реокардиомонитор · Глубина h",
+      "source": "point",
+      "field": "h_mm"
+    },
+    {
+      "key": "bmstu_georg_point_rho_lung_ohm_m",
+      "title": "Георгий · МГТУ / реокардиомонитор · Базовое ρ лёгких",
+      "source": "point",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "bmstu_georg_point_delta_lung_p2p_ohm_m",
+      "title": "Георгий · МГТУ / реокардиомонитор · Пульсовой размах Δρ лёгких",
+      "source": "point",
+      "field": "delta_lung_p2p_ohm_m"
+    },
+    {
+      "key": "bmstu_georg_CT_rho_lung_ohm_m",
+      "title": "Георгий · МГТУ / реокардиомонитор · Базовое ρ лёгких",
+      "source": "CT",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "bmstu_georg_CT_delta_lung_p2p_ohm_m",
+      "title": "Георгий · МГТУ / реокардиомонитор · Пульсовой размах Δρ лёгких",
+      "source": "CT",
+      "field": "delta_lung_p2p_ohm_m"
+    },
+    {
+      "key": "scorpion_nik_point_h_mm",
+      "title": "Ник · Scorpion · Глубина h",
+      "source": "point",
+      "field": "h_mm"
+    },
+    {
+      "key": "scorpion_nik_point_rho_lung_ohm_m",
+      "title": "Ник · Scorpion · Базовое ρ лёгких",
+      "source": "point",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "scorpion_nik_point_delta_lung_p2p_ohm_m",
+      "title": "Ник · Scorpion · Пульсовой размах Δρ лёгких",
+      "source": "point",
+      "field": "delta_lung_p2p_ohm_m"
+    },
+    {
+      "key": "scorpion_nik_CT_rho_lung_ohm_m",
+      "title": "Ник · Scorpion · Базовое ρ лёгких",
+      "source": "CT",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "scorpion_nik_CT_delta_lung_p2p_ohm_m",
+      "title": "Ник · Scorpion · Пульсовой размах Δρ лёгких",
+      "source": "CT",
+      "field": "delta_lung_p2p_ohm_m"
+    },
+    {
+      "key": "scorpion_georg_point_h_mm",
+      "title": "Георгий · Scorpion · Глубина h",
+      "source": "point",
+      "field": "h_mm"
+    },
+    {
+      "key": "scorpion_georg_point_rho_lung_ohm_m",
+      "title": "Георгий · Scorpion · Базовое ρ лёгких",
+      "source": "point",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "scorpion_georg_point_delta_lung_p2p_ohm_m",
+      "title": "Георгий · Scorpion · Пульсовой размах Δρ лёгких",
+      "source": "point",
+      "field": "delta_lung_p2p_ohm_m"
+    },
+    {
+      "key": "scorpion_georg_CT_rho_lung_ohm_m",
+      "title": "Георгий · Scorpion · Базовое ρ лёгких",
+      "source": "CT",
+      "field": "rho_lung_ohm_m"
+    },
+    {
+      "key": "scorpion_georg_CT_delta_lung_p2p_ohm_m",
+      "title": "Георгий · Scorpion · Пульсовой размах Δρ лёгких",
+      "source": "CT",
+      "field": "delta_lung_p2p_ohm_m"
+    }
+  ],
+  "solutions_sha256": "3d9d3179c7a4e9fb3889093b2334b1c447c27d3bde8853c7406579f92d505312",
+  "numerical_results_changed": false,
+  "all_axes_linear": true,
+  "all_finite_values_labelled": true,
+  "standalone": true
+}

@@ -1,0 +1,17 @@
+{
+  "cases_checked": 84,
+  "curves_checked": 84,
+  "curve_samples_checked": 16800,
+  "source_hashes_checked": 48,
+  "full_CEM_baseline_and_derivative_states": 42,
+  "flat_log_derivatives_checked_by_central_difference": 84,
+  "max_flat_derivative_absolute_error_ohm": 2.9091052056173794e-07,
+  "max_reconstructed_pulse_error_ohm": 1.3877787807814457e-17,
+  "max_abs_Z_residual_interior_ohm": 0.0004032931828774622,
+  "maximum_scaled_projected_gradient": 0.0027211250253484274,
+  "original_observed_sha256": "c4542c2aa7b7b8b4a97ab32e78e26f5a8de6a85af0c56a1d4d5ca9e7c2ecaab4",
+  "physiological_validation": false,
+  "direct_FEM_pulse_extrema_checked": false,
+  "respiratory_annotations_changed": false,
+  "cross_FEM_computed": false
+}

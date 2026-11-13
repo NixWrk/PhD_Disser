@@ -1,0 +1,399 @@
+{
+  "files": [
+    {
+      "path": "build.py",
+      "bytes": 13366,
+      "sha256": "bf6421d1702b1f9fc62fdbc9c0caed083d886769bddc9a1f90347ae929ddebce"
+    },
+    {
+      "path": "content.py",
+      "bytes": 44211,
+      "sha256": "249e722e74e0af14107a712548f3b674ce1c6a0cc12babfaf687ca25d0117917"
+    },
+    {
+      "path": "contents.json",
+      "bytes": 74406,
+      "sha256": "bb99b362f4efc375a72006b9fdf3f3f71042f9721783d3ec4c886d4694fccb58"
+    },
+    {
+      "path": "figure_sources.json",
+      "bytes": 7025,
+      "sha256": "d5956f26629e91737d6e66876d63fe3e33a5011ba9468d6235c80aab5c7cbaa0"
+    },
+    {
+      "path": "figures/01_study_logic.png",
+      "bytes": 155955,
+      "sha256": "5612dc1ab6f43dd3550d0608e6e6f705583ac5c578e136e5abe401b78abc193d"
+    },
+    {
+      "path": "figures/01_study_logic.svg",
+      "bytes": 64670,
+      "sha256": "5b658d11154396ea1345a537ea4349d5d104c0920501c5e1b805277e5a9f40f5"
+    },
+    {
+      "path": "figures/apparent_bmstu_georg.png",
+      "bytes": 209149,
+      "sha256": "1df85c50871b43ba433592bb82ca0e0a4cde88ad825180771352d4990a0ff3f6"
+    },
+    {
+      "path": "figures/apparent_bmstu_georg.svg",
+      "bytes": 81760,
+      "sha256": "9e9661d7e43708a2deeb3e3b802820388df45eaff12ede7f6d705f0265608c29"
+    },
+    {
+      "path": "figures/apparent_bmstu_nik.png",
+      "bytes": 210876,
+      "sha256": "0657ee48805abbad5daf119fe453de09840c3a5e4868fcf0a8535e3de1270a90"
+    },
+    {
+      "path": "figures/apparent_bmstu_nik.svg",
+      "bytes": 79707,
+      "sha256": "e3f9f9ebd7fb45f9c689e00beae4276b30b12ab29b8fba0e554f481aaa65cf6f"
+    },
+    {
+      "path": "figures/apparent_scorpion_georg.png",
+      "bytes": 234406,
+      "sha256": "ec1f79a70f9a4c82544d5082aed16ab392f6c886fd324136292fa1bb84a6429d"
+    },
+    {
+      "path": "figures/apparent_scorpion_georg.svg",
+      "bytes": 92784,
+      "sha256": "3e94afc984173c1717cdeaa716f90368f612c2b3012d3eea6fcd4e2b7f70890f"
+    },
+    {
+      "path": "figures/apparent_scorpion_nik.png",
+      "bytes": 221417,
+      "sha256": "27f235704c8d4d38d8c28c0bed2b76a2cb9f4d4c7042dfb6a6ec51dab8e2ba1b"
+    },
+    {
+      "path": "figures/apparent_scorpion_nik.svg",
+      "bytes": 85602,
+      "sha256": "ee71bf9700ee10cb21d6fc929feadc4267befa10060e47fce7a3390c8e639919"
+    },
+    {
+      "path": "figures/back_flat_recovery.png",
+      "bytes": 117126,
+      "sha256": "df2219f61a5c9dd1333d9fef342288a0c8e53f67370f2f6aeffd0124a2588b24"
+    },
+    {
+      "path": "figures/back_flat_recovery.svg",
+      "bytes": 56592,
+      "sha256": "8a8a4d8c774d5fb4bf811a418628bb5d6a06f38bc8d368eb9999d911e7e5c642"
+    },
+    {
+      "path": "figures/back_placements.png",
+      "bytes": 943451,
+      "sha256": "47d73abb2ec41d0fdb4fe02162effba0e5c72ee646da791109d13bb6acb37126"
+    },
+    {
+      "path": "figures/back_placements.svg",
+      "bytes": 228148,
+      "sha256": "d3b9ac7accba333f1db69307cbdf3c487a47e6531df4550e5b8bf5a8a8c28384"
+    },
+    {
+      "path": "figures/cross_pulses.png",
+      "bytes": 496563,
+      "sha256": "0f503951bf7d917ee48b7fb2065523f6a6a4db9e1cfc884277f73249c427ecb1"
+    },
+    {
+      "path": "figures/cross_pulses.svg",
+      "bytes": 187991,
+      "sha256": "936a234d3d94cd525d3e996a37a0a6a9ca39d4a6313cb34969af5dc9ab401cf8"
+    },
+    {
+      "path": "figures/CT_factors.png",
+      "bytes": 246346,
+      "sha256": "cccf3e80292faab41101728d2c2b1889cc43dcbd6a86bcaa75dcc0426ff8400a"
+    },
+    {
+      "path": "figures/CT_factors.svg",
+      "bytes": 79103,
+      "sha256": "3bdf1751c725b32092518503f32b853d5c6cb67926479aefe5032be745dc8049"
+    },
+    {
+      "path": "figures/inverse_bmstu_georg.png",
+      "bytes": 126083,
+      "sha256": "7ad5224236c10ebf3fc6b3608f3c1eca70cd16a5468bbdb9a48f49d50c43876c"
+    },
+    {
+      "path": "figures/inverse_bmstu_georg.svg",
+      "bytes": 66635,
+      "sha256": "e273a0a7487eefc87c6aff78180b15b0ab73c352b93935e1e270cfd912e84518"
+    },
+    {
+      "path": "figures/inverse_bmstu_nik.png",
+      "bytes": 122240,
+      "sha256": "878bc9a2a607be12cb5991b93a9ad8040893b99136c57a2a88503d41252fc827"
+    },
+    {
+      "path": "figures/inverse_bmstu_nik.svg",
+      "bytes": 66634,
+      "sha256": "7e1c05b9af20680759d0930572085cd39d507ba4995d588ce7d9ab945258ee6a"
+    },
+    {
+      "path": "figures/inverse_scorpion_georg.png",
+      "bytes": 125388,
+      "sha256": "886001db145122b95144362aba1a76de681315ce968133e0e1647718cf3cd8ee"
+    },
+    {
+      "path": "figures/inverse_scorpion_georg.svg",
+      "bytes": 59402,
+      "sha256": "7fa2b107ed50c660be61e9c67de7af8f0c51bd31bddec2802f193373e3fc6406"
+    },
+    {
+      "path": "figures/inverse_scorpion_nik.png",
+      "bytes": 114823,
+      "sha256": "9ff724cded374c0397caea915616cbdc25b241eff9f60b677e75e9c0d6fd3d3b"
+    },
+    {
+      "path": "figures/inverse_scorpion_nik.svg",
+      "bytes": 62633,
+      "sha256": "ff8337a8ec86464e72d5f33a5c5b0879fe0cb91db8c29fe25b25eada9b4dad07"
+    },
+    {
+      "path": "figures/lateral_flat_known_truth.png",
+      "bytes": 94364,
+      "sha256": "91a794f56f8ccbfa999bd8de0efd3c9630272f97cca69876a6f8340eb83835b0"
+    },
+    {
+      "path": "figures/lateral_flat_known_truth.svg",
+      "bytes": 56027,
+      "sha256": "e971c65b142eef839cf18c4748f614097556140cdaad61bc5bbd54c83bb9990a"
+    },
+    {
+      "path": "figures/layer_factors.png",
+      "bytes": 293940,
+      "sha256": "ee9ba359d968b03e471a525191efee42b14255f80dd3e0f34798d9c5a03df879"
+    },
+    {
+      "path": "figures/layer_factors.svg",
+      "bytes": 101896,
+      "sha256": "270d9e6d89edf9f7990437cefbf64e621420bb934bcd5179bf864e0bd54f3302"
+    },
+    {
+      "path": "figures/numerical_controls.png",
+      "bytes": 211093,
+      "sha256": "48c2e313b2bad5c0893947e0a0620cf9922225084bfebfffcc27d4859796ff45"
+    },
+    {
+      "path": "figures/numerical_controls.svg",
+      "bytes": 68741,
+      "sha256": "e9107261ad98ae92b78d01b2365869a37866b9f45d3bf9f25c72509ac43bf31b"
+    },
+    {
+      "path": "figures/plane_georg_left.png",
+      "bytes": 359207,
+      "sha256": "27579f3a604a4ddb9b8d58eb813d42957c636d6604e6d363c8ed621b7511d403"
+    },
+    {
+      "path": "figures/plane_georg_left.svg",
+      "bytes": 240985,
+      "sha256": "070639407c2ce03205ed381c786cc7a668cc8185b47f31318c06a3af94b2db96"
+    },
+    {
+      "path": "figures/plane_georg_right.png",
+      "bytes": 374475,
+      "sha256": "f4fea788f3fcaba63438e4859112da7705dcfb1f8ed5f7b0df678dc879542ea2"
+    },
+    {
+      "path": "figures/plane_georg_right.svg",
+      "bytes": 250132,
+      "sha256": "28fabddd31a2173d95db3b8d418a756801246005c0d1e30643ef2dce26ec1a97"
+    },
+    {
+      "path": "figures/plane_nik_left.png",
+      "bytes": 310521,
+      "sha256": "2b65b6bfa8e0d32b1400e5ec5cc14e96556847e4b2c51d4602f91a4cffdc29d0"
+    },
+    {
+      "path": "figures/plane_nik_left.svg",
+      "bytes": 191753,
+      "sha256": "de662aa8d5a1cc39609ec09b7e3d17e37c37c1510a79a7aafb64af3a650cc500"
+    },
+    {
+      "path": "figures/plane_nik_right.png",
+      "bytes": 297518,
+      "sha256": "7661228bf931d47b1faf97a53f043cd75b3e3063ef95a0c0120330d5d867ca72"
+    },
+    {
+      "path": "figures/plane_nik_right.svg",
+      "bytes": 181073,
+      "sha256": "1ac1ebc908bac416e9c6e9f7e78442e0c2ba913e6f862fdd4b7ff81290cf2add"
+    },
+    {
+      "path": "figures/pulses_bmstu_georg_1.png",
+      "bytes": 794315,
+      "sha256": "2fe92fd61db5bc192a15c4701b0870a2905227f0606e2d1489af0ee251bf5eba"
+    },
+    {
+      "path": "figures/pulses_bmstu_georg_1.svg",
+      "bytes": 368769,
+      "sha256": "f979d520f3706ef049847268dc419e5a7ee55f97a44969206bda2a54c83457c2"
+    },
+    {
+      "path": "figures/pulses_bmstu_georg_2.png",
+      "bytes": 587945,
+      "sha256": "c578317c25a689181b9e2117a6c5a0efffffbc6fd39e1377f29c509456ba7fa4"
+    },
+    {
+      "path": "figures/pulses_bmstu_georg_2.svg",
+      "bytes": 279409,
+      "sha256": "99c16e3958a9fec823aff5881c262c6970660a19808f0d025387503d1070858a"
+    },
+    {
+      "path": "figures/pulses_bmstu_nik_1.png",
+      "bytes": 621937,
+      "sha256": "bc6cb511ecacb17afece6d4a1d15386fc702f6bd44bc6f3614a97249707fd5ec"
+    },
+    {
+      "path": "figures/pulses_bmstu_nik_1.svg",
+      "bytes": 320492,
+      "sha256": "cff047e5aa63daf3b6fc33b5463ee29009f39847940ae5adce4ec724e374471f"
+    },
+    {
+      "path": "figures/pulses_bmstu_nik_2.png",
+      "bytes": 406673,
+      "sha256": "bb2e33a9065fc19c0e410afb4f2b91fa14e399567423222f33a6a600da3a60d3"
+    },
+    {
+      "path": "figures/pulses_bmstu_nik_2.svg",
+      "bytes": 175321,
+      "sha256": "44095dc1e9a88b86a1cfb354be455743be1f3bbced5ad35293665ff5fe7ee4c9"
+    },
+    {
+      "path": "figures/pulses_scorpion_georg_1.png",
+      "bytes": 721823,
+      "sha256": "a4e62ef480725e725bf6897d4db88497eeb480a1f695931e62101dfb723c57b1"
+    },
+    {
+      "path": "figures/pulses_scorpion_georg_1.svg",
+      "bytes": 391086,
+      "sha256": "806a07c4abbd79624525ba8efc56bdc90e1eb9c840f380c2da6b5061ca2d141c"
+    },
+    {
+      "path": "figures/pulses_scorpion_georg_2.png",
+      "bytes": 253030,
+      "sha256": "100efae49c5e406fd3b574db8392ece05c32f784f20041acc5207c063e5a9977"
+    },
+    {
+      "path": "figures/pulses_scorpion_georg_2.svg",
+      "bytes": 135666,
+      "sha256": "bb7b6454d0c9b31614c84d9c2efefbe15be3465b0a3a2054f5162c30193d5ecd"
+    },
+    {
+      "path": "figures/pulses_scorpion_nik_1.png",
+      "bytes": 653563,
+      "sha256": "3758e05cca7b18dc8542cc1a43e93ac95c3878cf5bf6665ad7e69ed4be140949"
+    },
+    {
+      "path": "figures/pulses_scorpion_nik_1.svg",
+      "bytes": 318574,
+      "sha256": "f7e4f30502337f1f1a6dbb789a996e614031afbd7756d0d02194a0f008feb9d1"
+    },
+    {
+      "path": "figures/residual_profiles.png",
+      "bytes": 213124,
+      "sha256": "3f40d895f991ea9f0e13d1f719c5c8d2fe00a0b2d703a8c1a987611ce91d46ff"
+    },
+    {
+      "path": "figures/residual_profiles.svg",
+      "bytes": 101126,
+      "sha256": "7f0479aaad3adc0da3c180771bf635991a1b415291392c441667ec914f70b74c"
+    },
+    {
+      "path": "figures/sensitivity_60mm.png",
+      "bytes": 125974,
+      "sha256": "443abcecec5b04b31a0303ee1393bd77eaebf20f2dafc787a147a5d5b6f2ef2f"
+    },
+    {
+      "path": "figures/sensitivity_60mm.svg",
+      "bytes": 134966,
+      "sha256": "c01da16eed7bde51dc08f43582075254b9b2f95594b7427a93ef7bcf6a1e4977"
+    },
+    {
+      "path": "figures/sensitivity_absolute_georg.png",
+      "bytes": 298073,
+      "sha256": "56d7668f8afdce03ca96f7d3a6ac05e3df5ff966b5608e1a2c0e3e6835de3dea"
+    },
+    {
+      "path": "figures/sensitivity_absolute_georg.svg",
+      "bytes": 118266,
+      "sha256": "f18c45af7a9059487c3cf0fd15132b128a5939dd0924b9de7a111ce9675697e6"
+    },
+    {
+      "path": "figures/sensitivity_absolute_nik.png",
+      "bytes": 311124,
+      "sha256": "9612596a826bd2ba3ef33b56aaaf050009bb0c91e9eca865d23a4fd23106db38"
+    },
+    {
+      "path": "figures/sensitivity_absolute_nik.svg",
+      "bytes": 114222,
+      "sha256": "cf2738f330b83c6c33f30397cffd9302afe838f4334cb19bafc911f7bd6ced8f"
+    },
+    {
+      "path": "figures/sensitivity_share_georg.png",
+      "bytes": 301588,
+      "sha256": "c9a7e207d8084f1184b9f6d311cd3e8a1fb3bf49958872390617c0e4730768b3"
+    },
+    {
+      "path": "figures/sensitivity_share_georg.svg",
+      "bytes": 119167,
+      "sha256": "8100df80714d375850962dde1eeb4ef06354956df019a97f4ab375c9a44061ba"
+    },
+    {
+      "path": "figures/sensitivity_share_nik.png",
+      "bytes": 356599,
+      "sha256": "8df8f3049cb615b248ec1dd93533fabd6af57ee80f2411321326acdffa776bd9"
+    },
+    {
+      "path": "figures/sensitivity_share_nik.svg",
+      "bytes": 119659,
+      "sha256": "53dfcaf18b86b49a5d90334211c06d78e7e7318382eb0a358127a69663c19e63"
+    },
+    {
+      "path": "figures/tissue_transfer.png",
+      "bytes": 181211,
+      "sha256": "090220550a36f49b5f0ae711916e2bf4c16b87b3198d52ae142c6c59f3354cec"
+    },
+    {
+      "path": "figures/tissue_transfer.svg",
+      "bytes": 59000,
+      "sha256": "e79197455f5ae1ad6fc641f60fbd448701a2a47b6b18931eae49bbc3177bf046"
+    },
+    {
+      "path": "figures.py",
+      "bytes": 27982,
+      "sha256": "b354c6e88e511200c21455e25b2fa51e7b2628f3dab684f1316565ecaf7bad2e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5242,
+      "sha256": "b5b584ee0467c4d728e2f27719345c014605484031c14d2663419a4c1524b6b1"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 4698,
+      "sha256": "ce0b6b7df8179eff9c418bd78a628b09198587f37c5e41a3c0909d06bfa9b4cd"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 8174,
+      "sha256": "f5e35eebb83307a320536f9b72023bdcda27b5b2d894f6345cc832b21c911f63"
+    },
+    {
+      "path": "Исследование_электродных_сборок.html",
+      "bytes": 12952455,
+      "sha256": "dd48b1d18bf2b1d94d16791d5b510c0a8a0ab7edffd114d87ec3841fb874873c"
+    },
+    {
+      "path": "Рисунки_PNG_SVG.zip",
+      "bytes": 20081433,
+      "sha256": "c4fb961acdefa228390b78aac0d6e196838a3c1ef16cde04612cccd5a7e68464"
+    },
+    {
+      "path": "Текст_и_рисунки.md",
+      "bytes": 73364,
+      "sha256": "9f4e05c199d876f372fa3d6a676c39ad75c86b52781bcbcf7ee910844a83a689"
+    }
+  ]
+}

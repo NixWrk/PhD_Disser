@@ -1,0 +1,17 @@
+{
+  "participant": "У2",
+  "frequency_hz": 50000,
+  "heart_scenario": "blood_proxy",
+  "merged_common_rho_ohm_m": 2.84229947307531,
+  "common_rho_fitted": false,
+  "separate_base_rmse_ohm": 17.987371750839102,
+  "merged_base_rmse_ohm": 126.56761066472674,
+  "lung_sensitivity_change_pct_min": -58.222936252495735,
+  "lung_sensitivity_change_pct_max": -57.88295512404977,
+  "source_sha256": {
+    "MATLAB_TRKG4_real_subjects/output/exploratory/bmstu_georg_all_sizes_20261110/merged_fat_1.local.json": "eb68076143b8b546f3e7b26225faa00c4ae61caa086ab507e1fc9257101cf7dd",
+    "MATLAB_TRKG4_real_subjects/output/exploratory/bmstu_georg_all_sizes_20261110/merged_fat_2.local.json": "6d8b45fb15c2d545450565adf4a8a38953f6b298463285401805641253bed2d6",
+    "MATLAB_TRKG4_real_subjects/output/exploratory/bmstu_georg_all_sizes_20261110/merged_fat_plan.local.json": "9dc03491a2fa87f333a03ddfa01b20f0769083cee30efade9c1c5b0070176e44",
+    "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/compare_fat.py": "a38599eb0e1fbad2ba682eab72fe29c7a83dde84f815f528805ff5a32ff56496"
+  }
+}

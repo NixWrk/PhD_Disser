@@ -1,0 +1,22 @@
+{
+  "source_recordings": 16,
+  "used_directions": 18,
+  "figures": 18,
+  "source_TXT_BEI_and_ECG_arrays_verified": true,
+  "all_original_cycles_and_baselines_reproduced": true,
+  "original_source_hashes_unchanged": 38,
+  "all_images_embedded": true,
+  "PNG_dpi": 300,
+  "original_annotations_changed": false,
+  "tissue_estimates_changed": false,
+  "physiological_breath_hold_confirmed": false,
+  "visual_transition_overlap_flag": "SCV2-G-003, start 29 s",
+  "poor_60mm_repeatability_after_trimming": [
+    "SCV2-N-006",
+    "SCV2-N-007",
+    "SCV2-N-008",
+    "SCV2-G-010"
+  ],
+  "browser_print_render_verified": false,
+  "visual_review": "Both channels of all 16 full traces reviewed; detailed plots checked for flagged cases."
+}

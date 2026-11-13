@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "subject": "nik",
+      "side": "right",
+      "full_h_cases": 14,
+      "pair_cases": 90,
+      "all_saved_FEM_arrays_match_individual_answers": true,
+      "maximum_FEM_pulse_linearization_error": 7.157252714623983e-06,
+      "planar_checks": [
+        {
+          "max_disk_quadrature_Z_ohm": 7.393606888683735e-05,
+          "max_disk_quadrature_J_ohm": 7.393606898631333e-05,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 0.00016466727473916427
+        },
+        {
+          "max_disk_quadrature_Z_ohm": 7.471294553340613e-05,
+          "max_disk_quadrature_J_ohm": 7.471294686922647e-05,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 0.00015879841406459184
+        }
+      ]
+    },
+    {
+      "subject": "nik",
+      "side": "left",
+      "full_h_cases": 13,
+      "pair_cases": 90,
+      "all_saved_FEM_arrays_match_individual_answers": true,
+      "maximum_FEM_pulse_linearization_error": 6.7442754199319885e-06,
+      "planar_checks": [
+        {
+          "max_disk_quadrature_Z_ohm": 8.976672566518573e-05,
+          "max_disk_quadrature_J_ohm": 8.976672575045086e-05,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 0.00016657631715550126
+        },
+        {
+          "max_disk_quadrature_Z_ohm": 0.0001243992909962799,
+          "max_disk_quadrature_J_ohm": 0.00012436824198402974,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 0.0002051838528159681
+        }
+      ]
+    },
+    {
+      "subject": "georg",
+      "side": "right",
+      "full_h_cases": 12,
+      "pair_cases": 90,
+      "all_saved_FEM_arrays_match_individual_answers": true,
+      "maximum_FEM_pulse_linearization_error": 5.4334596037631545e-06,
+      "planar_checks": [
+        {
+          "max_disk_quadrature_Z_ohm": 4.397173404413479e-05,
+          "max_disk_quadrature_J_ohm": 4.371744957154533e-05,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 7.97161270726093e-05
+        },
+        {
+          "max_disk_quadrature_Z_ohm": 9.35963582264776e-05,
+          "max_disk_quadrature_J_ohm": 9.35963582264776e-05,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 0.00016337223587033645
+        }
+      ]
+    },
+    {
+      "subject": "georg",
+      "side": "left",
+      "full_h_cases": 13,
+      "pair_cases": 90,
+      "all_saved_FEM_arrays_match_individual_answers": true,
+      "maximum_FEM_pulse_linearization_error": 5.501945149058668e-06,
+      "planar_checks": [
+        {
+          "max_disk_quadrature_Z_ohm": 4.637069051227627e-05,
+          "max_disk_quadrature_J_ohm": 4.609334358463002e-05,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 7.648817956532831e-05
+        },
+        {
+          "max_disk_quadrature_Z_ohm": 9.334865467280906e-05,
+          "max_disk_quadrature_J_ohm": 9.334865467280906e-05,
+          "max_series_2048_to_8192_Z_ohm": 0.0,
+          "derivative_max_scaled_error": 0.00016241361418920883
+        }
+      ]
+    }
+  ],
+  "signals": 160,
+  "sensitivity_values": 800,
+  "source_hashes_verified": 189,
+  "producer_sha256": "f9ff370853d24835097181577c6a57e751bf43777824943bfc6241b70d6a0a5c",
+  "interactive_camera_runtime_test": "blocked_by_browser_local_file_policy",
+  "global_mesh_convergence_proven": false,
+  "physiological_validation": false
+}

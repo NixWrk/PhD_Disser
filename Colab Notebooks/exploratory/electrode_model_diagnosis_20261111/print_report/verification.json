@@ -1,0 +1,201 @@
+{
+  "original_sections": 35,
+  "main_figures": 23,
+  "appendix_figures": 11,
+  "supplement_figures": 4,
+  "formula_cards": 31,
+  "equations": 74,
+  "embedded_SVG": 162,
+  "PNG_dpi": 300,
+  "source_hashes_verified": 21,
+  "all_37_observed_records_covered": true,
+  "pulse_ensembles": 35,
+  "records_without_usable_ECG_shown_as_time_traces": 2,
+  "standalone_HTML_assets_verified": true,
+  "archive_entries_verified": 124,
+  "original_figure_numerical_models_recomputed": false,
+  "additional_method_set_figures": 17,
+  "additional_formula_groups": 11,
+  "new_pair_inverse_cases": 20,
+  "sequential_by_size_cases": 84,
+  "visual_review": "All 34 figures reviewed in contact sheets; revised layouts reviewed individually.",
+  "browser_print_render_verified": false,
+  "print_layout_check": "Conservative Arial font-metric estimate with 5% line-width reserve; not a browser render.",
+  "estimated_print_heights": [
+    {
+      "key": "01_study_logic",
+      "full_mm": 222.5,
+      "figure_only_mm": 172.5
+    },
+    {
+      "key": "apparent_bmstu_nik",
+      "full_mm": 242.9,
+      "figure_only_mm": 194.2
+    },
+    {
+      "key": "apparent_bmstu_georg",
+      "full_mm": 238.0,
+      "figure_only_mm": 194.2
+    },
+    {
+      "key": "apparent_scorpion_nik",
+      "full_mm": 242.9,
+      "figure_only_mm": 194.2
+    },
+    {
+      "key": "apparent_scorpion_georg",
+      "full_mm": 238.0,
+      "figure_only_mm": 194.2
+    },
+    {
+      "key": "lateral_flat_known_truth",
+      "full_mm": 204.1,
+      "figure_only_mm": 159.0
+    },
+    {
+      "key": "back_placements",
+      "full_mm": 190.5,
+      "figure_only_mm": 145.4
+    },
+    {
+      "key": "plane_nik_right",
+      "full_mm": 242.9,
+      "figure_only_mm": 225.8
+    },
+    {
+      "key": "plane_nik_left",
+      "full_mm": 242.9,
+      "figure_only_mm": 225.5
+    },
+    {
+      "key": "plane_georg_right",
+      "full_mm": 242.9,
+      "figure_only_mm": 225.5
+    },
+    {
+      "key": "plane_georg_left",
+      "full_mm": 242.9,
+      "figure_only_mm": 225.5
+    },
+    {
+      "key": "sensitivity_share_nik",
+      "full_mm": 242.9,
+      "figure_only_mm": 209.9
+    },
+    {
+      "key": "sensitivity_share_georg",
+      "full_mm": 247.8,
+      "figure_only_mm": 209.9
+    },
+    {
+      "key": "sensitivity_60mm",
+      "full_mm": 207.6,
+      "figure_only_mm": 167.3
+    },
+    {
+      "key": "back_flat_recovery",
+      "full_mm": 209.3,
+      "figure_only_mm": 164.2
+    },
+    {
+      "key": "CT_factors",
+      "full_mm": 238.0,
+      "figure_only_mm": 197.1
+    },
+    {
+      "key": "layer_factors",
+      "full_mm": 238.0,
+      "figure_only_mm": 204.4
+    },
+    {
+      "key": "tissue_transfer",
+      "full_mm": 190.0,
+      "figure_only_mm": 144.9
+    },
+    {
+      "key": "inverse_bmstu_nik",
+      "full_mm": 237.5,
+      "figure_only_mm": 187.5
+    },
+    {
+      "key": "inverse_bmstu_georg",
+      "full_mm": 237.4,
+      "figure_only_mm": 187.4
+    },
+    {
+      "key": "inverse_scorpion_nik",
+      "full_mm": 242.3,
+      "figure_only_mm": 187.4
+    },
+    {
+      "key": "inverse_scorpion_georg",
+      "full_mm": 237.4,
+      "figure_only_mm": 187.4
+    },
+    {
+      "key": "residual_profiles",
+      "full_mm": 247.0,
+      "figure_only_mm": 200.7
+    },
+    {
+      "key": "conclusions",
+      "full_mm": 186.7,
+      "figure_only_mm": null
+    },
+    {
+      "key": "sensitivity_absolute_nik",
+      "full_mm": 224.2,
+      "figure_only_mm": 205.9
+    },
+    {
+      "key": "sensitivity_absolute_georg",
+      "full_mm": 224.2,
+      "figure_only_mm": 205.9
+    },
+    {
+      "key": "pulses_bmstu_nik_1",
+      "full_mm": 233.2,
+      "figure_only_mm": 209.7
+    },
+    {
+      "key": "pulses_bmstu_nik_2",
+      "full_mm": 204.0,
+      "figure_only_mm": 163.8
+    },
+    {
+      "key": "pulses_bmstu_georg_1",
+      "full_mm": 233.2,
+      "figure_only_mm": 209.7
+    },
+    {
+      "key": "pulses_bmstu_georg_2",
+      "full_mm": 204.0,
+      "figure_only_mm": 163.8
+    },
+    {
+      "key": "pulses_scorpion_nik_1",
+      "full_mm": 241.4,
+      "figure_only_mm": 212.2
+    },
+    {
+      "key": "pulses_scorpion_georg_1",
+      "full_mm": 233.2,
+      "figure_only_mm": 209.2
+    },
+    {
+      "key": "pulses_scorpion_georg_2",
+      "full_mm": 152.2,
+      "figure_only_mm": 112.0
+    },
+    {
+      "key": "cross_pulses",
+      "full_mm": 218.6,
+      "figure_only_mm": 188.1
+    },
+    {
+      "key": "numerical_controls",
+      "full_mm": 188.2,
+      "figure_only_mm": 148.0
+    }
+  ]
+}

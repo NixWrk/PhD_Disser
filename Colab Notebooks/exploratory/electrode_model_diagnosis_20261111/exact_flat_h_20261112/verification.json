@@ -1,0 +1,20 @@
+{
+  "records": 33,
+  "calculations": 132,
+  "statuses": {
+    "below_positive_range": 12,
+    "anchor_only": 16,
+    "positive_root": 27,
+    "above_positive_range": 77
+  },
+  "sources": {
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\observed.local.json": "c4542c2aa7b7b8b4a97ab32e78e26f5a8de6a85af0c56a1d4d5ca9e7c2ecaab4",
+    "D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\exploratory\\flat_ct_comparison_20261111\\depth_profiles.csv": "a99243a65c97fab14bb8b4e32cc8ad7fc6ff316f39b8199597b23d27e59b06fa",
+    "D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\two_layer_model.py": "179cd556738dc2508b15bd13b01a1e75ee764fcb5cc11d726cea2f74387f3300",
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\bmstu_inverse_20261111\\nik\\plan.local.json": "85f4863ff8f83c271e46792093749a15cc5e550f586ced2a8cce43bdc3722d0a",
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\bmstu_inverse_20261111\\georg\\plan.local.json": "7a99dd31d679f72f7d4a49cc323ecf41552cf5087a132238a65cb07c5d527e0e",
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\scorpion_inverse_20261111\\nik\\plan.local.json": "bcb70772fb07260209fcc1cbfbc5d759bf73885f006f4b34a8b1bf728c6bfeb2",
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\scorpion_inverse_20261111\\georg\\plan.local.json": "c498bc361365ea2f16fb20560c59f147227d1efe715f26d2f13d68ef9740a1b5"
+  },
+  "max_root_residual": 9.62586454988923e-10
+}

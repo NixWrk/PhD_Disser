@@ -1,0 +1,165 @@
+{
+  "scope": "numerical_checks_and_provenance_only",
+  "passed": true,
+  "independent_physiological_validation": false,
+  "global_individual_mesh_convergence_proven": false,
+  "observed_records": 37,
+  "observed_ensembles": 35,
+  "CT_apparent_records": 30,
+  "flat_apparent_records": 37,
+  "observed_by_series_subject": {
+    "bmstu/georg": 10,
+    "bmstu/nik": 9,
+    "scorpion/georg": 12,
+    "scorpion/nik": 6
+  },
+  "phantom_states": 216,
+  "uniform_flux_states": 20,
+  "sensitivity_coefficients": 350,
+  "inverse_cases": 40,
+  "stationarity_passed": 40,
+  "baseline_at_boundary": 26,
+  "pulse_curves_within_technical_bounds": 14,
+  "rank_deficient_cases": 1,
+  "direct_phase_contrast_checks": 28,
+  "max_direct_relative_linearization_error": 0.023528604845425637,
+  "max_matched_flat_relative_Z_error": 0.006521743730837137,
+  "max_material_quadrature_relative_Z_error": 0.00042521243863813396,
+  "full_FEM_numerical_QC_maxima": {
+    "system_relative_residual": 8.673743330280434e-12,
+    "reciprocity_ohm": 3.183231456205249e-12,
+    "homogeneous_scaling_identity_error_ohm": 1.8474111129762605e-12,
+    "homogeneous_identity_error_ohm": 3.2245850434264867e-10
+  },
+  "exit_manifests_checked": 14,
+  "images": [
+    {
+      "name": "bmstu_georg_apparent.png",
+      "width": 2040,
+      "height": 1360
+    },
+    {
+      "name": "bmstu_georg_inverse_methods.png",
+      "width": 2340,
+      "height": 1080
+    },
+    {
+      "name": "bmstu_georg_pulse_waves.png",
+      "width": 2040,
+      "height": 2176
+    },
+    {
+      "name": "bmstu_nik_apparent.png",
+      "width": 2040,
+      "height": 1360
+    },
+    {
+      "name": "bmstu_nik_inverse_methods.png",
+      "width": 2340,
+      "height": 1080
+    },
+    {
+      "name": "bmstu_nik_pulse_waves.png",
+      "width": 2040,
+      "height": 1632
+    },
+    {
+      "name": "cross_timebase_comparison.png",
+      "width": 2040,
+      "height": 1700
+    },
+    {
+      "name": "CT_factor_recovery.png",
+      "width": 2340,
+      "height": 1440
+    },
+    {
+      "name": "georg_left_electrode_plane.png",
+      "width": 1980,
+      "height": 1350
+    },
+    {
+      "name": "georg_right_electrode_plane.png",
+      "width": 1980,
+      "height": 1350
+    },
+    {
+      "name": "georg_sensitivity_all_placements.png",
+      "width": 2160,
+      "height": 2340
+    },
+    {
+      "name": "layer_factor_recovery.png",
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "name": "nik_left_electrode_plane.png",
+      "width": 1980,
+      "height": 1350
+    },
+    {
+      "name": "nik_right_electrode_plane.png",
+      "width": 1980,
+      "height": 1350
+    },
+    {
+      "name": "nik_sensitivity_all_placements.png",
+      "width": 2160,
+      "height": 2340
+    },
+    {
+      "name": "phantom_R400_s0.7_layer_factor_recovery.png",
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "name": "phantom_R800_s1_layer_factor_recovery.png",
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "name": "scorpion_georg_apparent.png",
+      "width": 2040,
+      "height": 1360
+    },
+    {
+      "name": "scorpion_georg_cross_ensembles.png",
+      "width": 2040,
+      "height": 680
+    },
+    {
+      "name": "scorpion_georg_cross_pulses.png",
+      "width": 2040,
+      "height": 1190
+    },
+    {
+      "name": "scorpion_georg_inverse_methods.png",
+      "width": 2340,
+      "height": 1080
+    },
+    {
+      "name": "scorpion_georg_pulse_waves.png",
+      "width": 2040,
+      "height": 1632
+    },
+    {
+      "name": "scorpion_nik_apparent.png",
+      "width": 2040,
+      "height": 1360
+    },
+    {
+      "name": "scorpion_nik_inverse_methods.png",
+      "width": 2340,
+      "height": 1080
+    },
+    {
+      "name": "scorpion_nik_pulse_waves.png",
+      "width": 2040,
+      "height": 1088
+    }
+  ],
+  "visual_review": "All figure families inspected; long Scorpion titles wrapped and cross-cycle ensembles added.",
+  "browser_interactive_scene_checked": false,
+  "producer_sha256": "ae3c344ba3ea903d47b29829918fd54cee46aa120d03ee80b54eeb4aa4c1683b"
+}

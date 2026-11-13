@@ -1,0 +1,31 @@
+{
+  "figures": [
+    {
+      "key": "nik_apparent",
+      "title": "Ник · Кажущиеся ρ и пульсовое Δρ",
+      "caption": ""
+    },
+    {
+      "key": "nik_lung",
+      "title": "Ник · Рассчитанные ρ и пульсовое Δρ лёгких",
+      "caption": "МГТУ / реокардиомонитор: опорная запись BMSTU-N-060, ρ₁ = 7,1465 Ом·м. Scorpion: опорная запись SCV2-N-006, ρ₁ = 6,9836 Ом·м."
+    },
+    {
+      "key": "georg_apparent",
+      "title": "Георгий · Кажущиеся ρ и пульсовое Δρ",
+      "caption": ""
+    },
+    {
+      "key": "georg_lung",
+      "title": "Георгий · Рассчитанные ρ и пульсовое Δρ лёгких",
+      "caption": "МГТУ / реокардиомонитор: опорная запись BMSTU-G-060, ρ₁ = 14,6762 Ом·м. Scorpion: опорная запись SCV2-G-010, ρ₁ = 8,1518 Ом·м."
+    }
+  ],
+  "formula_groups": 9,
+  "observations": 33,
+  "lung_cases": 66,
+  "h_from_larger_array_verified": true,
+  "solutions_sha256": "6ff9e2107ce773246b6048e00f07ebb87142ae347ff28ee8f05d5cd58b07e82b",
+  "observed_sha256": "c4542c2aa7b7b8b4a97ab32e78e26f5a8de6a85af0c56a1d4d5ca9e7c2ecaab4",
+  "standalone": true
+}

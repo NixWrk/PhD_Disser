@@ -1,0 +1,48 @@
+{
+  "calculations": 48,
+  "forward_curves": 24,
+  "points_per_curve": 151,
+  "all_tables_visible": true,
+  "standalone": true,
+  "sources": {
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\method_sets_20261112\\sequential_by_size\\checked.local.json": "c765753e9724a591cc93b68ea3b92e771f9a86bab1d5c07f5a75bff8fab54597",
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\bmstu_inverse_20261111\\georg\\plan.local.json": "7a99dd31d679f72f7d4a49cc323ecf41552cf5087a132238a65cb07c5d527e0e",
+    "D:\\Аспа\\Kalmykov_PhD\\MATLAB_TRKG4_real_subjects\\output\\exploratory\\scorpion_inverse_20261111\\georg\\plan.local.json": "c498bc361365ea2f16fb20560c59f147227d1efe715f26d2f13d68ef9740a1b5"
+  },
+  "browser_print_verified": false,
+  "full_FEM_recomputed": false,
+  "files": [
+    {
+      "name": "build.py",
+      "sha256": "2fd9a85c8215983755088ef9795d3587526f0eaf6cbc5cdea9ee3738d927eb79"
+    },
+    {
+      "name": "flat_forward_probes.csv",
+      "sha256": "d444fc6f076e0c4b3beb5541df934a8f268db74b626f276e06fb79852d099b8a"
+    },
+    {
+      "name": "flat_response_bmstu.png",
+      "sha256": "6df1d24969a107b04a043f7a235716f5b2aab17d6cf614143b6e4bc5b6d34354"
+    },
+    {
+      "name": "flat_response_bmstu.svg",
+      "sha256": "40f96e2694605038c7a3e54e51a607d2ecded87575056fcda62e5c04f00d4982"
+    },
+    {
+      "name": "flat_response_scorpion.png",
+      "sha256": "85dd131bbe0075b69f1c6f883cfb27d39a958886c1aa1737fdb4e2ee253f7c27"
+    },
+    {
+      "name": "flat_response_scorpion.svg",
+      "sha256": "3bc294f3f00cb2e7ab5fe29f61cd4ccab0f28721171ee999dc4f7b9bb48f8e40"
+    },
+    {
+      "name": "rho_each_calculation.csv",
+      "sha256": "c4c47dad398a3a3b96cfe9021947965bf1026a5e440ef0432598deb1f8adef16"
+    },
+    {
+      "name": "Георгий_расчёты_и_все_значения_ро.html",
+      "sha256": "a5c0d0bdb22f21f0ffff403a524de275c6333ce7a391f59f50aa066c9444468a"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "verified_cases": 12,
+  "verified_sensitivities": 60,
+  "verified_heart_direct_cases": 48,
+  "max_cpu_process_difference_ohm": 1.4495071809506044e-12,
+  "max_central_difference_error_ohm": 4.877753667642537e-06,
+  "max_integration_rule_difference_Z_ohm": 0.004848958087336541,
+  "max_integration_rule_difference_J_ohm": 0.007135457298758752,
+  "cpu_one_wall_s": 365.8669943999994,
+  "cpu_two_wall_s": 246.57447079999838,
+  "cpu_one_solve_s": 357.9296622,
+  "cpu_two_worker_solve_s": [
+    237.5711745,
+    237.8822288
+  ],
+  "cpu_first_baseline_seconds": 6.0597102,
+  "cpu_one_peak_gib": 4.136615753173828,
+  "cpu_two_peak_gib": [
+    4.126300811767578,
+    4.126209259033203
+  ],
+  "gpu": {
+    "stage": "gpu_retry",
+    "wall_s": 54.78176169999642,
+    "workers": [
+      {
+        "name": "gpu_retry_1",
+        "exit_code": 1,
+        "timed_out": false,
+        "wall_s": 27.382013599999482,
+        "peak_process_tree_rss_gib": 2.1846961975097656,
+        "memory_samples": 54,
+        "output_present": false,
+        "logical_host_threads": 6
+      },
+      {
+        "name": "gpu_retry_2",
+        "exit_code": 1,
+        "timed_out": false,
+        "wall_s": 27.392428999999538,
+        "peak_process_tree_rss_gib": 2.1834335327148438,
+        "memory_samples": 54,
+        "output_present": false,
+        "logical_host_threads": 6
+      }
+    ]
+  },
+  "gpu_material_workers": [
+    {
+      "device": "NVIDIA RTX 6000 Ada Generation",
+      "elements": 179109,
+      "seconds": 1.4953430000023218,
+      "peak_allocated_bytes": 218382336
+    },
+    {
+      "device": "NVIDIA GeForce RTX 4080",
+      "elements": 179109,
+      "seconds": 2.18795880000107,
+      "peak_allocated_bytes": 218382336
+    }
+  ],
+  "gpu_material_sampling_s": 2.1965060999937123,
+  "material_preparation_s": 20.215604400000302,
+  "material_cpu_check_elements": 512,
+  "mesh_sha256": "4c7d053ceed3aaee7f5e835c4591b0dfbb839cdcbbe6498f79858028dc190b0c",
+  "measured_pulse_csv_sha256": "80d1a01dc418ed3b0d9a96dab1b41c615c7709d5d91ddfe12c1c7c8a57e5906f",
+  "speedup": 1.4837991670952895
+}

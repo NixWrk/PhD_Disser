@@ -1,0 +1,7 @@
+record_id,size_mm,channel,fs_hz,start_s,end_s,Z0_ohm,rho_apparent_flat,pulse_delta_rho_flat,n_cycles,qrs_F1,status,reference_ECG_channel,current_working_rate
+SCV2-G-006,140,1,1000,13.6,15.2,76.83099,12.648592912735861,,0,0.4,no_usable_QC_ensemble,1,False
+SCV2-G-006,140,2,1000,13.6,15.2,81.514915,13.419701817603366,,0,0.4,no_usable_QC_ensemble,1,False
+SCV2-G-006,140,1,400,31.0,41.0,76.817635,12.64639429524636,0.010811598151900869,9,0.96,conditional_timebase_and_candidate_QRS,1,True
+SCV2-G-006,140,2,400,31.0,41.0,81.514915,13.419701817603366,0.005714179183219278,9,0.96,conditional_timebase_and_candidate_QRS,1,True
+SCV2-G-011,60,1,1000,31.0,42.0,97.17154500000001,6.7985411645116764,,0,0.5185185185185185,no_usable_QC_ensemble,,True
+SCV2-G-011,60,2,1000,31.0,42.0,68.82398,4.81522302784759,,0,0.5185185185185185,no_usable_QC_ensemble,,True

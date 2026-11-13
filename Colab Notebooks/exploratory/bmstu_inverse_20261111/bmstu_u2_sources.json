@@ -1,0 +1,54 @@
+{
+  "files": [
+    {
+      "file": "plan.local.json",
+      "sha256": "7a99dd31d679f72f7d4a49cc323ecf41552cf5087a132238a65cb07c5d527e0e"
+    },
+    {
+      "file": "baselines.local.json",
+      "sha256": "2acb5e6a5eca44229f5cb520bb11a82c104d09b30046ee4641add46170e9848e"
+    },
+    {
+      "file": "pulse_merged.local.json",
+      "sha256": "51e34c5d2a5c2570f502381158de05ac61151dbcfae9bc951f67da12031ea62e"
+    },
+    {
+      "file": "holdout_merged.local.json",
+      "sha256": "4698e6b4fff0e3df730467eb095a11bec5fc040ef3cdecd3dd77160a4b93a708"
+    },
+    {
+      "file": "pulse_separate.local.json",
+      "sha256": "38699e9de386c336e9879314ee9a8ec5577a6804af63906ef75a9d2db6f033a4"
+    },
+    {
+      "file": "holdout_separate.local.json",
+      "sha256": "e6a25de971fc5fcfedd4e61d3052df74ae2afc0733895f7d5fc852e32af04950"
+    },
+    {
+      "file": "pulse_five.local.json",
+      "sha256": "0c81da56ea110a3f6f1798c42298cece8f57aceefe40b6a01a0092e35b9bee72"
+    },
+    {
+      "file": "holdout_five.local.json",
+      "sha256": "dacd3095a6d7894e8d56ecaa304242453f526c20b1eee119ddaaea85bff740d0"
+    },
+    {
+      "file": "pairs.local.json",
+      "sha256": "ce6e54a30b2f47e76bf5848733f79a29644d0f8725f321c28a0b5e0bdec0b0c0"
+    },
+    {
+      "file": "synthetic.local.json",
+      "sha256": "e1c021740849b961e1cf1bbcb676513a6e5ee705812a90f93f186768d7b32657"
+    },
+    {
+      "file": "synthetic_controlled.local.json",
+      "sha256": "d8734ecb666e28588d2ceaadea693c29cb2923a8f18271f2b559ffda656e7ae5"
+    },
+    {
+      "file": "heldout_validation.local.json",
+      "sha256": "a810c9eb9badf7b5d248c89bd5bb54fafc368100104c9470a457074eeff7a234"
+    }
+  ],
+  "physiological_validation": false,
+  "global_mesh_convergence_proven": false
+}

@@ -1,0 +1,554 @@
+{
+  "full_forward_cases": 1686,
+  "baseline_fits": 12,
+  "accepted_baseline_fits": 12,
+  "controlled_synthetic_fits": 24,
+  "accepted_controlled_synthetic_fits": 24,
+  "compared_pairs": 94,
+  "heldout_initializations_independent": true,
+  "max_system_relative_residual": 1.0200773216391653e-12,
+  "max_reciprocity_ohm": 1.7053025658242404e-13,
+  "projected_operator_derivative_checks": [
+    {
+      "series": "BMSTU",
+      "participant": "U1",
+      "model": "merged",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 3.0323439119683826e-06,
+      "max_error_scaled": 1.2621006705136203e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 2.7290171068727886e-05,
+          "max_tolerance_ratio": 0.010132718280981756,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 3.0323439119683826e-06,
+          "max_tolerance_ratio": 0.001223868482008415,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 2.677902912751051e-07,
+          "max_tolerance_ratio": 0.0028555832778322217,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 5.962495208677865e-08,
+          "max_tolerance_ratio": 0.008567889397458063,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 6.132161303185057e-07,
+          "max_tolerance_ratio": 0.12287878871096174,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 2.036415480688447e-11
+    },
+    {
+      "series": "BMSTU",
+      "participant": "U1",
+      "model": "separate",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 8.076792965994173e-06,
+      "max_error_scaled": 4.0315013708157815e-05,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 7.261368435251825e-05,
+          "max_tolerance_ratio": 0.008835882522280033,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 8.076792965994173e-06,
+          "max_tolerance_ratio": 0.01923990767707633,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 7.286394776429006e-07,
+          "max_tolerance_ratio": 0.10118807384964773,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 3.515537159159976e-07,
+          "max_tolerance_ratio": 0.18366788303552067,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 2.697433400200566e-06,
+          "max_tolerance_ratio": 2.191402959987845,
+          "passed": false
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 1.3532996945286868e-10
+    },
+    {
+      "series": "BMSTU",
+      "participant": "U1",
+      "model": "five",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 1.0082720933723976e-05,
+      "max_error_scaled": 0.010017354738944051,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 9.086747226660918e-05,
+          "max_tolerance_ratio": 0.01215455012817115,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 1.0082720933723976e-05,
+          "max_tolerance_ratio": 0.05679413154775236,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 8.17887894299929e-07,
+          "max_tolerance_ratio": 0.19183438438238773,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 5.588866061057018e-07,
+          "max_tolerance_ratio": 0.5460779108319175,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 5.22658895329986e-06,
+          "max_tolerance_ratio": 5.049312262852695,
+          "passed": false
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 2.894466888392344e-10
+    },
+    {
+      "series": "BMSTU",
+      "participant": "U2",
+      "model": "merged",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 9.96174648548731e-06,
+      "max_error_scaled": 5.870738335807875e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 8.941719789845592e-05,
+          "max_tolerance_ratio": 0.008173261197083365,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 9.96174648548731e-06,
+          "max_tolerance_ratio": 0.004410027058472292,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 8.793476524715516e-07,
+          "max_tolerance_ratio": 0.022993004081768437,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 2.5331004430140247e-07,
+          "max_tolerance_ratio": 0.03483329412939597,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 2.6391240351697487e-06,
+          "max_tolerance_ratio": 0.5690901680219589,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 1.5197088032437023e-10
+    },
+    {
+      "series": "BMSTU",
+      "participant": "U2",
+      "model": "separate",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 2.7460693843295303e-06,
+      "max_error_scaled": 8.787216175672188e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 2.4717310793676006e-05,
+          "max_tolerance_ratio": 0.009355442858971313,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 2.7460693843295303e-06,
+          "max_tolerance_ratio": 0.005114406065127349,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 2.530591416416428e-07,
+          "max_tolerance_ratio": 0.016880494000260603,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 9.780604415254857e-08,
+          "max_tolerance_ratio": 0.04312577727522202,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 8.200024979032605e-07,
+          "max_tolerance_ratio": 0.3686110481774771,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 3.399236447876319e-11
+    },
+    {
+      "series": "BMSTU",
+      "participant": "U2",
+      "model": "five",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 2.7123605264023354e-06,
+      "max_error_scaled": 3.582359902879047e-06,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 2.4421961164478034e-05,
+          "max_tolerance_ratio": 0.00959033464179436,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 2.7123605264023354e-06,
+          "max_tolerance_ratio": 0.005015027161470625,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 2.796620890421764e-07,
+          "max_tolerance_ratio": 0.03652200533764737,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 1.289217266275955e-07,
+          "max_tolerance_ratio": 0.0616732068657117,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 1.0156779058634324e-06,
+          "max_tolerance_ratio": 0.5187868785883144,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 3.5981884138891473e-11
+    },
+    {
+      "series": "Scorpion",
+      "participant": "U1",
+      "model": "merged",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 1.7363203994591458e-06,
+      "max_error_scaled": 8.924237216785504e-08,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 1.5625720841683233e-05,
+          "max_tolerance_ratio": 0.007770640818672828,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 1.7363203994591458e-06,
+          "max_tolerance_ratio": 0.0008650486188577058,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 1.5638126171779732e-07,
+          "max_tolerance_ratio": 0.0004073162485573024,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 1.7517521655463497e-08,
+          "max_tolerance_ratio": 0.0005890199982242237,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 2.1977243136461766e-08,
+          "max_tolerance_ratio": 0.002323135977068588,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 1.4637180356658064e-12
+    },
+    {
+      "series": "Scorpion",
+      "participant": "U1",
+      "model": "separate",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 3.0840033033996406e-06,
+      "max_error_scaled": 1.3159263941338196e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 2.7757415061557822e-05,
+          "max_tolerance_ratio": 0.01183514781408304,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 3.0840033033996406e-06,
+          "max_tolerance_ratio": 0.001314872795567489,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 2.773595042526722e-07,
+          "max_tolerance_ratio": 0.00011793909765001494,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 3.1440656300674164e-08,
+          "max_tolerance_ratio": 0.0001081644796295741,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 2.4888701766201393e-08,
+          "max_tolerance_ratio": 0.002613756702435236,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 5.186961971048731e-13
+    },
+    {
+      "series": "Scorpion",
+      "participant": "U1",
+      "model": "five",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 3.1048855717585866e-06,
+      "max_error_scaled": 1.2681951383434267e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 2.794389168059297e-05,
+          "max_tolerance_ratio": 0.011404739523286378,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 3.1048855717585866e-06,
+          "max_tolerance_ratio": 0.001267184687622787,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 2.7936265212247235e-07,
+          "max_tolerance_ratio": 0.0004557209359832059,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 3.273326143471422e-08,
+          "max_tolerance_ratio": 0.00016600810827562858,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 1.677516436870974e-08,
+          "max_tolerance_ratio": 0.0065826539242571,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 7.105427357601002e-13
+    },
+    {
+      "series": "Scorpion",
+      "participant": "U2",
+      "model": "merged",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 5.923621017700498e-06,
+      "max_error_scaled": 1.0615900491372331e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 5.3315139879828166e-05,
+          "max_tolerance_ratio": 0.008464238276786655,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 5.923621017700498e-06,
+          "max_tolerance_ratio": 0.0009413617480585606,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 5.334556760772102e-07,
+          "max_tolerance_ratio": 0.0006056563827662203,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 5.727360985474661e-08,
+          "max_tolerance_ratio": 0.0007091258604316529,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 2.9914676347164715e-08,
+          "max_tolerance_ratio": 0.012777365072246485,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 2.2168933355715126e-12
+    },
+    {
+      "series": "Scorpion",
+      "participant": "U2",
+      "model": "separate",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 4.121216434782582e-06,
+      "max_error_scaled": 1.3996829209919052e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 3.709092754888843e-05,
+          "max_tolerance_ratio": 0.008271007378616572,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 4.121216434782582e-06,
+          "max_tolerance_ratio": 0.0008811470419028743,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 3.706592508478934e-07,
+          "max_tolerance_ratio": 0.0005409058702096373,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 3.8267344848463836e-08,
+          "max_tolerance_ratio": 0.00195903153727552,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 3.329353148728842e-08,
+          "max_tolerance_ratio": 0.015929073688946145,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 2.0818902157770935e-11
+    },
+    {
+      "series": "Scorpion",
+      "participant": "U2",
+      "model": "five",
+      "logrho_step": 0.001,
+      "max_finite_difference_error_ohm": 4.091271932793461e-06,
+      "max_error_scaled": 1.7813964341389803e-07,
+      "finite_difference_check_passed": true,
+      "confirmation_logrho_step": 0.0003,
+      "step_study": [
+        {
+          "logrho_step": 0.003,
+          "max_error_ohm": 3.6821923302454707e-05,
+          "max_tolerance_ratio": 0.008501989304378753,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.001,
+          "max_error_ohm": 4.091271932793461e-06,
+          "max_tolerance_ratio": 0.0009616913397993963,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0003,
+          "max_error_ohm": 3.6856327767509356e-07,
+          "max_tolerance_ratio": 0.00041359491766148655,
+          "passed": true
+        },
+        {
+          "logrho_step": 0.0001,
+          "max_error_ohm": 4.346628657003748e-08,
+          "max_tolerance_ratio": 0.002804596326247972,
+          "passed": true
+        },
+        {
+          "logrho_step": 1e-05,
+          "max_error_ohm": 4.6827157262896435e-08,
+          "max_tolerance_ratio": 0.02000130131051482,
+          "passed": true
+        }
+      ],
+      "finite_difference_tolerance": "1e-6_ohm_plus_1e-4_absJ",
+      "final_projection_Z_error_ohm": 1.0601297617540695e-11
+    }
+  ],
+  "physiological_validation": false,
+  "global_mesh_convergence_proven": false,
+  "frozen_canonical_kernel_and_pulse_inputs_verified": true,
+  "code_hashes": {
+    "analyze.py": "cda8ba1cacc5a1100ca12e5f7572a46ffb229de7d00ef81a37d3bc1291dcf248",
+    "export.py": "22b885bde52b86bf012fe9b8a79f4b33f5342e8003e311bddaab2606283f3ae5",
+    "refine_synthetic.py": "b35d77e4fb345cb7d5344f02eb8471b1eb3ae7087ae829630904f4a9b550f8e2",
+    "run.py": "066be8250ab1f78a3258ee3572cd3541c45d192539f4f8d6e21fd433c28af2d5",
+    "scorpion.py": "388dfc7595001685f7dff3f6471015c7bd32e62d831134296e3fec5fdf3ed319",
+    "study.py": "c089e60c6bd6ebe61dbb365784754bb6a918c5f24ebbb20aba1667376fc04ad7",
+    "uncertainty.py": "35b4bd8a9f18e3576687c95d0d9486fa4a224ffbc9fec0a9190412622f8524c6",
+    "validate_holdouts.py": "d66a0ef4961e8edc05a3b8d76ea8547547cc30b2f6828884092ea1e34373c3c7"
+  }
+}

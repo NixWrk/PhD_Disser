@@ -1,0 +1,14 @@
+{
+  "same_model_exact_recovery_passed": true,
+  "unit_check": {
+    "homogeneous_rho": 5.0,
+    "minimum_finite_to_point_ratio": 1.0018515862898694,
+    "maximum_finite_to_point_ratio": 1.0150407143921898,
+    "homogeneous_scale_3_passed": true
+  },
+  "inputs": 64,
+  "flat_profile_cases": 280,
+  "tissue_model_baselines": 12,
+  "FEM_fixed12_full_checks": 6,
+  "status": "numerical_checks_not_physiological_validation"
+}

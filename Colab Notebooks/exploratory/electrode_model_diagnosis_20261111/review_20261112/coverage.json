@@ -1,0 +1,461 @@
+{
+  "audit_items": 19,
+  "formula_cards": 31,
+  "equations": 74,
+  "new_figures": 4,
+  "all_inverse_cases": 40,
+  "baseline_boundary_cases": 26,
+  "all_tissue_rows": 164,
+  "embedded_images": 78,
+  "frozen_numerical_outputs_unchanged": true,
+  "numerical_models_recomputed": false,
+  "browser_print_render_verified": false,
+  "math_sizes": [
+    {
+      "key": "F01_01",
+      "width_pt": 236.0,
+      "height_pt": 19.0
+    },
+    {
+      "key": "F01_02",
+      "width_pt": 145.0,
+      "height_pt": 21.0
+    },
+    {
+      "key": "F01_03",
+      "width_pt": 226.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F02_01",
+      "width_pt": 169.0,
+      "height_pt": 20.0
+    },
+    {
+      "key": "F02_02",
+      "width_pt": 155.0,
+      "height_pt": 19.0
+    },
+    {
+      "key": "F03_01",
+      "width_pt": 138.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F03_02",
+      "width_pt": 147.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F04_01",
+      "width_pt": 207.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F04_02",
+      "width_pt": 146.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F04_03",
+      "width_pt": 175.0,
+      "height_pt": 39.0
+    },
+    {
+      "key": "F05_01",
+      "width_pt": 217.0,
+      "height_pt": 21.0
+    },
+    {
+      "key": "F05_02",
+      "width_pt": 196.0,
+      "height_pt": 20.0
+    },
+    {
+      "key": "F05_03",
+      "width_pt": 271.0,
+      "height_pt": 17.0
+    },
+    {
+      "key": "F05_04",
+      "width_pt": 271.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F06_01",
+      "width_pt": 108.0,
+      "height_pt": 23.0
+    },
+    {
+      "key": "F06_02",
+      "width_pt": 367.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F07_01",
+      "width_pt": 262.0,
+      "height_pt": 37.0
+    },
+    {
+      "key": "F07_02",
+      "width_pt": 267.0,
+      "height_pt": 31.0
+    },
+    {
+      "key": "F08_01",
+      "width_pt": 205.0,
+      "height_pt": 16.0
+    },
+    {
+      "key": "F08_02",
+      "width_pt": 121.0,
+      "height_pt": 17.0
+    },
+    {
+      "key": "F08_03",
+      "width_pt": 158.0,
+      "height_pt": 27.0
+    },
+    {
+      "key": "F08_04",
+      "width_pt": 123.0,
+      "height_pt": 27.0
+    },
+    {
+      "key": "F09_01",
+      "width_pt": 191.0,
+      "height_pt": 27.0
+    },
+    {
+      "key": "F09_02",
+      "width_pt": 151.0,
+      "height_pt": 23.0
+    },
+    {
+      "key": "F10_01",
+      "width_pt": 175.0,
+      "height_pt": 23.0
+    },
+    {
+      "key": "F10_02",
+      "width_pt": 61.0,
+      "height_pt": 21.0
+    },
+    {
+      "key": "F11_01",
+      "width_pt": 268.0,
+      "height_pt": 19.0
+    },
+    {
+      "key": "F11_02",
+      "width_pt": 238.0,
+      "height_pt": 26.0
+    },
+    {
+      "key": "F11_03",
+      "width_pt": 211.0,
+      "height_pt": 38.0
+    },
+    {
+      "key": "F12_01",
+      "width_pt": 242.0,
+      "height_pt": 19.0
+    },
+    {
+      "key": "F12_02",
+      "width_pt": 208.0,
+      "height_pt": 22.0
+    },
+    {
+      "key": "F12_03",
+      "width_pt": 67.0,
+      "height_pt": 20.0
+    },
+    {
+      "key": "F13_01",
+      "width_pt": 127.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F13_02",
+      "width_pt": 170.0,
+      "height_pt": 22.0
+    },
+    {
+      "key": "F13_03",
+      "width_pt": 216.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F14_01",
+      "width_pt": 289.0,
+      "height_pt": 23.0
+    },
+    {
+      "key": "F14_02",
+      "width_pt": 150.0,
+      "height_pt": 17.0
+    },
+    {
+      "key": "F15_01",
+      "width_pt": 153.0,
+      "height_pt": 24.0
+    },
+    {
+      "key": "F15_02",
+      "width_pt": 62.0,
+      "height_pt": 24.0
+    },
+    {
+      "key": "F16_01",
+      "width_pt": 105.0,
+      "height_pt": 37.0
+    },
+    {
+      "key": "F16_02",
+      "width_pt": 241.0,
+      "height_pt": 26.0
+    },
+    {
+      "key": "F17_01",
+      "width_pt": 189.0,
+      "height_pt": 39.0
+    },
+    {
+      "key": "F18_01",
+      "width_pt": 265.0,
+      "height_pt": 27.0
+    },
+    {
+      "key": "F18_02",
+      "width_pt": 121.0,
+      "height_pt": 27.0
+    },
+    {
+      "key": "F19_01",
+      "width_pt": 208.0,
+      "height_pt": 29.0
+    },
+    {
+      "key": "F19_02",
+      "width_pt": 185.0,
+      "height_pt": 13.0
+    },
+    {
+      "key": "F20_01",
+      "width_pt": 282.0,
+      "height_pt": 17.0
+    },
+    {
+      "key": "F20_02",
+      "width_pt": 256.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F21_01",
+      "width_pt": 84.0,
+      "height_pt": 17.0
+    },
+    {
+      "key": "F21_02",
+      "width_pt": 286.0,
+      "height_pt": 30.0
+    },
+    {
+      "key": "F22_01",
+      "width_pt": 259.0,
+      "height_pt": 20.0
+    },
+    {
+      "key": "F22_02",
+      "width_pt": 129.0,
+      "height_pt": 45.0
+    },
+    {
+      "key": "F23_01",
+      "width_pt": 296.0,
+      "height_pt": 14.0
+    },
+    {
+      "key": "F23_02",
+      "width_pt": 158.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F24_01",
+      "width_pt": 235.0,
+      "height_pt": 29.0
+    },
+    {
+      "key": "F24_02",
+      "width_pt": 79.0,
+      "height_pt": 23.0
+    },
+    {
+      "key": "F25_01",
+      "width_pt": 266.0,
+      "height_pt": 41.0
+    },
+    {
+      "key": "F25_02",
+      "width_pt": 246.0,
+      "height_pt": 36.0
+    },
+    {
+      "key": "F26_01",
+      "width_pt": 215.0,
+      "height_pt": 27.0
+    },
+    {
+      "key": "F26_02",
+      "width_pt": 347.0,
+      "height_pt": 13.0
+    },
+    {
+      "key": "F26_03",
+      "width_pt": 112.0,
+      "height_pt": 23.0
+    },
+    {
+      "key": "F27_01",
+      "width_pt": 165.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F27_02",
+      "width_pt": 174.0,
+      "height_pt": 26.0
+    },
+    {
+      "key": "F27_03",
+      "width_pt": 151.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F28_01",
+      "width_pt": 227.0,
+      "height_pt": 26.0
+    },
+    {
+      "key": "F28_02",
+      "width_pt": 251.0,
+      "height_pt": 25.0
+    },
+    {
+      "key": "F29_01",
+      "width_pt": 319.0,
+      "height_pt": 44.0
+    },
+    {
+      "key": "F29_02",
+      "width_pt": 197.0,
+      "height_pt": 44.0
+    },
+    {
+      "key": "F29_03",
+      "width_pt": 195.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F30_01",
+      "width_pt": 158.0,
+      "height_pt": 21.0
+    },
+    {
+      "key": "F30_02",
+      "width_pt": 216.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F30_03",
+      "width_pt": 108.0,
+      "height_pt": 17.0
+    },
+    {
+      "key": "F31_01",
+      "width_pt": 302.0,
+      "height_pt": 15.0
+    },
+    {
+      "key": "F31_02",
+      "width_pt": 303.0,
+      "height_pt": 18.0
+    }
+  ],
+  "figures": [
+    {
+      "key": "back_signals_nik",
+      "title": "Ник: рассчитанные сигналы на спине",
+      "caption": "Базовый сигнал и разность двух заданных состояний на одной геометрии. Сплошные линии — сохранённый КТ/FEM-расчёт. Пунктир — сигналы после отдельного подбора двух ρ плоской модели в каждом состоянии; h взято по медиане лучей для каждого размера в плоскости электродов. Близость линий не означает правильность восстановленных тканей. Это вычислительный опыт, не запись пульса.",
+      "source": "back_placements_20261111: base/pulse_plus/pulse_minus; *_uniform_comparison.local.json"
+    },
+    {
+      "key": "back_signals_georg",
+      "title": "Георгий: рассчитанные сигналы на спине",
+      "caption": "Базовый сигнал и разность двух заданных состояний на одной геометрии. Сплошные линии — сохранённый КТ/FEM-расчёт. Пунктир — сигналы после отдельного подбора двух ρ плоской модели в каждом состоянии; h взято по медиане лучей для каждого размера в плоскости электродов. Близость линий не означает правильность восстановленных тканей. Это вычислительный опыт, не запись пульса.",
+      "source": "back_placements_20261111: base/pulse_plus/pulse_minus; *_uniform_comparison.local.json"
+    },
+    {
+      "key": "five_free_base",
+      "title": "Пять свободных тканей: базовые кандидаты",
+      "caption": "Показаны все пять параметров диагностической инверсии. Красный крест — техническая граница 0,1 или 100 Ом·м. Три решения граничные; четвёртое имеет лишь три независимых наблюдения на пять неизвестных. Ни одно не подтверждает свойства всех тканей. Вертикальная шкала логарифмическая. Мягкие ткани показаны без отдельно выделенного жира.",
+      "source": "tissue_estimates_and_pulses.csv; inverse_method_comparison.csv"
+    },
+    {
+      "key": "five_free_pulse",
+      "title": "Пять свободных тканей: пульсовые размахи",
+      "caption": "Размах локально восстановленной кривой каждой ткани. Большие значения — проявление неустойчивого или неприемлемого решения, не оценка физиологической нормы. У Ника/Scorpion дополнительно ненадёжен пульсовый вход 60 мм. Вертикальная шкала логарифмическая. Мягкие ткани показаны без отдельно выделенного жира.",
+      "source": "tissue_estimates_and_pulses.csv; inverse_method_comparison.csv"
+    }
+  ],
+  "sources": [
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/apparent_values.csv",
+      "sha256": "8381d07c56b609d023d61727554b7fa344fe021a5207c6cbb944ffcd258058fb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/inverse_method_comparison.csv",
+      "sha256": "55995c7092801cdb235d572c033d056ce47810ea5898e8a9dbe38c4aab8d328d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sensitivity_all_placements.csv",
+      "sha256": "ecd13760f96e65b34159c231e9a1968126559651e63496a8c1a43dd2c189d582"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/tissue_estimates_and_pulses.csv",
+      "sha256": "b4d42ba0858a46ac29aa531238e1627c08399602964bf94b1ed069c40fdb4d4f"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/back_placements_20261111/georg/refined2p12/base.local.json",
+      "sha256": "6822b76c5c279106fa19470e121652b26ecffd484bac200937eb2357aa97d06b"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/back_placements_20261111/georg/refined2p12/pulse_minus.local.json",
+      "sha256": "cc58eca7dab7bf48f9b1a24218ec6f6560a37537c1eecf03fd2b9a08b7ced1c8"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/back_placements_20261111/georg/refined2p12/pulse_plus.local.json",
+      "sha256": "c78e2880cfea9a17eb1302a0266ece9f6d4f9582613868680f8a8f558bca01c1"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/back_placements_20261111/nik/refined2p12_r8/base.local.json",
+      "sha256": "518ae1f800f9cb60b52f2d8e16ef37b3fa03c0824d104b30bc355bf8923f27ca"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/back_placements_20261111/nik/refined2p12_r8/pulse_minus.local.json",
+      "sha256": "2f85cf6a6d7eab9854a79fa81e6c1c60836beed0d3bcaa94395c602308b4fd09"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/back_placements_20261111/nik/refined2p12_r8/pulse_plus.local.json",
+      "sha256": "cb636fd39f0bb66ad4d019124aba429e0d3ae1b61e148aab71bacbd2faee6eeb"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/electrode_model_diagnosis_20261111/georg_uniform_comparison.local.json",
+      "sha256": "d8785a3f732ca6c5b438e6141ab6fb4d1f29f4b216ebbe51d3157eab46806025"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/output/exploratory/electrode_model_diagnosis_20261111/nik_uniform_comparison.local.json",
+      "sha256": "ea828cc7ed8488621c695da296350ab6c5125f414ada835cda50d3d0884a760e"
+    }
+  ]
+}

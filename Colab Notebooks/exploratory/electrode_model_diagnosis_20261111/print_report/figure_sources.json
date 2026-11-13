@@ -1,0 +1,221 @@
+{
+  "sources": [
+    {
+      "path": "Colab Notebooks\\exploratory\\back_placements_20261111\\georg_back_view.png",
+      "sha256": "587b689bee5e9bfee7585b60dea1028e47cdfb87ecdabe32fbb3c419e8434980"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\back_placements_20261111\\nik_back_view.png",
+      "sha256": "6ac68310e3e6e44e75bed67be22c538e5b0f6e3c9c88da5f9acdd6e1c52f892c"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\apparent_values.csv",
+      "sha256": "8381d07c56b609d023d61727554b7fa344fe021a5207c6cbb944ffcd258058fb"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\electrode_and_tissue_controls.csv",
+      "sha256": "10eedfe7a9b037f3dc4f87afa7a96758a404372c3623efacf4907cdb149ff74b"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\inverse_method_comparison.csv",
+      "sha256": "55995c7092801cdb235d572c033d056ce47810ea5898e8a9dbe38c4aab8d328d"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\layer_factor_controls.csv",
+      "sha256": "6d353d83f8eaa216fbfd17a5f4d0e36cde3926e97e828b0d2a917c1e9aeee52a"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\layer_numerical_controls.csv",
+      "sha256": "03436365a23cbd6c2d1907d7732d9ab90988906419c31f1d54b800c4f0b21c85"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\model_transfer_coefficients.csv",
+      "sha256": "a97216c51830a211679992e025bf830443aca0e567d647d930ac173b10834773"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\sampling_check_nik\\sampling_and_quality.csv",
+      "sha256": "cc4ba1e7e5bade3b88001394c0454af305c4616a84c97ec7a1a6658089cd18ac"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\electrode_model_diagnosis_20261111\\sensitivity_all_placements.csv",
+      "sha256": "ecd13760f96e65b34159c231e9a1968126559651e63496a8c1a43dd2c189d582"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\flat_ct_comparison_20261111\\summary.csv",
+      "sha256": "c401aea028a8cf7c239553f76c559cf3430d017f1f956d62f265d1ff96dbd21c"
+    },
+    {
+      "path": "Colab Notebooks\\exploratory\\rho_overestimation_20261111\\real_FEM_profiles.csv",
+      "sha256": "6ea1222c1176007cda93fdf58b901ff0f915d1e6115af829fc614173f5876d02"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\back_placements_20261111\\georg\\refined2p12\\plan.local.json",
+      "sha256": "de0820fd03eb1cce8879bd0de6d3c560bed3eff61f9ecd6f8de9e9c24e5db33e"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\back_placements_20261111\\nik\\refined2p12_r8\\plan.local.json",
+      "sha256": "e5e0b4f088818252ddc344bd04347616344924786625a71d9b17d3089dcbcb82"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\georg_left_plane.npz",
+      "sha256": "41bee7028354c3f2f62f1438275c1034952482c9c9b79ffc82a942b9122af16a"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\georg_planes.local.json",
+      "sha256": "0dce917ceecc94d0a9225622b63b7aaf5c25ba072866e3b8cb1b34a59f5513b2"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\georg_right_plane.npz",
+      "sha256": "16a124f5bb0c5dec4cd42ef86208f7f2ee009fa81fa95e1e4e1150617b9a62d7"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\nik_left_plane.npz",
+      "sha256": "2bc07f065877b57f484b30c099fb1ac49b8185898343d0dfa1782a51f9f76a9f"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\nik_planes.local.json",
+      "sha256": "075b3f0f06fe47dc4da0a5273ef0e14c02c90b48c6ca9d1376b98d6bd4b46ce1"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\nik_right_plane.npz",
+      "sha256": "82f6ad98177d75a57d5e05ad83e90136fd0eec7a7c7c1623995dcce0dadcaa65"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects\\output\\exploratory\\electrode_model_diagnosis_20261111\\observed.local.json",
+      "sha256": "c4542c2aa7b7b8b4a97ab32e78e26f5a8de6a85af0c56a1d4d5ca9e7c2ecaab4"
+    }
+  ],
+  "producer_sha256": "b354c6e88e511200c21455e25b2fa51e7b2628f3dab684f1316565ecaf7bad2e",
+  "pulse_pages": [
+    {
+      "name": "pulses_bmstu_nik_1",
+      "series": "bmstu",
+      "subject": "nik",
+      "ids": [
+        "BMSTU-N-050",
+        "BMSTU-N-060",
+        "BMSTU-N-070",
+        "BMSTU-N-080",
+        "BMSTU-N-090",
+        "BMSTU-N-110"
+      ],
+      "sizes": [
+        50,
+        60,
+        70,
+        80,
+        90,
+        110
+      ]
+    },
+    {
+      "name": "pulses_bmstu_nik_2",
+      "series": "bmstu",
+      "subject": "nik",
+      "ids": [
+        "BMSTU-N-120",
+        "BMSTU-N-130",
+        "BMSTU-N-140"
+      ],
+      "sizes": [
+        120,
+        130,
+        140
+      ]
+    },
+    {
+      "name": "pulses_bmstu_georg_1",
+      "series": "bmstu",
+      "subject": "georg",
+      "ids": [
+        "BMSTU-G-050",
+        "BMSTU-G-060",
+        "BMSTU-G-070",
+        "BMSTU-G-080",
+        "BMSTU-G-090",
+        "BMSTU-G-100"
+      ],
+      "sizes": [
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ]
+    },
+    {
+      "name": "pulses_bmstu_georg_2",
+      "series": "bmstu",
+      "subject": "georg",
+      "ids": [
+        "BMSTU-G-110",
+        "BMSTU-G-120",
+        "BMSTU-G-130",
+        "BMSTU-G-140"
+      ],
+      "sizes": [
+        110,
+        120,
+        130,
+        140
+      ]
+    },
+    {
+      "name": "pulses_scorpion_nik_1",
+      "series": "scorpion",
+      "subject": "nik",
+      "ids": [
+        "SCV2-N-008",
+        "SCV2-N-007",
+        "SCV2-N-006",
+        "SCV2-N-005",
+        "SCV2-N-001",
+        "SCV2-N-003"
+      ],
+      "sizes": [
+        60,
+        60,
+        60,
+        100,
+        140,
+        140
+      ]
+    },
+    {
+      "name": "pulses_scorpion_georg_1",
+      "series": "scorpion",
+      "subject": "georg",
+      "ids": [
+        "SCV2-G-010",
+        "SCV2-G-009",
+        "SCV2-G-008",
+        "SCV2-G-007",
+        "SCV2-G-002",
+        "SCV2-G-004"
+      ],
+      "sizes": [
+        60,
+        80,
+        100,
+        120,
+        140,
+        140
+      ]
+    },
+    {
+      "name": "pulses_scorpion_georg_2",
+      "series": "scorpion",
+      "subject": "georg",
+      "ids": [
+        "SCV2-G-003",
+        "SCV2-G-005_ch2"
+      ],
+      "sizes": [
+        140,
+        140
+      ]
+    }
+  ],
+  "forward_or_inverse_recomputed": false
+}

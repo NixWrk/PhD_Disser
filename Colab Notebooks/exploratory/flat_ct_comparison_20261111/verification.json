@@ -1,0 +1,245 @@
+{
+  "checks": [
+    {
+      "series": "bmstu",
+      "subject": "nik",
+      "h_mm": 56.5,
+      "max_disk_quadrature_Z_ohm": 9.09832775448649e-05,
+      "max_disk_quadrature_J_ohm": 9.098327757328661e-05,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 0.00020577352182075693
+    },
+    {
+      "series": "bmstu",
+      "subject": "nik",
+      "h_mm": 26.82636860661044,
+      "max_disk_quadrature_Z_ohm": 0.00010710057424034858,
+      "max_disk_quadrature_J_ohm": 0.0001071005746098308,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 0.00016665142010814784
+    },
+    {
+      "series": "bmstu",
+      "subject": "georg",
+      "h_mm": 5.0,
+      "max_disk_quadrature_Z_ohm": 9.590850908125503e-05,
+      "max_disk_quadrature_J_ohm": 9.528259180058285e-05,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 7.036803771097619e-05
+    },
+    {
+      "series": "bmstu",
+      "subject": "georg",
+      "h_mm": 72.5,
+      "max_disk_quadrature_Z_ohm": 0.00018535686530185558,
+      "max_disk_quadrature_J_ohm": 0.00018535686530185558,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 0.00016504985094662055
+    },
+    {
+      "series": "scorpion",
+      "subject": "nik",
+      "h_mm": 5.0,
+      "max_disk_quadrature_Z_ohm": 0.0003941461474994412,
+      "max_disk_quadrature_J_ohm": 0.00039252256121358187,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 0.0005221023110473275
+    },
+    {
+      "series": "scorpion",
+      "subject": "nik",
+      "h_mm": 41.0,
+      "max_disk_quadrature_Z_ohm": 0.00010150227330996131,
+      "max_disk_quadrature_J_ohm": 0.0001015022732815396,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 0.00022274670548053032
+    },
+    {
+      "series": "scorpion",
+      "subject": "georg",
+      "h_mm": 5.0,
+      "max_disk_quadrature_Z_ohm": 8.537226992189062e-05,
+      "max_disk_quadrature_J_ohm": 8.479082805479266e-05,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 6.820706489864503e-05
+    },
+    {
+      "series": "scorpion",
+      "subject": "georg",
+      "h_mm": 72.5,
+      "max_disk_quadrature_Z_ohm": 0.00015747558867929,
+      "max_disk_quadrature_J_ohm": 0.0001574755886224466,
+      "max_series_2048_to_8192_Z_ohm": 0.0,
+      "max_series_2048_to_8192_J_ohm": 0.0,
+      "derivative_max_scaled_error": 0.00016527749360037
+    }
+  ],
+  "extreme_ratio_tail_checks": [
+    {
+      "h_mm": 5.0,
+      "rho": [
+        0.1,
+        100.0
+      ],
+      "max_Z_ohm": 1.865174681370263e-14,
+      "max_J_ohm": 3.1892544161138403e-13
+    },
+    {
+      "h_mm": 5.0,
+      "rho": [
+        100.0,
+        0.1
+      ],
+      "max_Z_ohm": 0.0,
+      "max_J_ohm": 3.559375016948252e-13
+    },
+    {
+      "h_mm": 5.0,
+      "rho": [
+        0.1,
+        0.1
+      ],
+      "max_Z_ohm": 0.0,
+      "max_J_ohm": 0.0
+    },
+    {
+      "h_mm": 5.0,
+      "rho": [
+        100.0,
+        100.0
+      ],
+      "max_Z_ohm": 0.0,
+      "max_J_ohm": 0.0
+    },
+    {
+      "h_mm": 120.0,
+      "rho": [
+        0.1,
+        100.0
+      ],
+      "max_Z_ohm": 0.0,
+      "max_J_ohm": 1.1102230246251565e-16
+    },
+    {
+      "h_mm": 120.0,
+      "rho": [
+        100.0,
+        0.1
+      ],
+      "max_Z_ohm": 0.0,
+      "max_J_ohm": 2.0816681711721685e-17
+    },
+    {
+      "h_mm": 120.0,
+      "rho": [
+        0.1,
+        0.1
+      ],
+      "max_Z_ohm": 0.0,
+      "max_J_ohm": 0.0
+    },
+    {
+      "h_mm": 120.0,
+      "rho": [
+        100.0,
+        100.0
+      ],
+      "max_Z_ohm": 0.0,
+      "max_J_ohm": 0.0
+    }
+  ],
+  "same_model_truth": [
+    5.0,
+    12.0
+  ],
+  "same_model_recovered": {
+    "rho": [
+      4.999999999999999,
+      12.000000000000005
+    ],
+    "predicted": [
+      94.1364614208843,
+      81.21389656482324,
+      72.32792189807519,
+      65.81239903026251,
+      60.78911805539763,
+      56.758083801025414,
+      53.4176578491479,
+      50.5772361406483,
+      48.111600183463985,
+      45.935649457391115
+    ],
+    "rmse": 6.355287432313019e-15,
+    "relative_signal_error": 9.833020538123955e-17,
+    "boundary": [
+      false,
+      false
+    ],
+    "jac_logrho": [
+      [
+        85.32527575397118,
+        8.811185666913122
+      ],
+      [
+        70.33811979550026,
+        10.875776769322984
+      ],
+      [
+        59.65407349337728,
+        12.673848404697909
+      ],
+      [
+        51.61467585800999,
+        14.197723172252527
+      ],
+      [
+        45.32435582491797,
+        15.464762230479662
+      ],
+      [
+        40.255636817097965,
+        16.502446983927452
+      ],
+      [
+        36.07696283126439,
+        17.340695017883508
+      ],
+      [
+        32.56901625269394,
+        18.008219887954365
+      ],
+      [
+        29.58060083271391,
+        18.530999350750076
+      ],
+      [
+        27.003851150386385,
+        18.931798307004737
+      ]
+    ],
+    "optimizer_success": true,
+    "optimizer_optimality": 5.1522142426651e-12,
+    "ratio_search_minima": 1
+  },
+  "producer_sha256": "5949d8f5e439c07e2043e21519c52bfe812f8f812823bb1c19a3e18feac97d6c",
+  "finite_disk_source_sha256": "aab1bc096773bc2df7f96a3e0d46a327a3b51f65156fcae6bc3ecfb5844468e6",
+  "counts": {
+    "datasets": 4,
+    "full_size_h_cases": 53,
+    "pair_cases": 188,
+    "underlying_unique_pairs": 94,
+    "FEM_reference_states": 16,
+    "newly_computed_FEM_states": 0,
+    "back_geometry_candidates": 4,
+    "back_FEM_states": 0
+  },
+  "sources_checked": 43,
+  "no_raw_CT_or_recordings_exported": true
+}

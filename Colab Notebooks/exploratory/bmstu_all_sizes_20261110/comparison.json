@@ -1,0 +1,596 @@
+{
+  "aggregate": [
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft",
+      "fold_family": "pair",
+      "rmse_mohm": 30.789906067612613,
+      "bootstrap_rmse_q025_mohm": 29.298906698579902,
+      "bootstrap_rmse_median_mohm": 30.812840658415194,
+      "bootstrap_rmse_q975_mohm": 32.567773983297435,
+      "jump_Z_mohm_by_anchor": [
+        -24.956722956316998,
+        -24.912135795359365,
+        -24.36076466588695
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        0.16388676811262842,
+        0.16359397142928692,
+        0.1599732062912522
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft",
+      "fold_family": "long",
+      "rmse_mohm": 37.22293213405573,
+      "bootstrap_rmse_q025_mohm": 36.318853750335485,
+      "bootstrap_rmse_median_mohm": 37.43204158636715,
+      "bootstrap_rmse_q975_mohm": 38.65218633061308,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung",
+      "fold_family": "pair",
+      "rmse_mohm": 7.485660765899351,
+      "bootstrap_rmse_q025_mohm": 6.369391569216045,
+      "bootstrap_rmse_median_mohm": 7.947616847002357,
+      "bootstrap_rmse_q975_mohm": 11.328368183171916,
+      "jump_Z_mohm_by_anchor": [
+        33.1615054897622,
+        34.59084523729641,
+        24.44965434907298
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.18695233702623,
+        11.48193714529161,
+        9.390511948669099
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung",
+      "fold_family": "long",
+      "rmse_mohm": 12.342133522309327,
+      "bootstrap_rmse_q025_mohm": 11.469171519540195,
+      "bootstrap_rmse_median_mohm": 12.98824820790783,
+      "bootstrap_rmse_q975_mohm": 15.552525866811868,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 8.947589181338703,
+      "bootstrap_rmse_q025_mohm": 7.514263768111188,
+      "bootstrap_rmse_median_mohm": 9.299555325754657,
+      "bootstrap_rmse_q975_mohm": 12.49642771181544,
+      "jump_Z_mohm_by_anchor": [
+        38.6903385293991,
+        41.79520932490691,
+        31.45923207273474
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.44692402528468,
+        12.033511411115583,
+        10.074204710240128
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_fat",
+      "fold_family": "long",
+      "rmse_mohm": 9.677326075912056,
+      "bootstrap_rmse_q025_mohm": 8.952954368456844,
+      "bootstrap_rmse_median_mohm": 10.583660926947607,
+      "bootstrap_rmse_q975_mohm": 13.728683315941648,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 9.594195182259016,
+      "bootstrap_rmse_q025_mohm": 8.430090442440369,
+      "bootstrap_rmse_median_mohm": 10.002095040285106,
+      "bootstrap_rmse_q975_mohm": 13.185026054076083,
+      "jump_Z_mohm_by_anchor": [
+        21.03038904612216,
+        21.88196423276431,
+        7.149191781409256
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        9.581109801128491,
+        9.761718096399083,
+        6.9343014289234945
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "long",
+      "rmse_mohm": 12.519284979984333,
+      "bootstrap_rmse_q025_mohm": 11.667593772358002,
+      "bootstrap_rmse_median_mohm": 13.2235049698211,
+      "bootstrap_rmse_q975_mohm": 15.989554140103115,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft",
+      "fold_family": "pair",
+      "rmse_mohm": 30.75463678058184,
+      "bootstrap_rmse_q025_mohm": 29.263568852736604,
+      "bootstrap_rmse_median_mohm": 30.777913149084327,
+      "bootstrap_rmse_q975_mohm": 32.53288190505342,
+      "jump_Z_mohm_by_anchor": [
+        -24.900470715236047,
+        -24.857909202888592,
+        -24.307288104124932
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        0.17614131776476533,
+        0.17584024550967858,
+        0.17194525384327686
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft",
+      "fold_family": "long",
+      "rmse_mohm": 37.16506972310162,
+      "bootstrap_rmse_q025_mohm": 36.262493005773784,
+      "bootstrap_rmse_median_mohm": 37.37485375277927,
+      "bootstrap_rmse_q975_mohm": 38.595194304832205,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung",
+      "fold_family": "pair",
+      "rmse_mohm": 7.541431493556246,
+      "bootstrap_rmse_q025_mohm": 6.419474205748802,
+      "bootstrap_rmse_median_mohm": 8.000393667804365,
+      "bootstrap_rmse_q975_mohm": 11.368049745326902,
+      "jump_Z_mohm_by_anchor": [
+        33.22535098528756,
+        34.610711090595466,
+        24.385505864057038
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.188354696565934,
+        11.473929412664708,
+        9.367857668980243
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung",
+      "fold_family": "long",
+      "rmse_mohm": 12.443253649468552,
+      "bootstrap_rmse_q025_mohm": 11.570708087192079,
+      "bootstrap_rmse_median_mohm": 13.081548879305137,
+      "bootstrap_rmse_q975_mohm": 15.640463201012599,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 8.951255831727295,
+      "bootstrap_rmse_q025_mohm": 7.518246672548402,
+      "bootstrap_rmse_median_mohm": 9.30361018376749,
+      "bootstrap_rmse_q975_mohm": 12.49843558016112,
+      "jump_Z_mohm_by_anchor": [
+        38.70346468706068,
+        41.78996176975281,
+        31.42618742116232
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.449383630157467,
+        12.032526947781374,
+        10.068002594199221
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_fat",
+      "fold_family": "long",
+      "rmse_mohm": 9.713274871831766,
+      "bootstrap_rmse_q025_mohm": 8.98727609468493,
+      "bootstrap_rmse_median_mohm": 10.617015329236231,
+      "bootstrap_rmse_q975_mohm": 13.755738135094207,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 9.696119508051664,
+      "bootstrap_rmse_q025_mohm": 8.521999575952716,
+      "bootstrap_rmse_median_mohm": 10.100174473195302,
+      "bootstrap_rmse_q975_mohm": 13.258197321618345,
+      "jump_Z_mohm_by_anchor": [
+        21.064394939260488,
+        21.82705081270886,
+        6.962653058349283
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        9.57606497861778,
+        9.739398954037924,
+        6.8853874662526175
+      ]
+    },
+    {
+      "frequency_hz": 50000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "long",
+      "rmse_mohm": 12.671895414109285,
+      "bootstrap_rmse_q025_mohm": 11.81008528549877,
+      "bootstrap_rmse_median_mohm": 13.368709937129081,
+      "bootstrap_rmse_q975_mohm": 16.11827568802187,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft",
+      "fold_family": "pair",
+      "rmse_mohm": 30.970549730304135,
+      "bootstrap_rmse_q025_mohm": 29.47580212697436,
+      "bootstrap_rmse_median_mohm": 30.990712781714933,
+      "bootstrap_rmse_q975_mohm": 32.747210242561096,
+      "jump_Z_mohm_by_anchor": [
+        -24.970678529552927,
+        -24.922292723373346,
+        -24.374624497194514
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        0.13064854412742163,
+        0.1303953858030971,
+        0.1275299427863823
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft",
+      "fold_family": "long",
+      "rmse_mohm": 37.431139894281195,
+      "bootstrap_rmse_q025_mohm": 36.52387139040368,
+      "bootstrap_rmse_median_mohm": 37.64041681834135,
+      "bootstrap_rmse_q975_mohm": 38.858258234507446,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung",
+      "fold_family": "pair",
+      "rmse_mohm": 7.495637664616917,
+      "bootstrap_rmse_q025_mohm": 6.378239783067426,
+      "bootstrap_rmse_median_mohm": 7.955972444461186,
+      "bootstrap_rmse_q975_mohm": 11.335894912545248,
+      "jump_Z_mohm_by_anchor": [
+        33.25055367505547,
+        34.66722593840493,
+        24.540563835233257
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.196853867766588,
+        11.48959825269068,
+        9.398441156629314
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung",
+      "fold_family": "long",
+      "rmse_mohm": 12.36721648794866,
+      "bootstrap_rmse_q025_mohm": 11.495299978543116,
+      "bootstrap_rmse_median_mohm": 13.009962880354333,
+      "bootstrap_rmse_q975_mohm": 15.56796578045873,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 9.572441662774244,
+      "bootstrap_rmse_q025_mohm": 8.046470185798253,
+      "bootstrap_rmse_median_mohm": 9.896531009085605,
+      "bootstrap_rmse_q975_mohm": 12.996115348474298,
+      "jump_Z_mohm_by_anchor": [
+        39.75076867969251,
+        42.821045471208244,
+        32.089900476178826
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.461317473447618,
+        12.030606957671631,
+        10.02914224000641
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_fat",
+      "fold_family": "long",
+      "rmse_mohm": 9.728260711704365,
+      "bootstrap_rmse_q025_mohm": 8.989940579877283,
+      "bootstrap_rmse_median_mohm": 10.639192125426295,
+      "bootstrap_rmse_q975_mohm": 13.852795207169219,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 9.371990378985956,
+      "bootstrap_rmse_q025_mohm": 8.240936113908909,
+      "bootstrap_rmse_median_mohm": 9.802041556909174,
+      "bootstrap_rmse_q975_mohm": 13.033924807606434,
+      "jump_Z_mohm_by_anchor": [
+        19.988243395217985,
+        21.049068195194394,
+        6.08501098800665
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        9.48560470399073,
+        9.70497511396342,
+        6.877025229465927
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "blood_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "long",
+      "rmse_mohm": 12.28389017111526,
+      "bootstrap_rmse_q025_mohm": 11.439035371663318,
+      "bootstrap_rmse_median_mohm": 13.00606448852521,
+      "bootstrap_rmse_q975_mohm": 15.82939644138617,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft",
+      "fold_family": "pair",
+      "rmse_mohm": 30.938276574484682,
+      "bootstrap_rmse_q025_mohm": 29.44346152125633,
+      "bootstrap_rmse_median_mohm": 30.958618380808804,
+      "bootstrap_rmse_q975_mohm": 32.71528114682353,
+      "jump_Z_mohm_by_anchor": [
+        -24.91957320557775,
+        -24.873054729890313,
+        -24.326064327726314
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        0.14182128385044607,
+        0.1415565397518857,
+        0.13844352973165722
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft",
+      "fold_family": "long",
+      "rmse_mohm": 37.37824485343518,
+      "bootstrap_rmse_q025_mohm": 36.47125599218457,
+      "bootstrap_rmse_median_mohm": 37.587643657764275,
+      "bootstrap_rmse_q975_mohm": 38.805772102475295,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung",
+      "fold_family": "pair",
+      "rmse_mohm": 7.547726027446225,
+      "bootstrap_rmse_q025_mohm": 6.422587711080445,
+      "bootstrap_rmse_median_mohm": 8.002188663505844,
+      "bootstrap_rmse_q975_mohm": 11.372855608664821,
+      "jump_Z_mohm_by_anchor": [
+        33.31108529325058,
+        34.686803581159175,
+        24.48173095424909
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.198264651306026,
+        11.482243589236237,
+        9.377421644449607
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung",
+      "fold_family": "long",
+      "rmse_mohm": 12.46154650124535,
+      "bootstrap_rmse_q025_mohm": 11.588363205250605,
+      "bootstrap_rmse_median_mohm": 13.098233463004533,
+      "bootstrap_rmse_q975_mohm": 15.650014618822466,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 9.572167780124028,
+      "bootstrap_rmse_q025_mohm": 8.046388251531512,
+      "bootstrap_rmse_median_mohm": 9.89589749149481,
+      "bootstrap_rmse_q975_mohm": 12.996056588076765,
+      "jump_Z_mohm_by_anchor": [
+        39.762092083278525,
+        42.81504562422411,
+        32.05880175709404
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        11.46415328608386,
+        12.030289295544952,
+        10.024070739354034
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_fat",
+      "fold_family": "long",
+      "rmse_mohm": 9.76243624533139,
+      "bootstrap_rmse_q025_mohm": 9.021706698423676,
+      "bootstrap_rmse_median_mohm": 10.671731017106602,
+      "bootstrap_rmse_q975_mohm": 13.878304931545824,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "pair",
+      "rmse_mohm": 9.46249329427694,
+      "bootstrap_rmse_q025_mohm": 8.317908907157067,
+      "bootstrap_rmse_median_mohm": 9.888492084620829,
+      "bootstrap_rmse_q975_mohm": 13.098076257345378,
+      "jump_Z_mohm_by_anchor": [
+        20.01188063366405,
+        20.990538385933245,
+        5.899951155564534
+      ],
+      "jump_apparent_milliohm_m_by_anchor": [
+        9.480333986939355,
+        9.683955312647948,
+        6.831145558276409
+      ]
+    },
+    {
+      "frequency_hz": 100000,
+      "heart_scenario": "myocardium_proxy",
+      "model": "soft_lung_fat",
+      "fold_family": "long",
+      "rmse_mohm": 12.420400727439988,
+      "bootstrap_rmse_q025_mohm": 11.56725721397494,
+      "bootstrap_rmse_median_mohm": 13.135563630436199,
+      "bootstrap_rmse_q975_mohm": 15.945125622720996,
+      "jump_Z_mohm_by_anchor": [],
+      "jump_apparent_milliohm_m_by_anchor": []
+    }
+  ],
+  "bootstrap": {
+    "cpu_512_s": 0.16448880000098143,
+    "two_gpu_512_s": 0.014004399999976158,
+    "backend": "two_gpu",
+    "full_s": 0.03695890000381041,
+    "devices": [
+      "NVIDIA RTX 6000 Ada Generation",
+      "NVIDIA GeForce RTX 4080"
+    ]
+  },
+  "bootstrap_count": 2048,
+  "pulse_input_sha256": "f87d149d459102269672a2a2e8bfe28b695f7f1e0bc823678a9f5b9f97631f9b",
+  "observed": {
+    "sizes_mm": [
+      50,
+      60,
+      70,
+      80,
+      90,
+      110,
+      120,
+      130,
+      140
+    ],
+    "conversion_factor_ohm_m_per_ohm": [
+      0.056301235515970736,
+      0.07168475731867945,
+      0.06798088285750435,
+      0.09239826416955595,
+      0.09003923241168993,
+      0.1470860266269156,
+      0.13203538356277222,
+      0.14878430210967805,
+      0.15314857626918804
+    ],
+    "median_cycle_range_mohm": [
+      59.01388000000002,
+      92.33538000000007,
+      126.87624000000002,
+      114.81173000000007,
+      129.7628949999998,
+      160.89206000000047,
+      161.66320000000016,
+      170.68309999999997,
+      148.41372000000004
+    ],
+    "median_wave_range_mohm": [
+      58.40385999999912,
+      90.34979999999956,
+      123.81824999999996,
+      110.40691000000021,
+      124.65935000000081,
+      158.87039999999786,
+      161.06668999999997,
+      167.1055,
+      147.04221000000072
+    ],
+    "apparent_median_cycle_range_ohm_m": [
+      0.0033225543565912363,
+      0.006619039307228053,
+      0.00862515880884061,
+      0.010608404558303738,
+      0.0116837514613187,
+      0.023664973821219373,
+      0.021345262619985178,
+      0.025394965915416387,
+      0.022729349916813923
+    ],
+    "apparent_median_wave_range_ohm_m": [
+      0.0032882094769017332,
+      0.006476703486791193,
+      0.008417273948871186,
+      0.010201406836324407,
+      0.011224232186940271,
+      0.02336761588462842,
+      0.021266502193336125,
+      0.02486267519618881,
+      0.022519305112975077
+    ]
+  }
+}

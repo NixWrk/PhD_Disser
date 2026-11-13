@@ -1,0 +1,9 @@
+﻿subject,size_mm,axis,median_depth_mm,min_depth_mm,max_depth_mm,rays,reaching_lung,before_lung_outside_CT_samples,plane_normal,plane_coordinate_LPS_mm,geometry_status,effective_h_validated
+nik,60,longitudinal,38.5,30.5,46.0,121,121,0,Y,0.29925537109375,constructed_cross_at_existing_lateral_centre,False
+nik,140,longitudinal,38.5,23.0,61.0,281,281,0,Y,0.29925537109375,constructed_cross_at_existing_lateral_centre,False
+nik,60,transverse,39.0,28.5,49.5,121,121,0,Z,-154.37328206980555,constructed_cross_at_existing_lateral_centre,False
+nik,140,transverse,39.0,23.5,54.0,281,281,0,Z,-154.37328206980555,constructed_cross_at_existing_lateral_centre,False
+georg,60,longitudinal,74.0,63.5,88.0,121,121,0,Y,-20.215,constructed_cross_at_existing_lateral_centre,False
+georg,140,longitudinal,74.0,45.0,103.5,281,281,0,Y,-20.215,constructed_cross_at_existing_lateral_centre,False
+georg,60,transverse,70.0,67.5,72.5,121,121,0,Z,-207.50000000000017,constructed_cross_at_existing_lateral_centre,False
+georg,140,transverse,70.0,59.0,73.0,281,281,0,Z,-207.50000000000017,constructed_cross_at_existing_lateral_centre,False

@@ -1,0 +1,13 @@
+﻿record_id,assumed_fs_hz,same_window_start_sample,same_window_end_sample,ECG_reference,n_QRS_redetected,n_retained_cycles,n_excluded_cycles,saved_QRS_median_RR_s,redetected_median_RR_s,median_pairwise_pulse_correlation,median_cycle_peak_to_peak_mohm,status
+SCV2-N-001,1000,21000,32000,1,12,11,0,0.932,0.932,0.972681544330103,136.19329909510714,working_timebase
+SCV2-N-001,400,21000,32000,1,8,0,7,2.33,2.3725,,,counterfactual_not_accepted
+SCV2-N-005,1000,21000,29000,1,10,9,0,0.815,0.815,0.9890907395843269,81.37242937958847,working_timebase
+SCV2-N-005,400,21000,29000,1,3,1,1,2.0375,4.22625,,36.593915172735564,counterfactual_not_accepted
+SCV2-N-006,1000,20000,25000,1,6,5,0,0.904,0.904,0.13561881074985155,235.47495482725944,working_timebase
+SCV2-N-006,400,20000,25000,1,0,0,0,2.26,,,,counterfactual_not_accepted
+SCV2-N-007,1000,24000,31000,1,8,7,0,0.851,0.851,0.08651383666359527,243.19952313155275,working_timebase
+SCV2-N-007,400,24000,31000,1,0,0,0,2.1275,,,,counterfactual_not_accepted
+SCV2-N-008,1000,22000,31000,1,12,11,0,0.758,0.758,-0.0050527735689555,220.63456330210468,working_timebase
+SCV2-N-008,400,22000,31000,1,0,0,0,1.895,,,,counterfactual_not_accepted
+SCV2-N-003,1000,21000,27000,2,7,6,0,0.822,0.822,0.998219909164586,84.10947591537425,working_timebase
+SCV2-N-003,400,21000,27000,2,4,0,3,2.055,4.0475,,,counterfactual_not_accepted

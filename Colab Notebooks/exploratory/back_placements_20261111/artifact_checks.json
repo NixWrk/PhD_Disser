@@ -1,0 +1,255 @@
+{
+  "status": "passed",
+  "source_files_verified": 223,
+  "surface_checks": [
+    {
+      "subject": "nik",
+      "all_114_line_rays_reach_lung": true,
+      "line_paths_before_lung_inside_CT": true,
+      "refinement_levels": 2,
+      "nodes": 681712,
+      "elements": 3282128
+    },
+    {
+      "subject": "georg",
+      "all_114_line_rays_reach_lung": true,
+      "line_paths_before_lung_inside_CT": true,
+      "refinement_levels": 2,
+      "nodes": 1006883,
+      "elements": 5003885
+    }
+  ],
+  "CEM": [
+    {
+      "subject": "nik",
+      "cases": 80,
+      "maximum_system_relative_residual": 3.583463834047279e-14,
+      "maximum_reciprocity_ohm": 5.684341886080802e-14
+    },
+    {
+      "subject": "georg",
+      "cases": 80,
+      "maximum_system_relative_residual": 4.019777941404624e-14,
+      "maximum_reciprocity_ohm": 5.684341886080802e-14
+    }
+  ],
+  "HTML_structure": [
+    {
+      "subject": "nik",
+      "trace_count": 23,
+      "ten_size_choices": true,
+      "selectors_change_only_electrode_visibility": true,
+      "fixed_uirevision": true,
+      "runtime_camera_test": "not_performed_browser_local_file_policy"
+    },
+    {
+      "subject": "georg",
+      "trace_count": 23,
+      "ten_size_choices": true,
+      "selectors_change_only_electrode_visibility": true,
+      "fixed_uirevision": true,
+      "runtime_camera_test": "not_performed_browser_local_file_policy"
+    }
+  ],
+  "files": [
+    {
+      "file": "compare.py",
+      "sha256": "f9ff370853d24835097181577c6a57e751bf43777824943bfc6241b70d6a0a5c",
+      "bytes": 15252
+    },
+    {
+      "file": "depth_summary.csv",
+      "sha256": "a834fc57907af92e38e6197bd6060c1248822bf61acc7e7118cb51b0e8469249",
+      "bytes": 229
+    },
+    {
+      "file": "diagnostic_tables.py",
+      "sha256": "13bc9a31f06f67d2eb146e01fbb3d2e5a62d9d88875d19fa26307d9f63421204",
+      "bytes": 2966
+    },
+    {
+      "file": "electrode_centres.csv",
+      "sha256": "fc41e449d6766d07859eed372ae49144801fb9d3f9b4f2a7047deb570a017e19",
+      "bytes": 15004
+    },
+    {
+      "file": "FEM_sensitivities.csv",
+      "sha256": "4674ea1a280668f8985aa80b498824bf614d8854e071d8f5faa51f57f7fccb9e",
+      "bytes": 104815
+    },
+    {
+      "file": "FEM_signals.csv",
+      "sha256": "8c44cf90ea1a0c65c8d4f3cc35db977e50dabf01591d3bebe6c937ed512364cb",
+      "bytes": 7036
+    },
+    {
+      "file": "flat_recovery.png",
+      "sha256": "c605e4b4b1ebe20b7dcc4d6d5470a59bfae436ed95142e09ecb1d0666b2de928",
+      "bytes": 199528
+    },
+    {
+      "file": "georg_back_3d.html",
+      "sha256": "7e3f6c5196143316a69e3662bf01a5d72df82547c19eb1f6acf2aa6968719a5f",
+      "bytes": 6138077
+    },
+    {
+      "file": "georg_back_view.png",
+      "sha256": "587b689bee5e9bfee7585b60dea1028e47cdfb87ecdabe32fbb3c419e8434980",
+      "bytes": 495262
+    },
+    {
+      "file": "georg_depth_map.csv",
+      "sha256": "f7d4e0e2b7716b96d883fbe3cf4cd9612b9a668fa0e43119eaf66d77bda659a1",
+      "bytes": 203211
+    },
+    {
+      "file": "georg_depth_map.png",
+      "sha256": "86b5bca4d34722b7fb154b19824b3cb632291c14e67fd51ac830ae5a50f82159",
+      "bytes": 159728
+    },
+    {
+      "file": "h_scenarios.csv",
+      "sha256": "4f906c1d9e248e474d07eac13116dcb7b12e46c4cddd736bebdc9fd269206d0c",
+      "bytes": 21970
+    },
+    {
+      "file": "known_truth.csv",
+      "sha256": "42e81ffe08ac619e3545cdb662be25ae97bdb12c617023eea28d195dcbb56828",
+      "bytes": 1142
+    },
+    {
+      "file": "launch.py",
+      "sha256": "d2465dd6b95be78f0be4e3fe1c9c2761049e308daae507cd791cb6f80bb5b512",
+      "bytes": 1906
+    },
+    {
+      "file": "maps.py",
+      "sha256": "5ee44a06ea8608cc7abe82c99c8e97124a71b57b1cccec45700ebd69c7b14b14",
+      "bytes": 10584
+    },
+    {
+      "file": "METHODS.md",
+      "sha256": "46d7c3c663e7683f12ff38c1910f5a6d0f8d6b23febcf20b423ffe319170dcae",
+      "bytes": 16512
+    },
+    {
+      "file": "nik_back_3d.html",
+      "sha256": "ea31c40711821c2c06924fd16ed43778c71141a5b27caa44248563aaa1550134",
+      "bytes": 6107173
+    },
+    {
+      "file": "nik_back_view.png",
+      "sha256": "6ac68310e3e6e44e75bed67be22c538e5b0f6e3c9c88da5f9acdd6e1c52f892c",
+      "bytes": 443431
+    },
+    {
+      "file": "nik_common_nine_sizes.csv",
+      "sha256": "62674c3517ee3d53cfd7d17e66262554350aab830e5cf4391e3f86efc3e304e4",
+      "bytes": 11534
+    },
+    {
+      "file": "nik_depth_map.csv",
+      "sha256": "f7791b6b99b0c979ebd45d27275c48f73b658c4179dec576a9e496c3605af9d1",
+      "bytes": 160179
+    },
+    {
+      "file": "nik_depth_map.png",
+      "sha256": "210c4758a490166d037e729c2dce85ac2b8b8e55dc9714a40baf70952218c8bf",
+      "bytes": 153920
+    },
+    {
+      "file": "normal_variants.py",
+      "sha256": "0308f88fcef82b24bf6321a524b9beecac92e2ae16745af49592de49e5b4fdd2",
+      "bytes": 1959
+    },
+    {
+      "file": "numerical_controls.csv",
+      "sha256": "359e0b43b3bf1ca039f874d429edf395caa41aebc0b5aaee969584d02ddab9af",
+      "bytes": 1344
+    },
+    {
+      "file": "numerical_tissue_checks.csv",
+      "sha256": "31b8458b02c506b11af3cc698cbc7f4f9bdcf14ec7df3a5a958e8cdb676b3f26",
+      "bytes": 7739
+    },
+    {
+      "file": "pairs.csv",
+      "sha256": "3f981ce73b87d20747adb5c67a37e554f0712e936939f23594e4762b5dfad73a",
+      "bytes": 165290
+    },
+    {
+      "file": "plots.py",
+      "sha256": "1f6dc07e3a1151ec0137025f089f4d1ad66e3eb0ccf7f25f638e78e3ff81b70c",
+      "bytes": 3334
+    },
+    {
+      "file": "prepare.py",
+      "sha256": "ca68d960e1f2e6a1602ff7d750eacdc6b9929f365c081fa9a28a75b5f11a5788",
+      "bytes": 5561
+    },
+    {
+      "file": "pulse_attribution.csv",
+      "sha256": "dc04275fca2bebd53b9d5928b9019803a2c49b495e85bf608d6f37e13c767caf",
+      "bytes": 3593
+    },
+    {
+      "file": "pulse_signals.csv",
+      "sha256": "20279a6feefbfda0a56a40c84160baa2dd05c52be0e60341e789add2fb251e20",
+      "bytes": 1388
+    },
+    {
+      "file": "README.md",
+      "sha256": "bc6556ee6b5df66fcd6c5f7cdba4a0c7d4f809d112b6e1beb53e95fe5379890c",
+      "bytes": 19971
+    },
+    {
+      "file": "refine.py",
+      "sha256": "b78b505ae7e54c6ada9f1056090f4a1443d173ad38f5b78789cc1a4e5942f744",
+      "bytes": 4760
+    },
+    {
+      "file": "render_back.py",
+      "sha256": "99a5874b744122fe9fa241c106734e093f0202004bfaf1d7861557d79a104106",
+      "bytes": 3640
+    },
+    {
+      "file": "representative_pairs.csv",
+      "sha256": "efdb1f0457cec183a8b78eee4c2377dd75acccd05e388fb87588ad2015bb8011",
+      "bytes": 8228
+    },
+    {
+      "file": "sensitivities.png",
+      "sha256": "3e7def140e7aa1e83b28b878d8412b6b3676c7136cd9a1c094e9c4e74f832614",
+      "bytes": 179903
+    },
+    {
+      "file": "source_hashes.json",
+      "sha256": "32c94fef0d3637bfaabadb0f013fea0d78464b516c7620c12533ec605ad64b8d",
+      "bytes": 37360
+    },
+    {
+      "file": "summary.csv",
+      "sha256": "b69aba50fc2dc0215d2ba4d2585fd59b81a9211287568f9933f6789382aa2457",
+      "bytes": 5790
+    },
+    {
+      "file": "tissue_transfer.csv",
+      "sha256": "05285657513fe013340803da9c58ec0ef1f1c57fec0e8633c2e97a6e66a24557",
+      "bytes": 5071
+    },
+    {
+      "file": "verification.json",
+      "sha256": "9ad8b753798c16dfbddaadc1c44fbe92d9fd68322349116a174bd9cb6cf2d11b",
+      "bytes": 3616
+    },
+    {
+      "file": "verify.py",
+      "sha256": "b97d3f1588c5bfb06a44df19680f263db234fa6f8c772d66c72963f8fa88f8a6",
+      "bytes": 5950
+    }
+  ],
+  "static_images_visually_inspected": true,
+  "converged_saved_primary_and_pair_fits": 1648,
+  "producer_sha256": "b97d3f1588c5bfb06a44df19680f263db234fa6f8c772d66c72963f8fa88f8a6",
+  "numerical_checks_are_not_physiological_validation": true
+}

@@ -1,0 +1,33 @@
+{
+  "participant": "У2",
+  "verified_forward_cases": 40,
+  "verified_sensitivities": 200,
+  "finite_difference_checked_sizes_mm": [
+    50,
+    110,
+    140
+  ],
+  "finite_difference_checked_frequency_hz": 50000,
+  "finite_difference_checked_heart_scenario": "blood_proxy",
+  "finite_difference_checked_derivatives": 15,
+  "max_finite_difference_error_logrho_ohm": 7.765088128053321e-06,
+  "max_quadrature_difference_Z_ohm": 0.001956913883020661,
+  "max_quadrature_difference_J_logrho_ohm": 0.002450225697415931,
+  "quadrature_rules": [
+    1024,
+    4096
+  ],
+  "global_mesh_convergence_proven": false,
+  "source_sha256": {
+    "MATLAB_TRKG4_real_subjects\\output\\exploratory\\bmstu_georg_all_sizes_20261110\\plan.local.json": "3baa3e70c9469a9751018ca4a012292f42c3be098a73c505c09a811a590fd071",
+    "MATLAB_TRKG4_real_subjects\\output\\exploratory\\bmstu_georg_all_sizes_20261110\\worker_1.local.json": "39e5553748eba11755a326e28ac618e3fc7a26023aaac0a0e3c1a6f5513cd462",
+    "MATLAB_TRKG4_real_subjects\\output\\exploratory\\bmstu_georg_all_sizes_20261110\\worker_2.local.json": "d4f338598ae253c436f256054d93df44fa6cf7ff32e761c6995f968774101759",
+    "MATLAB_TRKG4_real_subjects\\output\\exploratory\\bmstu_georg_all_sizes_20261110\\derivative_qc.local.json": "19f9ee08b993dfb339571e3c10a18bb8ccce910423e4f5061d3fee1b49f371b2",
+    "Colab Notebooks\\exploratory\\bmstu_georg_all_sizes_20261110\\run.py": "ffa67178cbf5b952bf22b47ed518b5633a515fbb7e2bbf68f6fd8972a123a783",
+    "Colab Notebooks\\exploratory\\bmstu_georg_all_sizes_20261110\\summarize.py": "331e484efedc360da2359ed598b910ed156ad577f74fbf8b535d39ed87cb0d04",
+    "Colab Notebooks\\exploratory\\bmstu_five_tissue_pilot_20261110\\prepare.py": "2ca698627b2fea06c8bd1d61a93458c0d45bd3c85749c6e2ef366be308fd60e4",
+    "Colab Notebooks\\exploratory\\bmstu_five_tissue_pilot_20261110\\bmstu_five_tissue_pilot.m": "c519c9880c46cc746e35745e4d6836f6b0845cdd49b4888a764a2f3266f5dbe7",
+    "Colab Notebooks\\exploratory\\bmstu_all_sizes_20261110\\bmstu_all_sizes.m": "72783815b5ee150337569df056cb9b67fbfbf652837d36f52b54a3c7b77d4062",
+    "MATLAB_TRKG4_real_subjects\\src\\trkg4_lateral_cem_response.m": "3ec838f002014fd8f813d40c4ddeaec85f724c391d08354d1ba36b01c47d43b4"
+  }
+}

@@ -1,0 +1,3757 @@
+{
+  "scope": "Electrode study checkpoint; primary data excluded",
+  "hash_basis": "Working-tree bytes before Git line-ending normalization",
+  "excluded_by_existing_gitignore": [
+    "Colab Notebooks/exploratory/bmstu_apparent_20261107/README.md",
+    "Colab Notebooks/exploratory/bmstu_apparent_20261107/georg_rho_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_apparent_20261107/georg_rho_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_apparent_20261107/nik_rho_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_apparent_20261107/nik_rho_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_apparent_20261107/rho_apparent_bmstu.csv",
+    "Colab Notebooks/exploratory/bmstu_apparent_20261107/verification.json",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/README.md",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/cycles_bmstu.csv",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/delta_rho_bmstu.csv",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/georg_delta_rho_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/georg_delta_rho_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/georg_pulse_cycles_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/georg_pulse_cycles_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/median_waveforms_bmstu.csv",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/nik_delta_rho_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/nik_delta_rho_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/nik_pulse_cycles_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/nik_pulse_cycles_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107/verification.json",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/README.md",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/cycles_bmstu.csv",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/delta_rho_bmstu.csv",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/georg_delta_rho_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/georg_delta_rho_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/georg_pulse_cycles_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/georg_pulse_cycles_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/median_waveforms_bmstu.csv",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/nik_delta_rho_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/nik_delta_rho_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/nik_pulse_cycles_bmstu.png",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/nik_pulse_cycles_bmstu.svg",
+    "Colab Notebooks/exploratory/bmstu_pulse_20261107_preview1/verification.json",
+    "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/Графики_PNG_SVG.zip",
+    "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/Графики_формулы_таблицы.zip",
+    "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/Рисунки_PNG_SVG.zip",
+    "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/Графики_PNG_SVG.zip"
+  ],
+  "files": [
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/artifact_checks.json",
+      "bytes": 7845,
+      "sha256": "a7bce9f215d0dd0228a2372bb77892110b754d8e793c1c23e20bc380a79c2c20"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/compare.py",
+      "bytes": 15252,
+      "sha256": "f9ff370853d24835097181577c6a57e751bf43777824943bfc6241b70d6a0a5c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/depth_summary.csv",
+      "bytes": 229,
+      "sha256": "a834fc57907af92e38e6197bd6060c1248822bf61acc7e7118cb51b0e8469249"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/diagnostic_tables.py",
+      "bytes": 2966,
+      "sha256": "13bc9a31f06f67d2eb146e01fbb3d2e5a62d9d88875d19fa26307d9f63421204"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/electrode_centres.csv",
+      "bytes": 15004,
+      "sha256": "fc41e449d6766d07859eed372ae49144801fb9d3f9b4f2a7047deb570a017e19"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/export_extended.py",
+      "bytes": 3107,
+      "sha256": "acf3733a04c04fbe899c6d5ad09c711685bbf41e093b5af28c889032b88caf90"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/extend_sizes.py",
+      "bytes": 4260,
+      "sha256": "9a11805ab1dbc86fbbc18d42ff24284a80d9ac506b4802f32f241e5dbefacdda"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/EXTENDED_20261113.md",
+      "bytes": 7294,
+      "sha256": "ffc711b16cfeb70f0b2b07334bbe57a1417ef027e77890ad9ef2e055412223d6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/extended_sensitivity.csv",
+      "bytes": 7403,
+      "sha256": "8605d4f959f50f1d61b6e4f6a065e6e8c16ea460828acf88d391b33f92d03e75"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/extended_verification.json",
+      "bytes": 298403,
+      "sha256": "d889b36b920eeabf07c6b720ee1e3f78ed7693ae3125a1cc48c07153c88ad3eb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/FEM_sensitivities.csv",
+      "bytes": 104815,
+      "sha256": "4674ea1a280668f8985aa80b498824bf614d8854e071d8f5faa51f57f7fccb9e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/FEM_signals.csv",
+      "bytes": 7036,
+      "sha256": "8c44cf90ea1a0c65c8d4f3cc35db977e50dabf01591d3bebe6c937ed512364cb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/flat_recovery.png",
+      "bytes": 199528,
+      "sha256": "c605e4b4b1ebe20b7dcc4d6d5470a59bfae436ed95142e09ecb1d0666b2de928"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/georg_back_3d.html",
+      "bytes": 6138077,
+      "sha256": "7e3f6c5196143316a69e3662bf01a5d72df82547c19eb1f6acf2aa6968719a5f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/georg_back_view.png",
+      "bytes": 495262,
+      "sha256": "587b689bee5e9bfee7585b60dea1028e47cdfb87ecdabe32fbb3c419e8434980"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/georg_depth_map.csv",
+      "bytes": 203211,
+      "sha256": "f7d4e0e2b7716b96d883fbe3cf4cd9612b9a668fa0e43119eaf66d77bda659a1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/georg_depth_map.png",
+      "bytes": 159728,
+      "sha256": "86b5bca4d34722b7fb154b19824b3cb632291c14e67fd51ac830ae5a50f82159"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/h_scenarios.csv",
+      "bytes": 21970,
+      "sha256": "4f906c1d9e248e474d07eac13116dcb7b12e46c4cddd736bebdc9fd269206d0c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/known_truth.csv",
+      "bytes": 1142,
+      "sha256": "42e81ffe08ac619e3545cdb662be25ae97bdb12c617023eea28d195dcbb56828"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/launch.py",
+      "bytes": 1906,
+      "sha256": "d2465dd6b95be78f0be4e3fe1c9c2761049e308daae507cd791cb6f80bb5b512"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/maps.py",
+      "bytes": 10584,
+      "sha256": "5ee44a06ea8608cc7abe82c99c8e97124a71b57b1cccec45700ebd69c7b14b14"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/METHODS.md",
+      "bytes": 16512,
+      "sha256": "46d7c3c663e7683f12ff38c1910f5a6d0f8d6b23febcf20b423ffe319170dcae"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/nik_back_3d.html",
+      "bytes": 6107173,
+      "sha256": "ea31c40711821c2c06924fd16ed43778c71141a5b27caa44248563aaa1550134"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/nik_back_view.png",
+      "bytes": 443431,
+      "sha256": "6ac68310e3e6e44e75bed67be22c538e5b0f6e3c9c88da5f9acdd6e1c52f892c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/nik_common_nine_sizes.csv",
+      "bytes": 11534,
+      "sha256": "62674c3517ee3d53cfd7d17e66262554350aab830e5cf4391e3f86efc3e304e4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/nik_depth_map.csv",
+      "bytes": 160179,
+      "sha256": "f7791b6b99b0c979ebd45d27275c48f73b658c4179dec576a9e496c3605af9d1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/nik_depth_map.png",
+      "bytes": 153920,
+      "sha256": "210c4758a490166d037e729c2dce85ac2b8b8e55dc9714a40baf70952218c8bf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/normal_variants.py",
+      "bytes": 1959,
+      "sha256": "0308f88fcef82b24bf6321a524b9beecac92e2ae16745af49592de49e5b4fdd2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/numerical_controls.csv",
+      "bytes": 1344,
+      "sha256": "359e0b43b3bf1ca039f874d429edf395caa41aebc0b5aaee969584d02ddab9af"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/numerical_tissue_checks.csv",
+      "bytes": 7739,
+      "sha256": "31b8458b02c506b11af3cc698cbc7f4f9bdcf14ec7df3a5a958e8cdb676b3f26"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/pairs.csv",
+      "bytes": 165290,
+      "sha256": "3f981ce73b87d20747adb5c67a37e554f0712e936939f23594e4762b5dfad73a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/plots.py",
+      "bytes": 3334,
+      "sha256": "1f6dc07e3a1151ec0137025f089f4d1ad66e3eb0ccf7f25f638e78e3ff81b70c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/prepare.py",
+      "bytes": 5561,
+      "sha256": "ca68d960e1f2e6a1602ff7d750eacdc6b9929f365c081fa9a28a75b5f11a5788"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/pulse_attribution.csv",
+      "bytes": 3593,
+      "sha256": "dc04275fca2bebd53b9d5928b9019803a2c49b495e85bf608d6f37e13c767caf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/pulse_signals.csv",
+      "bytes": 1388,
+      "sha256": "20279a6feefbfda0a56a40c84160baa2dd05c52be0e60341e789add2fb251e20"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/README.md",
+      "bytes": 20970,
+      "sha256": "bc0334f20adf33fb7b13f0b2fb1a53efb568c1e80365cbce0140f6814b193a8a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/refine.py",
+      "bytes": 5190,
+      "sha256": "1e6be055307607fe5f2929adf0fcf4b0cd9229f46ad21ed24a8d7a5dcb79053d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/render_back.py",
+      "bytes": 3640,
+      "sha256": "99a5874b744122fe9fa241c106734e093f0202004bfaf1d7861557d79a104106"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/representative_pairs.csv",
+      "bytes": 8228,
+      "sha256": "efdb1f0457cec183a8b78eee4c2377dd75acccd05e388fb87588ad2015bb8011"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/sensitivities.png",
+      "bytes": 179903,
+      "sha256": "3e7def140e7aa1e83b28b878d8412b6b3676c7136cd9a1c094e9c4e74f832614"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/source_hashes.json",
+      "bytes": 37360,
+      "sha256": "32c94fef0d3637bfaabadb0f013fea0d78464b516c7620c12533ec605ad64b8d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/summary.csv",
+      "bytes": 5790,
+      "sha256": "b69aba50fc2dc0215d2ba4d2585fd59b81a9211287568f9933f6789382aa2457"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/tissue_transfer.csv",
+      "bytes": 5071,
+      "sha256": "05285657513fe013340803da9c58ec0ef1f1c57fec0e8633c2e97a6e66a24557"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/verification.json",
+      "bytes": 3616,
+      "sha256": "9ad8b753798c16dfbddaadc1c44fbe92d9fd68322349116a174bd9cb6cf2d11b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/back_placements_20261111/verify.py",
+      "bytes": 5950,
+      "sha256": "b97d3f1588c5bfb06a44df19680f263db234fa6f8c772d66c72963f8fa88f8a6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/bmstu_all_sizes.m",
+      "bytes": 4631,
+      "sha256": "72783815b5ee150337569df056cb9b67fbfbf652837d36f52b54a3c7b77d4062"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/compare.py",
+      "bytes": 13061,
+      "sha256": "50b439beabba6055de31aed27a196ad8698049a8005987ec644718fe93f78e7a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/compare_merged_fat.py",
+      "bytes": 3491,
+      "sha256": "a845900c1bea311d70f748ba9439eb6471d0e7190bed54df93dd8f96a873d934"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/comparison.json",
+      "bytes": 18942,
+      "sha256": "f4cd322276abc3a79147e68bc96443381ba371d2b07f7173b030944c076e5c88"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/fit_two_tissues.py",
+      "bytes": 6166,
+      "sha256": "5a90b03e53f897fd4c3d96e6759652bd4f94f8b9d7d5fc3f5ffc95ce96630347"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/fold_scores.csv",
+      "bytes": 13832,
+      "sha256": "f62e32f005622db261d158590cca4e5eb254fafde93e8117adf87099ad30cbf7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/HANDOFF_MONTAGE_DESIGN.md",
+      "bytes": 26628,
+      "sha256": "d94a2ca84a2aa75be9325854d8c811aa4c34455fa9ff670f6b0426123b339c63"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/heldout_90_110.png",
+      "bytes": 252012,
+      "sha256": "710b39bcc66a6592df83beb722b44422bcc9221f2239bfdc86b7ced970af6557"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/heldout_90_110.svg",
+      "bytes": 177991,
+      "sha256": "6a74fa502de512cf2ba13c2bbeaf718769fe694721c4215baef65c557268f437"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/heldout_amplitudes.csv",
+      "bytes": 43390,
+      "sha256": "bab5ebd453462a4b7ce30e6ef5c40be3d80de8f9c8e1cec7e70101de1d7df8e6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/heldout_waveforms.csv",
+      "bytes": 6659809,
+      "sha256": "18bc436adc83bbabaf0c668101bd4d01df19b2ce510eb845d2a9aded76852ecc"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/launch.py",
+      "bytes": 3214,
+      "sha256": "96cd18c7ffccb254a7cc8a62f0537209ec84b627e9418e394c1fded6c8b68e1c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/MERGED_FAT.md",
+      "bytes": 5672,
+      "sha256": "b361eca9c52f5b2be421e70bb8575d6eb7c2df8159b57f9e6bb52761170fb53d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/merged_fat_fit.json",
+      "bytes": 31458,
+      "sha256": "f906116693cf50e19fc0ee0e6660e7ab6129ba9c9712484bd008aae2386b1ff4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/nonlinear_check.csv",
+      "bytes": 943,
+      "sha256": "bf83e91880502e5b0f0283d7381899805df13bfceb7eebbd4f171d10c5e4935d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/README.md",
+      "bytes": 10554,
+      "sha256": "0447895239e1fddc2e73f152eb7c20db4b69cc4375b9ffb33c566ca4eb522eb6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/sensitivity.csv",
+      "bytes": 24005,
+      "sha256": "dd5e5745c778a55a0301b02699cb4c68fecb04dd101cff125e47ed22cfce1e92"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/two_tissue_fit.json",
+      "bytes": 19191,
+      "sha256": "e3b975bb7c90c6c2f63c7e8dcbce98eb3dd4ecf62153917857c4a77a4b4c191b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/TWO_TISSUE_FIT.md",
+      "bytes": 11271,
+      "sha256": "d7656e045a1b75805140b8a801e28d0e5375ee2709dab1ba442894fdf240cd9e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/two_tissue_waveforms.csv",
+      "bytes": 218452,
+      "sha256": "6ee9e0686f83b77c5dcfd6304d2b798f0d58d20c367707f9f2a54f358f535502"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_all_sizes_20261110/two_tissue_waveforms.png",
+      "bytes": 179207,
+      "sha256": "ad2593673e98a2c6e970e37fe134bbb585108008f6efce48064c4c5997d16b55"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/bmstu_five_tissue_pilot.m",
+      "bytes": 8118,
+      "sha256": "c519c9880c46cc746e35745e4d6836f6b0845cdd49b4888a764a2f3266f5dbe7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/heart_response.csv",
+      "bytes": 8337,
+      "sha256": "8d5304828b08ee29c8476a8fbb56585c6fb661490e41f8d926e16575ed1ba76b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/heart_response.png",
+      "bytes": 126614,
+      "sha256": "90f6c71145df9fc67ee622cea2a1edd707a6e228136dd625566b2e867597570f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/heart_response.svg",
+      "bytes": 60540,
+      "sha256": "5897492c8a54246ebe4b7e9beac67029c32a2acfc4bb09f65b323b43a1f46ee4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/prepare.py",
+      "bytes": 9000,
+      "sha256": "2ca698627b2fea06c8bd1d61a93458c0d45bd3c85749c6e2ef366be308fd60e4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/README.md",
+      "bytes": 10955,
+      "sha256": "b853a8fac67d4f2e962a64339e2a7789996afe7cca92fd56cc351c27e4d3e23e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/run.py",
+      "bytes": 4057,
+      "sha256": "fcbda173f5337291c00567eff45f62b3e75f7ebfaf458589f5ca7b9017105f5f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/sensitivity.csv",
+      "bytes": 9321,
+      "sha256": "a6aad2ed96787ec6625ee6356141da293475dbedc5ae3720dfcabfc11918ecd6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/sensitivity.png",
+      "bytes": 154121,
+      "sha256": "7893b77ffe8202fe995e82ddf3feb8f42feea591bf271a6e1d70c29e72246e9a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/sensitivity.svg",
+      "bytes": 74638,
+      "sha256": "08e88502429f7ecd5f5e64e4cb9baa94d97850e04b539b892d83abcd45bb2ece"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/summarize.py",
+      "bytes": 8534,
+      "sha256": "1ab3404811c11f7e753f86b7c771db0f9a06f50bb2bf56ec9e9a34ceb25b3edc"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_five_tissue_pilot_20261110/verification.json",
+      "bytes": 2142,
+      "sha256": "ca75685720e5f02b1a37aa1e530dd3cea55e5d02769983117ecffc359e60e548"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/compare_fat.py",
+      "bytes": 2965,
+      "sha256": "a38599eb0e1fbad2ba682eab72fe29c7a83dde84f815f528805ff5a32ff56496"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/comparison_U1_U2.csv",
+      "bytes": 13993,
+      "sha256": "05dd501476ea9aac9bd263d2f36da26ba3de749fa73ee7e3425b52bc0b7d8eaa"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/conditioning.csv",
+      "bytes": 775,
+      "sha256": "acbee228b451578df04cd695fbfe2b9971484d121646c7e004a21f625fe80d9e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/merged_fat_comparison.csv",
+      "bytes": 1679,
+      "sha256": "454ce26b3850ebe7c6f9d1e522eca6ac53bc056a5c15203c6f32d09c41fca665"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/merged_fat_verification.json",
+      "bytes": 1095,
+      "sha256": "16434cad131cf98cfd56108d5ca56cfa86a7fcff88b80f07f669b87b5f4d569e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/PULSE_METHOD.md",
+      "bytes": 10561,
+      "sha256": "de2a1aa485e92a43719b8ddcdee6299ab8b9abbd481937abd22a1f9f85443369"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/README.md",
+      "bytes": 11360,
+      "sha256": "8abf6459adeef381f99306e632e23afa9c520b59d2ddda1586feb018e9220512"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/run.py",
+      "bytes": 4930,
+      "sha256": "ffa67178cbf5b952bf22b47ed518b5633a515fbb7e2bbf68f6fd8972a123a783"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/sensitivity.csv",
+      "bytes": 32642,
+      "sha256": "ac9404b3694a2247bce0a0c335236ae3a56aec78b6b063ab5327eb6154076740"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/summarize.py",
+      "bytes": 7436,
+      "sha256": "331e484efedc360da2359ed598b910ed156ad577f74fbf8b535d39ed87cb0d04"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_georg_all_sizes_20261110/verification.json",
+      "bytes": 2264,
+      "sha256": "804a0576a67fa1fc2ea389fd3d95aa4dcfab84d0476d639c85bb6c0dcaf5cea3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/analyze.py",
+      "bytes": 17886,
+      "sha256": "cda8ba1cacc5a1100ca12e5f7572a46ffb229de7d00ef81a37d3bc1291dcf248"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/baseline_estimates.csv",
+      "bytes": 2697,
+      "sha256": "cfa43b9d4fd2c8238b87e0e011748d9ab6a3c1c04539e7e02c58a9ae2632f1f6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/baseline_fit.png",
+      "bytes": 270226,
+      "sha256": "6ec401d91b92570b251eb694824aae9c875aca95dcd3e67657f269bf64f13731"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/baseline_profiles.csv",
+      "bytes": 92245,
+      "sha256": "8536e5f12aabdc231c30cad5518641243a2c87fdd600a70343fb6b0bd6cb6ae3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/baseline_scenarios.png",
+      "bytes": 74714,
+      "sha256": "43fd434879157ca03ebd5d0061455b218cc0f8c962a922ca2931c3f65cddf827"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/baseline_uncertainty.csv",
+      "bytes": 3654,
+      "sha256": "d3fc35d9d8f6c900a7854ecf0e54613e70185d072f29de227297ac976ce8e187"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/bmstu_u1_sources.json",
+      "bytes": 1797,
+      "sha256": "9ab222befeed27dcdf066efd2608dfe12867a42007c9d3d547b993a632c98c1d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/bmstu_u2_sources.json",
+      "bytes": 1797,
+      "sha256": "f98434d4ac79db4c86eb29b9d410e9f4c90b07d38d06042d37b86f6587aa3dbc"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/direct_pulse_checks.csv",
+      "bytes": 2647,
+      "sha256": "7d84c650337a276ab4b7de4311f6bd27d7ae1ec6e7e019eccdce80b0198c894b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/export.py",
+      "bytes": 21748,
+      "sha256": "22b885bde52b86bf012fe9b8a79f4b33f5342e8003e311bddaab2606283f3ae5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/fitted_baseline_sensitivity.csv",
+      "bytes": 33346,
+      "sha256": "61c3669a421e77dcec77acb35f83031ff8a371ac1890eb95205090d4a6afa7fe"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/FLAT_MODEL_SENSITIVITY.md",
+      "bytes": 15690,
+      "sha256": "4cbb4b9abae452ebe7a360e51608381110028e93835b93a4562ccf6e19784785"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/heldout_records.csv",
+      "bytes": 15570,
+      "sha256": "63456ff06d4a8656c7dadc4cfc2dc90b5eb26584f56a15f1b1a2bc00c88c049d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/heldout_summary.csv",
+      "bytes": 925,
+      "sha256": "8b2628d16629d05e6ac381776ba70e6e3869c30ee5bb16f20523a837d99cc314"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/METHODS.md",
+      "bytes": 28529,
+      "sha256": "279954d0fbd6bdaf819d7f7b0e1b16962098ea6e2c2fe15cde81384b5d9b19bd"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/numerical_checks.csv",
+      "bytes": 130716,
+      "sha256": "3e88094eefadbd034cfbc05789faeeb4640d9653d61c02487b82ffda70b73d2d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/pair_comparisons.csv",
+      "bytes": 49526,
+      "sha256": "8ff0566fdc43591f7760aa0117ae167b0699a761d33ca35c92d336ee1b46f59b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/preliminary_synthetic_diagnostics.csv",
+      "bytes": 16597,
+      "sha256": "93f996e6966002ad1f180d914fc7434d9d78582ac807b1a1d0b39e96da3accd9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/pulse_summary.csv",
+      "bytes": 3345,
+      "sha256": "0988be48254c251aabefa7088d35ba35b18f08acaeb8112a40f8d8234671e3e7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/pulse_traces.csv",
+      "bytes": 1051235,
+      "sha256": "95df2b4d8710f0886cdb1f89e3fd3fa9dbca0402ad0f0577ec0084424e874e04"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/README.md",
+      "bytes": 27992,
+      "sha256": "5abe890814a88aae5d3e217fcbabdaea52bd456e2270d18491cf95ab445532b9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/refine_synthetic.py",
+      "bytes": 9632,
+      "sha256": "b35d77e4fb345cb7d5344f02eb8471b1eb3ae7087ae829630904f4a9b550f8e2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/run.py",
+      "bytes": 8550,
+      "sha256": "066be8250ab1f78a3258ee3572cd3541c45d192539f4f8d6e21fd433c28af2d5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/scorpion.py",
+      "bytes": 5529,
+      "sha256": "388dfc7595001685f7dff3f6471015c7bd32e62d831134296e3fec5fdf3ed319"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/scorpion_u1_sources.json",
+      "bytes": 1797,
+      "sha256": "1a183b9667fc39bba78b38ce9cec8550a2a13094d1bfc2257889037daebcb462"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/scorpion_u2_sources.json",
+      "bytes": 1797,
+      "sha256": "c822f3e0734089ec749022d1ff1b5f7ba77b48b3b46e1cfbdf0bb31b430029a1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/selected_pair_full_checks.csv",
+      "bytes": 708,
+      "sha256": "8ee36d0dbeb3bbc0d7ca368a3138cfd0f896caf2bd7e8305a59e3f3fadac8a5f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/study.py",
+      "bytes": 7722,
+      "sha256": "c089e60c6bd6ebe61dbb365784754bb6a918c5f24ebbb20aba1667376fc04ad7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/synthetic_pulse_recovery.csv",
+      "bytes": 4568,
+      "sha256": "49ab8d89c1b0865d2102b198d93589ce59a875636a6b0c08c37e03758a107c61"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/synthetic_recovery.csv",
+      "bytes": 9031,
+      "sha256": "946018e8b6d4f9ffc05efbc7a2af2283ea86914a2ede53740281664580101560"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/synthetic_sensitivity_transfer.csv",
+      "bytes": 20940,
+      "sha256": "5aef70b0f1dd759245d588da8aed01183c41618ed7031c7767d5eaecfbd55d1b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/tissue_cross_talk.csv",
+      "bytes": 14943,
+      "sha256": "bf614b715455f5068eaebb9b79df13dbdee0aad6ef5593f6cef50de1788cba8d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/uncertainty.py",
+      "bytes": 3217,
+      "sha256": "35b4bd8a9f18e3576687c95d0d9486fa4a224ffbc9fec0a9190412622f8524c6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/validate_holdouts.py",
+      "bytes": 5639,
+      "sha256": "d66a0ef4961e8edc05a3b8d76ea8547547cc30b2f6828884092ea1e34373c3c7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/bmstu_inverse_20261111/verification.json",
+      "bytes": 18545,
+      "sha256": "5098cae9227bdb3bc7cc8e360583f63b53c22b2cf91c2d77dc3e85862499422f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/apparent_values.csv",
+      "bytes": 9714,
+      "sha256": "8381d07c56b609d023d61727554b7fa344fe021a5207c6cbb944ffcd258058fb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/artifact_manifest.json",
+      "bytes": 10907,
+      "sha256": "3c6b851b6ece57533a713e22444e4738ccbfbf4aa4594a54a665799827f019e7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/bmstu_georg_apparent.png",
+      "bytes": 175155,
+      "sha256": "0ec02537a47daf72aeec8f21a9488733cb088765a3bcade947afce3801a5fb03"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/bmstu_georg_inverse_methods.png",
+      "bytes": 135970,
+      "sha256": "f5dde20a2e15eeea1b8269d87218d14931d16b07eede67563a906fe814a292d8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/bmstu_georg_pulse_waves.png",
+      "bytes": 910065,
+      "sha256": "65062eac210e7c0638db9b7a06896be88bfeb1ef0432815157b8b3fea831f33b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/bmstu_nik_apparent.png",
+      "bytes": 179024,
+      "sha256": "6c4f7ca68a979255c4da63ed43d7c0c71039e49742c82589393ae84b57e8ee19"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/bmstu_nik_inverse_methods.png",
+      "bytes": 133444,
+      "sha256": "6ac8211f6127f95a17feccc52a285a0c1a5cd25540db8e6e187a784d6a53f4df"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/bmstu_nik_pulse_waves.png",
+      "bytes": 635784,
+      "sha256": "f14d1f2284893ded606c8480fc79e17697c6c770b4cebca9d288d2cd85e285c5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/common.py",
+      "bytes": 971,
+      "sha256": "ba7e3a856711b6f3a327c59011a4af515b0c1911f32b88af48aeb2117a4f2877"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/compare_phantom.py",
+      "bytes": 5596,
+      "sha256": "88ca158b435b3ac70e43f7b4787983b9a25d0065c3fb397fc055574a6931b40a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/compare_uniform.py",
+      "bytes": 4064,
+      "sha256": "46c614b47424d7fb37370b34b122d4b99a5199e6ad02cd9bfa7ea2fb85e93494"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/controlled_CT_signals.csv",
+      "bytes": 6741,
+      "sha256": "86d8376c2c0b23594cc8672aaa0ec171fc86ab5088465ca0aa22bdf1cf307699"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/cross_timebase.py",
+      "bytes": 4730,
+      "sha256": "801675a3802671e79f599795a1669c95b99458472c1a5f2319394de7294a9598"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/cross_timebase_comparison.png",
+      "bytes": 469484,
+      "sha256": "426f204c9b12d1a483037057cb3f35da81fe175077b23399e44974b3d791cc8e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/cross_timebase_scenarios.csv",
+      "bytes": 852,
+      "sha256": "4cb9a73621ed587abddc9114ce70542a2b67a5c8985e6fb4c99dbbac3eed1bed"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/CT_factor_recovery.png",
+      "bytes": 258623,
+      "sha256": "4c565a227453b3bd48df1b8cbd71c69e14db39af387fe045aad89c016a5be7be"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/diagnostic_summary.py",
+      "bytes": 6408,
+      "sha256": "9081d5110c79dccb562ca39776ba338dd093c7410c582249cf2b0e174d476616"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/electrode_and_tissue_controls.csv",
+      "bytes": 10809,
+      "sha256": "10eedfe7a9b037f3dc4f87afa7a96758a404372c3623efacf4907cdb149ff74b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/estimated_tissue_waveforms.csv",
+      "bytes": 4589893,
+      "sha256": "425d03cc562d7b2c8738f9258ee4ac98f12152ec99835cb77d1b0dec2c894d72"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/bmstu_georg.png",
+      "bytes": 314074,
+      "sha256": "71c95d5f0dba8779787bada54c8c249af4d71444c16aa8f75134876d39c5fcda"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/bmstu_georg.svg",
+      "bytes": 136937,
+      "sha256": "cd05766a466b40f4769eb824aec25c8eb287bc2feeb48595160bf7ce3233124b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/bmstu_nik.png",
+      "bytes": 358562,
+      "sha256": "ca30951f655f24ea27f0d60de4c2e4cb2a6ed953909398d02af4b070e8328270"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/bmstu_nik.svg",
+      "bytes": 153392,
+      "sha256": "aa222ef839fd08c8121db07c1ed6fcdc4e3f0d4dc8f126fce453cadd51472bb1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/build.py",
+      "bytes": 15655,
+      "sha256": "da81e01283f6cea0c795a0e9109956b782e72f24d0603c53c0e0a379f0cb2d2d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_1.svg",
+      "bytes": 11029,
+      "sha256": "4a2afb5d55218c1a0e4de0e43301739f1ca890546c83dec3e791706ec02b3471"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_2.svg",
+      "bytes": 10576,
+      "sha256": "c7312f5580b7730f579176f14d42bf6b14546946f13af65d401c0aba3a8281aa"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_3.svg",
+      "bytes": 13871,
+      "sha256": "571c7371e19f9c4327fd40cf89c35d6c5114587433e1246df5bd76e4555cd96a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_4.svg",
+      "bytes": 12202,
+      "sha256": "d734c0697d2f1cc837be74c10d8a67e43591128b29abb20f5ba34fe7e65ab912"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_5.svg",
+      "bytes": 12997,
+      "sha256": "5a7ac89786e03cd03529d4c3cbd8400d2d6b5b991ba812604a83a4921400dab5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_6.svg",
+      "bytes": 9118,
+      "sha256": "9fa1803eece9f5913b31c22ad27177021976b0b82b5b67200b944990ba8b2330"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_7.svg",
+      "bytes": 14418,
+      "sha256": "15b04c63ca9b53bb915a4ba68518937fa33b470d983c8e7c8eb77d88a351ca64"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_8.svg",
+      "bytes": 11725,
+      "sha256": "69701bf93d88a1a3f08b34dd9411a329b3bcc09abb7183d79239dd63207bcc81"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/equation_9.svg",
+      "bytes": 13697,
+      "sha256": "bbdd3ed69272541f2737fb97509ba72d250c7c2cf611ae764094d6cd3ec4e7ef"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/georg_apparent.png",
+      "bytes": 451488,
+      "sha256": "274a5330acc0d4d4aecc5d0f1bf0a253c0fe8aef7578fa0f7e21f8ca92e99758"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/georg_apparent.svg",
+      "bytes": 132625,
+      "sha256": "51c0fc83464b4a0cdb31b712d361c22d61ffe4d03b63d23013735a8cb41d075f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/georg_lung.png",
+      "bytes": 408270,
+      "sha256": "abc4520175f0d2661dfbb651c5bd70c6f29549fb62d71e7499bc1e3ab644821c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/georg_lung.svg",
+      "bytes": 185875,
+      "sha256": "c28d68da15cbd4c7e33d80d2835b6fd0a338a7ebd993cbeb1e7217b4bf36baad"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/nik_apparent.png",
+      "bytes": 431280,
+      "sha256": "bc38a04565111bac51db98685f0286c770ea06bcb5789d4bedcd691800e84a29"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/nik_apparent.svg",
+      "bytes": 119485,
+      "sha256": "549ee416f599f0a9e5fc1077503c4413bdb8d55283f13301066d6360829e2f31"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/nik_lung.png",
+      "bytes": 439653,
+      "sha256": "040e3bd30c128b94d703054842f2f66654af45a74e6c3185339981bcb103220b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures/nik_lung.svg",
+      "bytes": 173042,
+      "sha256": "bc2a7790f8a12aa4b6ab19ce2bdcecaa50d20289759aebb1d6dc746aa5cc0018"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures.py",
+      "bytes": 16096,
+      "sha256": "ce5bd3621a745bd24fea4c9532416411842cd4cd134eabc25b592f030bb63783"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/four_figures_verification.json",
+      "bytes": 1334,
+      "sha256": "bb6130955564e66b5a9b924a1012600610928b3bae664756d6b3053cda7b9416"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/bmstu.png",
+      "bytes": 343708,
+      "sha256": "5a33c6235b6b619ab0cfc99639437b817a03d2fdb3ec55175ad1dc1912318f2a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/bmstu.svg",
+      "bytes": 186071,
+      "sha256": "929c002aee5fef646df7213179ca6e5808805a638322b0aefed6335d9824f4fa"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/limits.csv",
+      "bytes": 23433,
+      "sha256": "e7e625c3fb7c3b772950892d95133ceaf7b06179fab279500d0fb69654b7d305"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/optimizer_runs.csv",
+      "bytes": 37773,
+      "sha256": "ac7027a7f2f344d9cb0d6072da3bf1fd9e0ba3b8eb008a621e0dc8704ab17278"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/scorpion.png",
+      "bytes": 327408,
+      "sha256": "fa75a5c4d26526a87663aa3b887304be1987ff809a134356870bbae99c089f67"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/scorpion.svg",
+      "bytes": 170246,
+      "sha256": "13fe890a78da0033b1badae5bdcb9f663a95edc2d7d3ae64f2531b104ca29789"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/verification.json",
+      "bytes": 404,
+      "sha256": "8ea19cf6eb99c0b0377bf6a6d0d4cb1ad2180a067f513c6e8d7884327a720622"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs/Георгий_все_пары_графики_и_параметры.html",
+      "bytes": 565836,
+      "sha256": "778e741d135eb1ab4fe3e5d9af21eb7f4067cca4ce83357be87055021ceba3b9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_all_pairs.py",
+      "bytes": 19856,
+      "sha256": "e2aa7fa706a33ca2cb70cc7bc49d40b69a73b9bcef3235d18ff73080ae26e388"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/bmstu_curves.png",
+      "bytes": 181369,
+      "sha256": "c75b2af2ce8cca1c11d996c07c8ee4f0f11cb5c8dc72771c705a2ef433100f70"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/bmstu_curves.svg",
+      "bytes": 207040,
+      "sha256": "bfd102d1064bf4b39a5ba9caa0771e6434018670087af16c9e1c58586dcb569b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/bmstu_intervals.png",
+      "bytes": 162032,
+      "sha256": "5ebcb76574ebc04eb88e991aabc4dc9d6c4190f60c6cb0f0cd4600b3d4d7860c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/bmstu_intervals.svg",
+      "bytes": 80323,
+      "sha256": "c8e10d9bd01be467af473182ead5347a34b20150fec1a9c33f6b62c36e2d8ac9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/checked_solutions.csv",
+      "bytes": 767,
+      "sha256": "c6ed923d047572cf3324cc2babd6eb1883e7d5f040bfa2490d12fc40275ec044"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/h_scan.csv",
+      "bytes": 268562,
+      "sha256": "d6b63bdd18e9c9ef90865369f0a59727d214326c74214b84256588552d2ad7e2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/intervals.json",
+      "bytes": 8010,
+      "sha256": "61f9619136dc3285ff40eda7e6cdf9781321e517a2f6cf594a5ec626638ca928"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/scorpion_curves.png",
+      "bytes": 159335,
+      "sha256": "695e417471fef8bef72d0c56f7eaa09906e58da002890d672dad1d482af7b853"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/scorpion_curves.svg",
+      "bytes": 168499,
+      "sha256": "183814fec608c59b62c3fc37ab28cb1ac5c62a535202c5f4a127d0bf7130e8ca"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/scorpion_intervals.png",
+      "bytes": 156606,
+      "sha256": "e593023bfd702dcb20c98af82b397c66179c0577acb34e44d579474596aa6b05"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/scorpion_intervals.svg",
+      "bytes": 78879,
+      "sha256": "a3bbdeadefe39ccac7899bda2924daffe6d1f810c84b989d5b4ae90ba5176d0b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan/Георгий_h_решения_и_сравнение_КТ.html",
+      "bytes": 743831,
+      "sha256": "79106f8b08c01ac3065333f63aa3d514dcdbf36cbecfc6302556fcf18cfed4cf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/georg_h_scan.py",
+      "bytes": 16271,
+      "sha256": "ff85a000c3e3185a102a01d2847f406acf8d6ca28bbadad33e0df321bf60fe44"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_georg_60_140/boundary_convergence.csv",
+      "bytes": 10187,
+      "sha256": "68a3eecebd261e4014765fbe4bfccab686b415b667a2283933e7816f802b56ab"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_georg_60_140/limits.csv",
+      "bytes": 6222,
+      "sha256": "0d823d7713e318a72c3b3c46f7b3039ec85ac25bdf45fb59e88ab59e20831e70"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_georg_60_140/optimizer_runs.csv",
+      "bytes": 15683,
+      "sha256": "9c54bd393aabf3cc338e5beb7abf1267b6197018e2beac7c26df160d3088807b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_georg_60_140/verification.json",
+      "bytes": 337,
+      "sha256": "6f3cd01f3ff4098986d7e2e7b348f2c541a81ed105e0e5ebadb0898e79e9c5ce"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_georg_60_140/Георгий_60_140_минимизация.html",
+      "bytes": 103288,
+      "sha256": "2937f02ce53e6fcde3ba3dfa850153c674b6b0c9de46febee7b1b44839ce03bb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_georg_60_140.py",
+      "bytes": 12220,
+      "sha256": "31b2c312bd8bc6e3f39cff759d1ba25e6c86a2e3ecc87615f0aa8c9f8db19bab"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_nik_60_140/all_starts.csv",
+      "bytes": 6616,
+      "sha256": "7f70c76899be3b09b3df7ce2484ff7713384dc6adc974e8e44bb19aecb8ed211"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_nik_60_140/verification.json",
+      "bytes": 320,
+      "sha256": "7be1eb81adfea47676f84813538743a86c02ca58eca214400b3e823e67b1e6bb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_nik_60_140/Ник_60_140_минимизация_и_сравнение.html",
+      "bytes": 70790,
+      "sha256": "adf5ef79b140e31498cdf899cc7065e7dfa0cc00b3e72591fd618186a8cf3dc0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_nik_60_140.py",
+      "bytes": 9584,
+      "sha256": "22b3e812a47713cf523acf1bee466f363bbe5b9f9b4602b29afc51063e58e0e5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_scorpion_nik/all_starts.csv",
+      "bytes": 14902,
+      "sha256": "bbf9dca174206ce19dede4e4b7a962bb7540e4cc6b4560fc907086922f7ca59f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_scorpion_nik/verification.json",
+      "bytes": 292,
+      "sha256": "8072801dd4e76f56efbe91037c8f04ae910b5713df443df7b3a24b15e2c80a3d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_scorpion_nik/Ник_Scorpion_60_140_минимизация.html",
+      "bytes": 66785,
+      "sha256": "3924c47f6fedaccdbd88727214e1ccc6aa034bb2b02b180291a2dcfec0a02c14"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/minimize_scorpion_nik.py",
+      "bytes": 7355,
+      "sha256": "2770fec2462e21948e4d138d9390df5c8f69524f3e8d15764f2357b513ee1533"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/nonlinear_nik_60_140/input.svg",
+      "bytes": 36570,
+      "sha256": "ca05bd00db4fd3298f92b837742e9922384210ed8a409ff55b993c088f618762"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/nonlinear_nik_60_140/phase_solutions.csv",
+      "bytes": 109643,
+      "sha256": "b6fd1b832b7ed078ab24a849ebb82d4695e2ff373378ff20fc0238162d99c277"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/nonlinear_nik_60_140/rho.png",
+      "bytes": 235301,
+      "sha256": "41e1da18924de9540b93c5707ce8a204b817087998e60b1f526a2b8e3444bdc8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/nonlinear_nik_60_140/rho.svg",
+      "bytes": 114483,
+      "sha256": "c4a5b4d38564207a1a369facbe19678d8af9e5e60fe45a53231d1e7aae585214"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/nonlinear_nik_60_140/verification.json",
+      "bytes": 1294,
+      "sha256": "a2ad783c834dd2c0baf248ad61d0f95098d4c946b09bdf9f890f1267d7b7ca23"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/nonlinear_nik_60_140/Ник_60_140_полное_нелинейное_решение.html",
+      "bytes": 882587,
+      "sha256": "e6b8038cbf5a7004d0a586f0721e0a49be5f1c4be1d0c06280ca02fa863bea8e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/nonlinear_nik_60_140.py",
+      "bytes": 22827,
+      "sha256": "dbed5890d5388b6bc33879bd2163cea968bd9dfb3d12c83626e5c3d23b3b99e6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/plot_scorpion_nik_all.py",
+      "bytes": 11866,
+      "sha256": "9c4e0110ac1c45a7838f13df5703d79e5791b2ef40164e57b04023f094474b74"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/pulse_curves.csv",
+      "bytes": 272838,
+      "sha256": "f10296a4c272a5a04586dbf66b0df6696aec3302df694fa390398b45ce82a6a6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_CT_delta_lung_p2p_ohm_m.png",
+      "bytes": 382535,
+      "sha256": "3d717f844cc1a3e49525f42767163f87be6f47a22c92d10dec1c68be3f748b47"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_CT_delta_lung_p2p_ohm_m.svg",
+      "bytes": 140107,
+      "sha256": "e50a0870d719e5178f82e68ac178269b529e389cab515fb30279ff78f3998ce8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_CT_rho_lung_ohm_m.png",
+      "bytes": 384662,
+      "sha256": "fc6008db1b5ed408167354729a8c7b738c14ff5399d2b8883f83e991df4cd938"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_CT_rho_lung_ohm_m.svg",
+      "bytes": 134953,
+      "sha256": "5c56d014832eb1e70f845c3d1f56c4efca9a2b48ee33aec6b2b279ccec0519b4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_point_delta_lung_p2p_ohm_m.png",
+      "bytes": 388774,
+      "sha256": "bb38c37d6ab56f4e51c28f3a9a612ab528b84e628053095c1509dc3f897996e7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_point_delta_lung_p2p_ohm_m.svg",
+      "bytes": 142152,
+      "sha256": "288bee8965ea53f2ff9286f19369d7b9b57b743135a9eb1b9554a4e12c92eb16"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_point_h_mm.png",
+      "bytes": 304349,
+      "sha256": "377272369d6ba8de14bd076af37b74f76f2d1df83443b33255edfbd682598f48"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_point_h_mm.svg",
+      "bytes": 88758,
+      "sha256": "d4f0ce0d6ef1015f8170bf5d517b8f738b05e95d8c926789309083ac072cf29e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_point_rho_lung_ohm_m.png",
+      "bytes": 385540,
+      "sha256": "0602fee412a73444c760d347ff2faa2b6e5dec22fc9a4ff86ff126737f346fba"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_georg_point_rho_lung_ohm_m.svg",
+      "bytes": 134881,
+      "sha256": "f17bdeb107d2b03fd59464b8dd82ab066961a2c0d87d64d7be2e6651591f1756"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_CT_delta_lung_p2p_ohm_m.png",
+      "bytes": 368684,
+      "sha256": "576265bba4eac235e61887b2623e99c5760c798280ab1ad2c9aea4d41fe4c330"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_CT_delta_lung_p2p_ohm_m.svg",
+      "bytes": 134659,
+      "sha256": "d79dc31910e57331c3bbf00a4d9a3ff217265de9abfb06331a428e52b856cd2c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_CT_rho_lung_ohm_m.png",
+      "bytes": 351113,
+      "sha256": "d6066a5d7db564b391a4e39fe2dc138c62544dd36c15883f824bd6a8a6b2b763"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_CT_rho_lung_ohm_m.svg",
+      "bytes": 127604,
+      "sha256": "54422da8b762b02f345e809aa3b0f2185561b80b92714a9b9551f53b29804ba1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_point_delta_lung_p2p_ohm_m.png",
+      "bytes": 345840,
+      "sha256": "a6073522035029f17660d24834f7ec61a69cbecffbc4f818f9a3a0293a334759"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_point_delta_lung_p2p_ohm_m.svg",
+      "bytes": 129228,
+      "sha256": "0ea731794c9ed9df686b5188c5bf0dfc14da208b111d4ff2b14fdd0b9f9c4da1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_point_h_mm.png",
+      "bytes": 286016,
+      "sha256": "33a947503c453f413fa811e0b90b501f988c4198da504b0c09f55f288f7cdb92"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_point_h_mm.svg",
+      "bytes": 84151,
+      "sha256": "9e72da592b39f69565eaa80cd16334ab53ad700e9c0558dd3d2d787580f5b2b5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_point_rho_lung_ohm_m.png",
+      "bytes": 344981,
+      "sha256": "3f99e84177a32670b06f30a2efd748c1d35546e311d81c2d007664afb4078bac"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/bmstu_nik_point_rho_lung_ohm_m.svg",
+      "bytes": 120091,
+      "sha256": "bcbeca9d2ed50a02143cca86f28376c8502781014711297f8448164011ced4ee"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_CT_delta_lung_p2p_ohm_m.png",
+      "bytes": 324140,
+      "sha256": "145d2d142f44dc76f0cd665b6e3a18702c63a97e04090db68661ba776357b8c2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_CT_delta_lung_p2p_ohm_m.svg",
+      "bytes": 125387,
+      "sha256": "64b231541e4aed874bb9e6879458264c33c131d8d55d0f673568b1f3b19884fe"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_CT_rho_lung_ohm_m.png",
+      "bytes": 325700,
+      "sha256": "ddaeb3e5b5a60cf22357e1ca68f15e069ed8be501bf93246f562fe4f6a26fad0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_CT_rho_lung_ohm_m.svg",
+      "bytes": 120738,
+      "sha256": "a7892698ae42470a15ae8e6d229dfcdea07287076e5a82b5653ccfd0148d1cc5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_point_delta_lung_p2p_ohm_m.png",
+      "bytes": 328005,
+      "sha256": "e01c57f362699dc5b1d2d9c60d4f10c529db4eb75c6629b311ed738fac782d73"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_point_delta_lung_p2p_ohm_m.svg",
+      "bytes": 125311,
+      "sha256": "99faa0272002f17088646fd3a4795eecd1ca753222465c1353f4c4b47071f795"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_point_h_mm.png",
+      "bytes": 257810,
+      "sha256": "c63aa869f58da1adf7a3c7056546c111acdf5e20b65d3aca5a9508936e006fe3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_point_h_mm.svg",
+      "bytes": 82688,
+      "sha256": "aee113e4a0bea85ca408d298de4417e7ff3caebb6c52fe3566c4ba7f79a93445"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_point_rho_lung_ohm_m.png",
+      "bytes": 328470,
+      "sha256": "afb04356a793638016b127835f37ef09bcf0db87fe0f6191a419c56381b1d728"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_georg_point_rho_lung_ohm_m.svg",
+      "bytes": 120425,
+      "sha256": "398fce28865c7c84926bca3ead229b1f5a8f25f78d01cdf4aa8b35f3983db5c8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_CT_delta_lung_p2p_ohm_m.png",
+      "bytes": 256810,
+      "sha256": "4cc326dc8d9e9574f2f2fa02af9468309bbe3501505432ac1a117045d9078145"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_CT_delta_lung_p2p_ohm_m.svg",
+      "bytes": 88017,
+      "sha256": "abded349344c253dc01236124f62ee36d75bf58bf6ffcaef06255e5441246676"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_CT_rho_lung_ohm_m.png",
+      "bytes": 235341,
+      "sha256": "25771bbf60325f5424b227f4bd468129f156f3765db85d31e8c94fcdf8f021c3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_CT_rho_lung_ohm_m.svg",
+      "bytes": 85256,
+      "sha256": "725dff1c5f0cc7f3a399b0265c442cd80c4151f59255dfb48f69593e83d9ed0f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_point_delta_lung_p2p_ohm_m.png",
+      "bytes": 269285,
+      "sha256": "b0dc29a994866aa270cd465e7a8f29bcd4fe3c8ec374efafd77520be27f81869"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_point_delta_lung_p2p_ohm_m.svg",
+      "bytes": 104549,
+      "sha256": "032beaa914f0cfa95fee83637b3c73f323890c9489e5a1369d0d6085217f31ca"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_point_h_mm.png",
+      "bytes": 208639,
+      "sha256": "29c3cdc82122a26a28fd5048a704803cb42e4384a18bbccaff6e6d8a34242e2e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_point_h_mm.svg",
+      "bytes": 73727,
+      "sha256": "aa1b8050158e3c45dcf0eddbb892a4321235f6d54558fa8cc83733c81c07dcab"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_point_rho_lung_ohm_m.png",
+      "bytes": 254967,
+      "sha256": "f55300a8882f8684df971f18676708e25b50108bd12eee933217875ef83ed01c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable/scorpion_nik_point_rho_lung_ohm_m.svg",
+      "bytes": 94470,
+      "sha256": "a0958704d168d27a5faa2f37bb9128945aa92a0980a39e0554c919b482740aa2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable.py",
+      "bytes": 9195,
+      "sha256": "952a62b122f9bad5b4b622225710b42c1ca8bd0b6ba834bd5dd731bb28830fa9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/readable_verification.json",
+      "bytes": 4668,
+      "sha256": "41a45daab052e11bd191e74e115e2a7e9dbc16539b5a12c966031888acb7d2b1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_0.svg",
+      "bytes": 8861,
+      "sha256": "8eb53f1ffada7f74410eb1de07abbb5b2a1bf547a5114caf0a5e4f8b2480b80a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_1.svg",
+      "bytes": 16725,
+      "sha256": "609a6c9672c98cd92b5da8c3fd27d4b75314a8c20cced79bcee52a9059a1bb91"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_2.svg",
+      "bytes": 11591,
+      "sha256": "ef6e64a0193e6d5863c0ab96ae1d0657528490a77621fc42b3c9d06b4269433d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_3.svg",
+      "bytes": 8207,
+      "sha256": "de420da891c712bcc2949aad3a418e5b8a42a84468b19e454f4ddfe741092f6e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_4.svg",
+      "bytes": 14683,
+      "sha256": "609eed4bd0890fe33d2e256bba737b19d47486cac36dd730f84bc16109a2855b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_5.svg",
+      "bytes": 10832,
+      "sha256": "e4e1bdf1679f467a6155c3ad91ed281846db09411bbc9c11b14388af00891950"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_6.svg",
+      "bytes": 11150,
+      "sha256": "e4910c4c74adf6402d8212a35cc5cf6a536737172afe56040acd4e17fd688b81"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/formula_7.svg",
+      "bytes": 8706,
+      "sha256": "6e320c8362d8f5c345bc0b0d25da777b0a54e9a2c8c169f618299215a765738d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/georg_lung.png",
+      "bytes": 179440,
+      "sha256": "ada7fcb0b610695534220a76045855a01e552f1523cb0cb1eeb50128f9c5cedd"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/georg_lung.svg",
+      "bytes": 133868,
+      "sha256": "11646bf9e42bf22790e7808ba7b1d10c555bdd3c256d03ba7a94faa474633c8e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/georg_soft.png",
+      "bytes": 169340,
+      "sha256": "c7924f48c8a9a257da429bffe142d83e4e2a2d797867d92dccd27f16c43e1447"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/georg_soft.svg",
+      "bytes": 126269,
+      "sha256": "408cfbe21dc3f17bb370a0e6cfbbfec9441e46cfdd85d230f8679e9c63c5fb0d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/nik_lung.png",
+      "bytes": 234477,
+      "sha256": "ee9b01cb1f7be61345edec9028989188b95fb6cb56582e3679798c7bf65e0b64"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/nik_lung.svg",
+      "bytes": 120893,
+      "sha256": "5aeb5bc9cf74a86bc506736cdb0b531697f1038207e4a61315323ecc726d6522"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/nik_soft.png",
+      "bytes": 233501,
+      "sha256": "580a1690903334a54c049895ebd3911f3044dada678b9930b427dea728708c73"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/nik_soft.svg",
+      "bytes": 121981,
+      "sha256": "48fc7e614018e3e0d7a39541d31254accf8f9a26a4321c460b58add882f7a7c4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/pulse_curves.csv",
+      "bytes": 109293,
+      "sha256": "252978a2673823d7243443101d74538feae6dceaff7cd232a137cf310c24356e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/solutions.csv",
+      "bytes": 17471,
+      "sha256": "6eb80ad31dc1e053a3365002741eea418c0fb13c7faf2f624e2e282ea905c212"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/verification.json",
+      "bytes": 2483,
+      "sha256": "22b07999232d4d8e3732a1f1b821ecf02c8ddc8ad8c87d893d4a3a57559fe360"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs/РФФИ_два_слоя_по_двум_сборкам.html",
+      "bytes": 801910,
+      "sha256": "b27cbae1bd11110d242e8a2838ebcacef68d0ab343ab728d111ea9772f8ca705"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/rfbr_pairs.py",
+      "bytes": 20307,
+      "sha256": "da86b3716fdbcdfcba079ad5bb21df0103bf8de498d7d3966484f93898ad72a3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_georg.png",
+      "bytes": 339695,
+      "sha256": "dfb84195222f5b7226d4d8c06d53b7500294833fa1c1d4d0a0d62ff5536536b1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_georg.svg",
+      "bytes": 142293,
+      "sha256": "77008d4e471a0d3be1a3fe9641a831b96f2c06572dec023233ebb9bd8f3a6a3b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_nik.png",
+      "bytes": 401635,
+      "sha256": "944402f700179132fc9b0198068b8644cfd5f905cefbdbd7348bd60bdacd4e1f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_nik.svg",
+      "bytes": 125450,
+      "sha256": "5d1f420b724955e7fa1ffb1da7927f26ae7c316fdb018593fdee257e4d5db088"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_nik_all_pairs/phases.csv",
+      "bytes": 74056,
+      "sha256": "2f70e2a79cf2c8e6dc8746e47a094be37c6ae7106dd241675455e59afac5e56a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_nik_all_pairs/values.csv",
+      "bytes": 1553,
+      "sha256": "7ee67eeecaef6c49f8b64e536b5dc0f1a4b6c70ca5037d270ac9f4d74058c48b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_nik_all_pairs/Ник_Scorpion_все_пары.html",
+      "bytes": 185319,
+      "sha256": "bd2445d55ed297a12f9284e44648993748b8effda357bb1138c6e5a5b9941eb8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_nik_all_pairs/Ник_Scorpion_все_пары.png",
+      "bytes": 320415,
+      "sha256": "cc328d4c6eb0733154252be17d9d716baffc649953d956588be1c805f738131c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/scorpion_nik_all_pairs/Ник_Scorpion_все_пары.svg",
+      "bytes": 134032,
+      "sha256": "76a385a9233a3d1cb90e32c9dafe7019cafb21826f08064cca24990d23f13164"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/solutions.csv",
+      "bytes": 27659,
+      "sha256": "6ff9e2107ce773246b6048e00f07ebb87142ae347ff28ee8f05d5cd58b07e82b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/verification.json",
+      "bytes": 1583,
+      "sha256": "8b9965b1b594f78a7302216d5e462e36247b362c9d2c806dd4093cfb5c54144a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/exact_flat_h_20261112/Графики_двуслойная_h_среднее_медиана.html",
+      "bytes": 967948,
+      "sha256": "68eb375fb90a105bb295a5536b67d75ca8cc4fe26a9a5d6dd2738d79adc4a573"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/export_inverse.py",
+      "bytes": 7837,
+      "sha256": "9f064dbc5cd36a05f3dadf7323b367b2a08070ffa2ccf586c25ba69b85c72b24"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/extra_size.py",
+      "bytes": 1751,
+      "sha256": "e2d3bf2af61cf7fee4723237c3e45c92164571f0afd9c479cacc0723ea1a59aa"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/finalize_inverse.py",
+      "bytes": 8743,
+      "sha256": "3ed9257da7d94e6ed43729659ecf3ef81517ef3b8fabcf8b44b1b5bf2dc7a319"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/georg_h_by_size.csv",
+      "bytes": 1226,
+      "sha256": "d5338908ec4d362be1efe9fc81456b8ad816a4360f18861146ef7af2cba1c441"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/georg_left_electrode_plane.png",
+      "bytes": 717173,
+      "sha256": "a5a230530e87a6e6d460a76031004722bda908753183ff598f458600dadb2cf2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/georg_right_electrode_plane.png",
+      "bytes": 746162,
+      "sha256": "35fdc8e2726d48bd1b5729121af238e1fa45d595fffd9a5fc615117036a14bba"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/georg_sensitivity_all_placements.png",
+      "bytes": 395053,
+      "sha256": "9fbd50a4bf0d10f6213d340edd41f3f51ced28f2789de2841528f503a006831a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/inverse_method_comparison.csv",
+      "bytes": 11399,
+      "sha256": "55995c7092801cdb235d572c033d056ce47810ea5898e8a9dbe38c4aab8d328d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/inverse_methods.py",
+      "bytes": 8678,
+      "sha256": "1e24a6e9eb82c3d07c5feb36b7a73e7ed21a0293b3c9bb5faab0cbaf0f65f0b6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/inverse_numerical_checks.csv",
+      "bytes": 4188,
+      "sha256": "139bc4c939d5dc7acc2379d67f09c7a3eb0dd686e6b33e1b2c0c7de894cb68e6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/layer_factor_controls.csv",
+      "bytes": 6669,
+      "sha256": "6d353d83f8eaa216fbfd17a5f4d0e36cde3926e97e828b0d2a917c1e9aeee52a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/layer_factor_recovery.png",
+      "bytes": 257437,
+      "sha256": "1aaba6cc64a61ff337d1ce778c0ea986560cee7eb6a64467ba5afeddf49381e0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/layer_numerical_controls.csv",
+      "bytes": 2713,
+      "sha256": "03436365a23cbd6c2d1907d7732d9ab90988906419c31f1d54b800c4f0b21c85"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/layer_phantom.py",
+      "bytes": 8351,
+      "sha256": "a87437ed4f3f5aa8b5300be1382704d2769e4277219085046c8c00a371ad5c78"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/matlab_job.py",
+      "bytes": 1601,
+      "sha256": "a93241997081d00bdfd6ad50d4a1b0d3e2b2d9fa67292deaf7dfa7ccda5f26b2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/apparent_conversion_comparison.csv",
+      "bytes": 5221,
+      "sha256": "f2cbc7eddaae0ba7d5be4d703b825e5b25b483492fb253940b3e6854d58c429e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/artifact_manifest.json",
+      "bytes": 15065,
+      "sha256": "80bd869115da3ac36b5d5571ead5ddaeb24bcf1ecfee823066e292b8e91dd92f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/apparent_relative.png",
+      "bytes": 209174,
+      "sha256": "a26410ba004dd24958a703a114bd5455c7ca911a1f90a1faa76f63ab5e5ce686"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/apparent_relative.svg",
+      "bytes": 67347,
+      "sha256": "4839c330b8883f6cac0ab814eaa8939dc09ccb6998108eb9d9035ebf04b4c07c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/apparent_shared_bmstu.png",
+      "bytes": 255957,
+      "sha256": "67e30bf8ff14029ea6325c0b6dcd0e5b97008ccc0c7c5a77e21f9b499541d35e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/apparent_shared_bmstu.svg",
+      "bytes": 77786,
+      "sha256": "548d1cdec909dcd758a846c890cab9e55f6212e0648db8259502ba44b53fd043"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/apparent_shared_scorpion.png",
+      "bytes": 238370,
+      "sha256": "5ac95a0206ce6e2f608b0e4b0667fffcecd59a543900914794e6df1037263f1b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/apparent_shared_scorpion.svg",
+      "bytes": 75219,
+      "sha256": "36f98a2bc6185c85d07b88465746d0a1c982a94123f2e5c5c2fd758a040d7522"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_georg_140.png",
+      "bytes": 824961,
+      "sha256": "c9d0b95894ff74b93395938ca401ba9b67d00201667f05ef9723e6470fb1e5da"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_georg_140.svg",
+      "bytes": 491731,
+      "sha256": "82ec052bb5b586509cfc0f54984c1d8a18a0803e5e8330dcc59f2b6e03f60f6f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_georg_60.png",
+      "bytes": 584002,
+      "sha256": "102f14c881093ef8edeb32e25da6773f9d0c4f46fb737ad5201bc3cf8ee0fa9d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_georg_60.svg",
+      "bytes": 331536,
+      "sha256": "36a1d33611404efb23c91dcc64c71c726b1f78d5068b0bcf745163d35818babc"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_nik_140.png",
+      "bytes": 650584,
+      "sha256": "870655adb591866bc798dfed5235a42925c2e26c80274f9aa24e0fb4ee7240a1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_nik_140.svg",
+      "bytes": 387391,
+      "sha256": "e64bd981e447235221b0a4c94bca0258be13d77aea5220dea6886e8c1f159b1a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_nik_60.png",
+      "bytes": 484764,
+      "sha256": "2aef33fd10d83d91eb1cec87d837e743add606bed40f0147324668696cef2436"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/cross_nik_60.svg",
+      "bytes": 274192,
+      "sha256": "97dd7cb8a96847667587f51714072ad3fa23c166eb3bd09b0c07814bcfabdb06"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_bmstu_georg.png",
+      "bytes": 350092,
+      "sha256": "823bef1445e6b773c3f61a84f02ec12c7fa6a4cbe2dc6117ac239ddffffc4495"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_bmstu_georg.svg",
+      "bytes": 124063,
+      "sha256": "5253035c73ec204697a8450bc24bf0f2338dc5e23210d4b02c5d2f69cc4665b5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_bmstu_nik.png",
+      "bytes": 466378,
+      "sha256": "30aff35841326514d70488da69f3c01d85ce9ee9d80f403a468cf821960b0d95"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_bmstu_nik.svg",
+      "bytes": 117292,
+      "sha256": "e4c158ccff298a2250a8f2522ab660e0416fe2e2d84852de534db95b9cb21777"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_scorpion_georg.png",
+      "bytes": 295165,
+      "sha256": "93e92ca5e5e761bed8130ccf3879f660de7333147c80c3a400236fec43860a3a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_scorpion_georg.svg",
+      "bytes": 113204,
+      "sha256": "b695d0cffd20ce87520cfac58b9598336d06e59812beee50130e735cafdd76db"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_scorpion_nik.png",
+      "bytes": 286978,
+      "sha256": "011e426f8ebf43f8e8c3374212c2f593173dcb4f5d4de89d0639abdb175a384a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/from60_scorpion_nik.svg",
+      "bytes": 98776,
+      "sha256": "4a5b2e0cd4ac975d624aaabc6d8df96c9d3f10a1781168cffc8b5ff013f51fc5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M01_01.svg",
+      "bytes": 10992,
+      "sha256": "f1ebcad5408b75dd5da26d8cb22569587e55b173ac62020537923223c7a40407"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M01_02.svg",
+      "bytes": 11650,
+      "sha256": "3085c8371ca4c6f54b0489daa5c845e15c896beecbe53c150ebcd6f8469ef22b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M01_03.svg",
+      "bytes": 14232,
+      "sha256": "2b53239f16089f3c540a38adf82b3f00a56ce0aa77eae873c5e66543de409df6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M02_01.svg",
+      "bytes": 7007,
+      "sha256": "d01d8da36d2c8db02629567ce6fd49cae3ddbeac7229bca297e62b5cfae830b4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M02_02.svg",
+      "bytes": 12389,
+      "sha256": "3f06457752863c28ed1db3f520103b235ac368f2d04e94f124a93eb75f988ed3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M02_03.svg",
+      "bytes": 11452,
+      "sha256": "ffec6ff6e7a43e2cd3f80977f3bc111e566fc397fc4d8a510e1a86ebffc8573a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M03_01.svg",
+      "bytes": 13384,
+      "sha256": "5a9d51223877e8f87e16225e31332ca8d17a2347e9600787aa4f41b44ee4e033"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M03_02.svg",
+      "bytes": 11197,
+      "sha256": "51c7d60227ef2547a4020f37699a96551b1ffee76d7af8c581732caab06b6c0b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M03_03.svg",
+      "bytes": 13717,
+      "sha256": "3f8ab95ea1c5b54026fcb0baf9e197670a5b8dff1bbfed6063a680d4b1239d54"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M04_01.svg",
+      "bytes": 13803,
+      "sha256": "d83df25638cbae142acf465042c629abca806faba7e6176c5c646580c901e858"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M04_02.svg",
+      "bytes": 13917,
+      "sha256": "93c171bac0b58d39238c4ad70aa1e15033a5df2ebd3a58fb6aef5de0892b2dc9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M05_01.svg",
+      "bytes": 14197,
+      "sha256": "4c263cf838e856a32577f69a78b370699dcac485ef5a75ff0d3dc5d634cef6cf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M05_02.svg",
+      "bytes": 14920,
+      "sha256": "cd73956d3c525284d21757d1c068f642c038d561596c208bbf86221b6263fdf3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M05_03.svg",
+      "bytes": 14455,
+      "sha256": "9089ca73f77ba254a3ac27a3920adef014b0ba21ce705f8bd0666847abdae978"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M06_01.svg",
+      "bytes": 9938,
+      "sha256": "b7a310bc82fe0023b29a2463e9eba8993d917db51f4e6996258af01b2839f51f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M06_02.svg",
+      "bytes": 15123,
+      "sha256": "89d2442ed405227db556913bfdc10e8c04ac8ccc959dec8d43e1bedc05780677"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M06_03.svg",
+      "bytes": 13735,
+      "sha256": "83abb413786afc58b25f13069bf37e81b369f807cc0b7bbc2e5c6c7065c832da"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M07_01.svg",
+      "bytes": 11533,
+      "sha256": "1e64e11e830e9f90e24f86aab44e5ab306a71242a19f4ed163ae7f2dfcd46eb6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M07_02.svg",
+      "bytes": 7090,
+      "sha256": "984b1f6c4d203082647e0a5e6a6dbc197acf21066bae95386e743354f7f7db72"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M07_03.svg",
+      "bytes": 7489,
+      "sha256": "496f904262c8cba28628628c9c9d0c3ebb5a8af4fb17ca48afbbea88ba70c90b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M07_04.svg",
+      "bytes": 11855,
+      "sha256": "ecc0e8906b47f16ee2b99bbc8d0616f4543792c9cfe7b541757f98b8a8e29575"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M08_01.svg",
+      "bytes": 13527,
+      "sha256": "3f3a1677d4ab94108424f79aeb0fe9880ec9633181740605c3ab7f1a1041fc44"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M08_02.svg",
+      "bytes": 8812,
+      "sha256": "e3eeec8600c6a026f0e20f89fdd289cc7cdf80eb556d9aa881aebe116df83632"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M09_01.svg",
+      "bytes": 11852,
+      "sha256": "9e0a555725ab969def3d6ced4d537b6fb65f81d2c04f0adfed8d8224a2100db3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M09_02.svg",
+      "bytes": 13525,
+      "sha256": "c7eb64ebdfc46a2c4e7ac957aca6828c8920e7718f76cab09e6fb574ffc55330"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M09_03.svg",
+      "bytes": 11165,
+      "sha256": "703a697d40b9f11a41fe95c72616033a9d4f2a9522a434b839bc4c2209ad76a3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M10_01.svg",
+      "bytes": 9788,
+      "sha256": "f9a3ebb53dadd3a01ab09f96b731c232a2efb849aaad923213f81538d3965f9e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M10_02.svg",
+      "bytes": 11809,
+      "sha256": "67d8de01d446c327365cd0e88ff9f9d93f03a16c32b11906fd1eb3c5a8a55d58"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M10_03.svg",
+      "bytes": 12615,
+      "sha256": "60b839eb2ccfaeff12cbd9453befaf8d50719aa5b2109a21ad2d8bca984bec6d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M11_01.svg",
+      "bytes": 15345,
+      "sha256": "176ddab7826816d219295499619df68d965f8de3b2e99faa2e62392404a9a99e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M11_02.svg",
+      "bytes": 13498,
+      "sha256": "45880aa613303781c1eb1cdd6575de4f1226ed0e4ab387471c9a39b0f8308ce4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M11_03.svg",
+      "bytes": 11382,
+      "sha256": "189ff52401db49e1460da4584b5a4d31be9b84d1b4c41d1ea78455a5a4b2f85e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/M11_04.svg",
+      "bytes": 15146,
+      "sha256": "3a602cf7772ac9b02bc20493c8830e8f32beeeca216d8888ab77161916e91cea"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/RFBR2021_references.png",
+      "bytes": 262465,
+      "sha256": "a3a3457bd56e375fc99cf20d9e3f9105118b5d1e73fb4a55e52911ad50782e6e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/RFBR2021_references.svg",
+      "bytes": 99376,
+      "sha256": "fba451ab451b32ea295872ee7ea3abdc36885aa95ac61c618be356bf3265f1da"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_bmstu_georg.png",
+      "bytes": 301277,
+      "sha256": "4436eea33c2cfbfd9a7b3108154ea918fbbb52dacdce87cd22914e1e731873fd"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_bmstu_georg.svg",
+      "bytes": 133846,
+      "sha256": "2edcf0504c4ebb85b333bc7c8063b5ce33b88fd4c314a12cd5d9b5a8eac0830e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_bmstu_nik.png",
+      "bytes": 275666,
+      "sha256": "76692f1070758324baaaf783d6c416d620ce3ba0dc79265c7599cf82ce33728d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_bmstu_nik.svg",
+      "bytes": 123000,
+      "sha256": "2f66843b0a182963d72241923121f4a5142609fba50617408c82de3d4a6c907b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_predictions.png",
+      "bytes": 389064,
+      "sha256": "59e80cd2bf8d86ecbcb2cd7e4cbe1b2be7f8b456ccbae7e69b46ac13d18c9af7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_predictions.svg",
+      "bytes": 99689,
+      "sha256": "3d576b26f15758e748ab38ca6b8c8cc84b742f19e049dcd782e4615c1c067c1e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_scorpion_georg.png",
+      "bytes": 294925,
+      "sha256": "1058109e87abaea0d428803ec93e33e695310a09b2889eae41934edafc860ce3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_scorpion_georg.svg",
+      "bytes": 139510,
+      "sha256": "72ce77c850d4af11fd82673944015cb11d42b06d49a25fcab37885f219ec9023"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_scorpion_nik.png",
+      "bytes": 253881,
+      "sha256": "29402b21a63ea9b85b46ac376a6ba5b575558a53a23cc7a38dc3ce4b0e95097e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/assets/sets_scorpion_nik.svg",
+      "bytes": 115436,
+      "sha256": "a71efc00bbf27e3e6a7e466ff0f198f7a4c66dc753f4987c54a367027c1e9246"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/build.py",
+      "bytes": 64050,
+      "sha256": "54e7f586ee87ca72b3d89bbb12ba79da5752eb87c037b5384048942304934b75"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/compute.py",
+      "bytes": 11600,
+      "sha256": "4b38c99238b6d88d5c6f1c92c1565ab6b1cdbb8169af596f53a3e6e39f00d693"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/contents.json",
+      "bytes": 25224,
+      "sha256": "f632e8ae249bec4eff464795e47610f7f9a6033a76ae1245ace4198b93c8c695"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/cross_depth_profiles.csv",
+      "bytes": 143011,
+      "sha256": "cd40548f4e7d95fa6f1d22a977105a0c1a3957caff5defc1cf415f73532ddf83"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/cross_depth_summary.csv",
+      "bytes": 1119,
+      "sha256": "1c92a56ece025c535d115f2cd69ab0ef1ecdf4b05aeb124900a9710788c28eae"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/cross_depths.py",
+      "bytes": 10700,
+      "sha256": "08f003f0afd21ecc655cee1de5899c86714b60406d76425f8207e7b44bd05906"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/FORMULAS.md",
+      "bytes": 20093,
+      "sha256": "0899ea10b032b74b0ebb7ee5422817ba7be78d7cc99ec15204e9aaf570fb9823"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/formulas.py",
+      "bytes": 20269,
+      "sha256": "bf39d499d493cc0dfc65d6b811138ab75429262dd13cc168329f82601247b29a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/fragment.html",
+      "bytes": 4510180,
+      "sha256": "e53628e710ca2b5422fb8cb13c6d835c5ebe63c860d02c46e392e2655e3bb7f2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/build.py",
+      "bytes": 19196,
+      "sha256": "2fd9a85c8215983755088ef9795d3587526f0eaf6cbc5cdea9ee3738d927eb79"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/flat_forward_probes.csv",
+      "bytes": 4517,
+      "sha256": "d444fc6f076e0c4b3beb5541df934a8f268db74b626f276e06fb79852d099b8a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/flat_response_bmstu.png",
+      "bytes": 352779,
+      "sha256": "6df1d24969a107b04a043f7a235716f5b2aab17d6cf614143b6e4bc5b6d34354"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/flat_response_bmstu.svg",
+      "bytes": 165389,
+      "sha256": "40f96e2694605038c7a3e54e51a607d2ecded87575056fcda62e5c04f00d4982"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/flat_response_scorpion.png",
+      "bytes": 187718,
+      "sha256": "85dd131bbe0075b69f1c6f883cfb27d39a958886c1aa1737fdb4e2ee253f7c27"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/flat_response_scorpion.svg",
+      "bytes": 97899,
+      "sha256": "3bc294f3f00cb2e7ab5fe29f61cd4ccab0f28721171ee999dc4f7b9bb48f8e40"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/rho_each_calculation.csv",
+      "bytes": 11034,
+      "sha256": "c4c47dad398a3a3b96cfe9021947965bf1026a5e440ef0432598deb1f8adef16"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/verification.json",
+      "bytes": 2058,
+      "sha256": "64a7664438c14187b3bb78425e033bce313affaf8f7e3d302d4a1190d5d064fa"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/georg_boundary_20261112/Георгий_расчёты_и_все_значения_ро.html",
+      "bytes": 389862,
+      "sha256": "a5c0d0bdb22f21f0ffff403a524de275c6333ce7a391f59f50aa066c9444468a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/lung_from60_by_size.csv",
+      "bytes": 41181,
+      "sha256": "4080103037634456956b86ee5bbfb7f26fc750652034524cb071d6f9975577e7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/lung_from60_waveforms.csv",
+      "bytes": 1605819,
+      "sha256": "cc89b1eed760ecf27bf8d141af9c33dad778715ec2314d5171c5311ffcb1c8a3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/observation_sets_and_results.csv",
+      "bytes": 17850,
+      "sha256": "1e933191faf9a6235ae752670835ffc66a472ea329d87582d1ae229a2a462273"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/pair_60_140_results.csv",
+      "bytes": 5128,
+      "sha256": "b83c6c750ee2a88f3cdc322bc6ac8d52edd2b6b1baab09d46f3815b5aead67f1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/pair_tissue_waveforms.csv",
+      "bytes": 346398,
+      "sha256": "fe2814a5bc673d75d5def3f36134aa91e8a17a960f8d23f1d2187d8042651c8e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/physiology.py",
+      "bytes": 1619,
+      "sha256": "301a7402a223e44fb73e0b349cfe42de95cb2f72566edd901969ec31bd86c1d9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/README.md",
+      "bytes": 44915,
+      "sha256": "52d4cf61794ed29d1480a75453986a2029fa977f54e9e3b834115e222f06f999"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/refine.py",
+      "bytes": 2178,
+      "sha256": "c3f1c1a68efb68ef95ab68d20546f7cd1b1e734a02d65d9fe34314a4761e5800"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/results_verification.json",
+      "bytes": 749,
+      "sha256": "dd6cd911cfa4152fddbd1a9c121a55aaf3edbe62a64a151cb09681fced6de12c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/RFBR2021_reference_values.csv",
+      "bytes": 3635,
+      "sha256": "c09460709e380d877329e9eb41dc2955a011bf2d31a1533ce1586915221d673e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/sequential_by_size.py",
+      "bytes": 10331,
+      "sha256": "3fa6145e870bee9dab9f0a464318febd27055142b857004c6737f0961c8839d2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/verification.json",
+      "bytes": 1138,
+      "sha256": "b234d3fc3a6e01cfdb198be2154da2ba4ae73b779a154ddbdd652d743c39849d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/verify_results.py",
+      "bytes": 5421,
+      "sha256": "5ac81bfc0bc5785b868a63c64de479d427760c97a66c938e4d75edabdcfc6925"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/method_sets_20261112/Способы_расчёта_и_глубины.html",
+      "bytes": 4511039,
+      "sha256": "37c379dad970d9498ef1f5a00274ef00687acdebbb4d58b2337b770485bdc927"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/METHODS.md",
+      "bytes": 26410,
+      "sha256": "2e9576ebafd77574c0562776dedb7e04febf50306cdc61ed1f5cbb1baf272e4f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/model_transfer_coefficients.csv",
+      "bytes": 89751,
+      "sha256": "a97216c51830a211679992e025bf830443aca0e567d647d930ac173b10834773"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/nik_h_by_size.csv",
+      "bytes": 1199,
+      "sha256": "df4bd24f95810b9504d592b0b167d3ac394f1b02b03a706a85dceac29dae7b31"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/nik_left_electrode_plane.png",
+      "bytes": 564492,
+      "sha256": "cce8a5da75573e712cd061301169d46bd31dcab2de3d8a018948858b25b0b8cd"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/nik_right_electrode_plane.png",
+      "bytes": 529617,
+      "sha256": "80ee15adc0ba9963f62f7b48350453d2374b653e408ce9c0485927338b3bf2f6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/nik_sampling_check.py",
+      "bytes": 18601,
+      "sha256": "fedbc786d3a3448300370a722be364c957a13fe0bfc78938dd032dd8b393e853"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/nik_sensitivity_all_placements.png",
+      "bytes": 462615,
+      "sha256": "9ebfd4c7babd6b1070b6ca3d669ad0fb4013043287134444e5cd0f14d4d0b27f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/observed.py",
+      "bytes": 15378,
+      "sha256": "44bc77d2d194437b57e41384942753654cb884148573b027e0d6e705a3f2e280"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/phantom_R400_s0.7_layer_factor_controls.csv",
+      "bytes": 6663,
+      "sha256": "95bf8a6a5f44028a69a12c9d8d496c6f5e1835eb9b8294829093499ac0928ff4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/phantom_R400_s0.7_layer_factor_recovery.png",
+      "bytes": 261561,
+      "sha256": "bd8fdd789491c150551e2604de362cb8e0ba8c7d69afb5b75a5b5ebb7bf6cade"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/phantom_R800_s1_layer_factor_controls.csv",
+      "bytes": 6661,
+      "sha256": "a06c86e397aa289799f69a011388d4b2293b0f003b599a5b1d70862b5d98b4fa"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/phantom_R800_s1_layer_factor_recovery.png",
+      "bytes": 260656,
+      "sha256": "1535fef7f760b98c2bf3fe0c794c8eaf7c1713d363c9e2b8bde80b924085534b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/planes.py",
+      "bytes": 8546,
+      "sha256": "ea3bb82455c57fab7f2cca3eca854e9cf1a1e5277a2a46ed6998fe7d7263fa4d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/artifact_manifest.json",
+      "bytes": 13513,
+      "sha256": "b86d20d690ec51402dc41e1021f75e2484d980810b5b56bef2e5421964f14f70"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/build.py",
+      "bytes": 13366,
+      "sha256": "bf6421d1702b1f9fc62fdbc9c0caed083d886769bddc9a1f90347ae929ddebce"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/content.py",
+      "bytes": 44211,
+      "sha256": "249e722e74e0af14107a712548f3b674ce1c6a0cc12babfaf687ca25d0117917"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/contents.json",
+      "bytes": 74406,
+      "sha256": "bb99b362f4efc375a72006b9fdf3f3f71042f9721783d3ec4c886d4694fccb58"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figure_sources.json",
+      "bytes": 7025,
+      "sha256": "d5956f26629e91737d6e66876d63fe3e33a5011ba9468d6235c80aab5c7cbaa0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/01_study_logic.png",
+      "bytes": 155955,
+      "sha256": "5612dc1ab6f43dd3550d0608e6e6f705583ac5c578e136e5abe401b78abc193d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/01_study_logic.svg",
+      "bytes": 64670,
+      "sha256": "5b658d11154396ea1345a537ea4349d5d104c0920501c5e1b805277e5a9f40f5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_bmstu_georg.png",
+      "bytes": 209149,
+      "sha256": "1df85c50871b43ba433592bb82ca0e0a4cde88ad825180771352d4990a0ff3f6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_bmstu_georg.svg",
+      "bytes": 81760,
+      "sha256": "9e9661d7e43708a2deeb3e3b802820388df45eaff12ede7f6d705f0265608c29"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_bmstu_nik.png",
+      "bytes": 210876,
+      "sha256": "0657ee48805abbad5daf119fe453de09840c3a5e4868fcf0a8535e3de1270a90"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_bmstu_nik.svg",
+      "bytes": 79707,
+      "sha256": "e3f9f9ebd7fb45f9c689e00beae4276b30b12ab29b8fba0e554f481aaa65cf6f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_scorpion_georg.png",
+      "bytes": 234406,
+      "sha256": "ec1f79a70f9a4c82544d5082aed16ab392f6c886fd324136292fa1bb84a6429d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_scorpion_georg.svg",
+      "bytes": 92784,
+      "sha256": "3e94afc984173c1717cdeaa716f90368f612c2b3012d3eea6fcd4e2b7f70890f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_scorpion_nik.png",
+      "bytes": 221417,
+      "sha256": "27f235704c8d4d38d8c28c0bed2b76a2cb9f4d4c7042dfb6a6ec51dab8e2ba1b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/apparent_scorpion_nik.svg",
+      "bytes": 85602,
+      "sha256": "ee71bf9700ee10cb21d6fc929feadc4267befa10060e47fce7a3390c8e639919"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/back_flat_recovery.png",
+      "bytes": 117126,
+      "sha256": "df2219f61a5c9dd1333d9fef342288a0c8e53f67370f2f6aeffd0124a2588b24"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/back_flat_recovery.svg",
+      "bytes": 56592,
+      "sha256": "8a8a4d8c774d5fb4bf811a418628bb5d6a06f38bc8d368eb9999d911e7e5c642"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/back_placements.png",
+      "bytes": 943451,
+      "sha256": "47d73abb2ec41d0fdb4fe02162effba0e5c72ee646da791109d13bb6acb37126"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/back_placements.svg",
+      "bytes": 228148,
+      "sha256": "d3b9ac7accba333f1db69307cbdf3c487a47e6531df4550e5b8bf5a8a8c28384"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/cross_pulses.png",
+      "bytes": 496563,
+      "sha256": "0f503951bf7d917ee48b7fb2065523f6a6a4db9e1cfc884277f73249c427ecb1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/cross_pulses.svg",
+      "bytes": 187991,
+      "sha256": "936a234d3d94cd525d3e996a37a0a6a9ca39d4a6313cb34969af5dc9ab401cf8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/CT_factors.png",
+      "bytes": 246346,
+      "sha256": "cccf3e80292faab41101728d2c2b1889cc43dcbd6a86bcaa75dcc0426ff8400a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/CT_factors.svg",
+      "bytes": 79103,
+      "sha256": "3bdf1751c725b32092518503f32b853d5c6cb67926479aefe5032be745dc8049"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_bmstu_georg.png",
+      "bytes": 126083,
+      "sha256": "7ad5224236c10ebf3fc6b3608f3c1eca70cd16a5468bbdb9a48f49d50c43876c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_bmstu_georg.svg",
+      "bytes": 66635,
+      "sha256": "e273a0a7487eefc87c6aff78180b15b0ab73c352b93935e1e270cfd912e84518"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_bmstu_nik.png",
+      "bytes": 122240,
+      "sha256": "878bc9a2a607be12cb5991b93a9ad8040893b99136c57a2a88503d41252fc827"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_bmstu_nik.svg",
+      "bytes": 66634,
+      "sha256": "7e1c05b9af20680759d0930572085cd39d507ba4995d588ce7d9ab945258ee6a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_scorpion_georg.png",
+      "bytes": 125388,
+      "sha256": "886001db145122b95144362aba1a76de681315ce968133e0e1647718cf3cd8ee"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_scorpion_georg.svg",
+      "bytes": 59402,
+      "sha256": "7fa2b107ed50c660be61e9c67de7af8f0c51bd31bddec2802f193373e3fc6406"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_scorpion_nik.png",
+      "bytes": 114823,
+      "sha256": "9ff724cded374c0397caea915616cbdc25b241eff9f60b677e75e9c0d6fd3d3b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/inverse_scorpion_nik.svg",
+      "bytes": 62633,
+      "sha256": "ff8337a8ec86464e72d5f33a5c5b0879fe0cb91db8c29fe25b25eada9b4dad07"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/lateral_flat_known_truth.png",
+      "bytes": 94364,
+      "sha256": "91a794f56f8ccbfa999bd8de0efd3c9630272f97cca69876a6f8340eb83835b0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/lateral_flat_known_truth.svg",
+      "bytes": 56027,
+      "sha256": "e971c65b142eef839cf18c4748f614097556140cdaad61bc5bbd54c83bb9990a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/layer_factors.png",
+      "bytes": 293940,
+      "sha256": "ee9ba359d968b03e471a525191efee42b14255f80dd3e0f34798d9c5a03df879"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/layer_factors.svg",
+      "bytes": 101896,
+      "sha256": "270d9e6d89edf9f7990437cefbf64e621420bb934bcd5179bf864e0bd54f3302"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/numerical_controls.png",
+      "bytes": 211093,
+      "sha256": "48c2e313b2bad5c0893947e0a0620cf9922225084bfebfffcc27d4859796ff45"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/numerical_controls.svg",
+      "bytes": 68741,
+      "sha256": "e9107261ad98ae92b78d01b2365869a37866b9f45d3bf9f25c72509ac43bf31b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_georg_left.png",
+      "bytes": 359207,
+      "sha256": "27579f3a604a4ddb9b8d58eb813d42957c636d6604e6d363c8ed621b7511d403"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_georg_left.svg",
+      "bytes": 240985,
+      "sha256": "070639407c2ce03205ed381c786cc7a668cc8185b47f31318c06a3af94b2db96"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_georg_right.png",
+      "bytes": 374475,
+      "sha256": "f4fea788f3fcaba63438e4859112da7705dcfb1f8ed5f7b0df678dc879542ea2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_georg_right.svg",
+      "bytes": 250132,
+      "sha256": "28fabddd31a2173d95db3b8d418a756801246005c0d1e30643ef2dce26ec1a97"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_nik_left.png",
+      "bytes": 310521,
+      "sha256": "2b65b6bfa8e0d32b1400e5ec5cc14e96556847e4b2c51d4602f91a4cffdc29d0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_nik_left.svg",
+      "bytes": 191753,
+      "sha256": "de662aa8d5a1cc39609ec09b7e3d17e37c37c1510a79a7aafb64af3a650cc500"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_nik_right.png",
+      "bytes": 297518,
+      "sha256": "7661228bf931d47b1faf97a53f043cd75b3e3063ef95a0c0120330d5d867ca72"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/plane_nik_right.svg",
+      "bytes": 181073,
+      "sha256": "1ac1ebc908bac416e9c6e9f7e78442e0c2ba913e6f862fdd4b7ff81290cf2add"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_georg_1.png",
+      "bytes": 794315,
+      "sha256": "2fe92fd61db5bc192a15c4701b0870a2905227f0606e2d1489af0ee251bf5eba"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_georg_1.svg",
+      "bytes": 368769,
+      "sha256": "f979d520f3706ef049847268dc419e5a7ee55f97a44969206bda2a54c83457c2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_georg_2.png",
+      "bytes": 587945,
+      "sha256": "c578317c25a689181b9e2117a6c5a0efffffbc6fd39e1377f29c509456ba7fa4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_georg_2.svg",
+      "bytes": 279409,
+      "sha256": "99c16e3958a9fec823aff5881c262c6970660a19808f0d025387503d1070858a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_nik_1.png",
+      "bytes": 621937,
+      "sha256": "bc6cb511ecacb17afece6d4a1d15386fc702f6bd44bc6f3614a97249707fd5ec"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_nik_1.svg",
+      "bytes": 320492,
+      "sha256": "cff047e5aa63daf3b6fc33b5463ee29009f39847940ae5adce4ec724e374471f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_nik_2.png",
+      "bytes": 406673,
+      "sha256": "bb2e33a9065fc19c0e410afb4f2b91fa14e399567423222f33a6a600da3a60d3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_bmstu_nik_2.svg",
+      "bytes": 175321,
+      "sha256": "44095dc1e9a88b86a1cfb354be455743be1f3bbced5ad35293665ff5fe7ee4c9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_scorpion_georg_1.png",
+      "bytes": 721823,
+      "sha256": "a4e62ef480725e725bf6897d4db88497eeb480a1f695931e62101dfb723c57b1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_scorpion_georg_1.svg",
+      "bytes": 391086,
+      "sha256": "806a07c4abbd79624525ba8efc56bdc90e1eb9c840f380c2da6b5061ca2d141c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_scorpion_georg_2.png",
+      "bytes": 253030,
+      "sha256": "100efae49c5e406fd3b574db8392ece05c32f784f20041acc5207c063e5a9977"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_scorpion_georg_2.svg",
+      "bytes": 135666,
+      "sha256": "bb7b6454d0c9b31614c84d9c2efefbe15be3465b0a3a2054f5162c30193d5ecd"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_scorpion_nik_1.png",
+      "bytes": 653563,
+      "sha256": "3758e05cca7b18dc8542cc1a43e93ac95c3878cf5bf6665ad7e69ed4be140949"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/pulses_scorpion_nik_1.svg",
+      "bytes": 318574,
+      "sha256": "f7e4f30502337f1f1a6dbb789a996e614031afbd7756d0d02194a0f008feb9d1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/residual_profiles.png",
+      "bytes": 213124,
+      "sha256": "3f40d895f991ea9f0e13d1f719c5c8d2fe00a0b2d703a8c1a987611ce91d46ff"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/residual_profiles.svg",
+      "bytes": 101126,
+      "sha256": "7f0479aaad3adc0da3c180771bf635991a1b415291392c441667ec914f70b74c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_60mm.png",
+      "bytes": 125974,
+      "sha256": "443abcecec5b04b31a0303ee1393bd77eaebf20f2dafc787a147a5d5b6f2ef2f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_60mm.svg",
+      "bytes": 134966,
+      "sha256": "c01da16eed7bde51dc08f43582075254b9b2f95594b7427a93ef7bcf6a1e4977"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_absolute_georg.png",
+      "bytes": 298073,
+      "sha256": "56d7668f8afdce03ca96f7d3a6ac05e3df5ff966b5608e1a2c0e3e6835de3dea"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_absolute_georg.svg",
+      "bytes": 118266,
+      "sha256": "f18c45af7a9059487c3cf0fd15132b128a5939dd0924b9de7a111ce9675697e6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_absolute_nik.png",
+      "bytes": 311124,
+      "sha256": "9612596a826bd2ba3ef33b56aaaf050009bb0c91e9eca865d23a4fd23106db38"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_absolute_nik.svg",
+      "bytes": 114222,
+      "sha256": "cf2738f330b83c6c33f30397cffd9302afe838f4334cb19bafc911f7bd6ced8f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_share_georg.png",
+      "bytes": 301588,
+      "sha256": "c9a7e207d8084f1184b9f6d311cd3e8a1fb3bf49958872390617c0e4730768b3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_share_georg.svg",
+      "bytes": 119167,
+      "sha256": "8100df80714d375850962dde1eeb4ef06354956df019a97f4ab375c9a44061ba"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_share_nik.png",
+      "bytes": 356599,
+      "sha256": "8df8f3049cb615b248ec1dd93533fabd6af57ee80f2411321326acdffa776bd9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/sensitivity_share_nik.svg",
+      "bytes": 119659,
+      "sha256": "53dfcaf18b86b49a5d90334211c06d78e7e7318382eb0a358127a69663c19e63"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/tissue_transfer.png",
+      "bytes": 181211,
+      "sha256": "090220550a36f49b5f0ae711916e2bf4c16b87b3198d52ae142c6c59f3354cec"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures/tissue_transfer.svg",
+      "bytes": 59000,
+      "sha256": "e79197455f5ae1ad6fc641f60fbd448701a2a47b6b18931eae49bbc3177bf046"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/figures.py",
+      "bytes": 27982,
+      "sha256": "b354c6e88e511200c21455e25b2fa51e7b2628f3dab684f1316565ecaf7bad2e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/README.md",
+      "bytes": 5242,
+      "sha256": "b5b584ee0467c4d728e2f27719345c014605484031c14d2663419a4c1524b6b1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/verification.json",
+      "bytes": 4698,
+      "sha256": "ce0b6b7df8179eff9c418bd78a628b09198587f37c5e41a3c0909d06bfa9b4cd"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/verify.py",
+      "bytes": 8174,
+      "sha256": "f5e35eebb83307a320536f9b72023bdcda27b5b2d894f6345cc832b21c911f63"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/Исследование_электродных_сборок.html",
+      "bytes": 12952455,
+      "sha256": "dd48b1d18bf2b1d94d16791d5b510c0a8a0ab7edffd114d87ec3841fb874873c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/print_report/Текст_и_рисунки.md",
+      "bytes": 73364,
+      "sha256": "9f4e05c199d876f372fa3d6a676c39ad75c86b52781bcbcf7ee910844a83a689"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/pulse_ensemble_values.csv",
+      "bytes": 962091,
+      "sha256": "98759a747747552c19a5bc747dbb7a1409e61c4c6447cc35e6b7913b6d0ea837"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/README.md",
+      "bytes": 42841,
+      "sha256": "17f50ede8764e357ff2465b61d2555c2293b95d5df1d280fac89a4bab575a900"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/refine_five.py",
+      "bytes": 2051,
+      "sha256": "dec6aba35b3da7f85480ebf871cbc85040ce35b368823fe0243e71c9c17d22a3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/refine_full_five.py",
+      "bytes": 3669,
+      "sha256": "51d5229d8e796ecc7af5bfad1674165d3cdc51d148a633ae5c5fff2e9ad8ddad"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/artifact_manifest.json",
+      "bytes": 14443,
+      "sha256": "bf9e7902221822d72ec0cabd269ad11a2a2d7fcc958caec5a4c1851d8e8dc9ef"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/back_signals_georg.png",
+      "bytes": 264082,
+      "sha256": "59e60eebc5f9e662254842033301e5a590ccc1b61394b060cfeffc638ddf1163"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/back_signals_georg.svg",
+      "bytes": 78470,
+      "sha256": "c618c06eb10dd13ed1637cdd072e17af3d5a4e82b0f1eb222967cb06af8ae6fd"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/back_signals_nik.png",
+      "bytes": 251491,
+      "sha256": "e31707e3cc19433e4c063a7ce3d667d392f5d7240a8c5b0c9cf339939c5e4bb8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/back_signals_nik.svg",
+      "bytes": 76181,
+      "sha256": "71cabefa93111b6c2e765f9c37773a1f747e74d347c959e7b4880c13b5c9b9a9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F01_01.svg",
+      "bytes": 7688,
+      "sha256": "70baa1bfa7cbea25ea06f9fd128f62864c930d1ec1625fe80f9343ce8d19f6d4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F01_02.svg",
+      "bytes": 7036,
+      "sha256": "977ffb9f718634ea05c4721ed14bb3c77a54994ee7b683de77b0777d2b0524b2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F01_03.svg",
+      "bytes": 6993,
+      "sha256": "f1d5d6096739de7bd6b172856918fc99ac58272b60a7a3d368fdd72ba2de0fff"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F02_01.svg",
+      "bytes": 8754,
+      "sha256": "25aeb573dee6c67f6e63b9005b3f141f610140d7a5b4b0986d62d75dd94b6ca5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F02_02.svg",
+      "bytes": 7158,
+      "sha256": "ad5658d937a9ddfffba741c67b0977e28e9b7d9aca5eb2942823af92cf680c27"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F03_01.svg",
+      "bytes": 8934,
+      "sha256": "9cd2cefc0a2e82aafb0b104dd1e23db6128eaa6e9017266ae8a5777ca494fc86"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F03_02.svg",
+      "bytes": 9516,
+      "sha256": "ff26abfbe0acab83d7b508ada711edb6fb9daf21bcfdc50a75ae3aa29cd182ed"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F04_01.svg",
+      "bytes": 8290,
+      "sha256": "1393c5cb7748cc94d42f4adfdafa7d7d0e5897b1c3eec201aaed86b080296371"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F04_02.svg",
+      "bytes": 9287,
+      "sha256": "241eaf9838e2ed646ca7fd264f997edf6fcf4ceef96d601624c81be46266a797"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F04_03.svg",
+      "bytes": 8505,
+      "sha256": "e06b3b0607273f63936692fee508c77e7dddb4412bdcdde1a7a1876cafb3b32c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F05_01.svg",
+      "bytes": 10400,
+      "sha256": "223cd4aecf91e7ad5619416b3ebc3d8b96af5ebf64747b0930d6014aec32314e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F05_02.svg",
+      "bytes": 9096,
+      "sha256": "db6fc79c5c280ca6275b43c73edf853d082265d06881a6519ff8bff2087f927d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F05_03.svg",
+      "bytes": 7522,
+      "sha256": "a75cb92f521a499ba971def4b1474db89bff202d8a06708c86a7b7026130c547"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F05_04.svg",
+      "bytes": 11099,
+      "sha256": "65d4e7496775a34f8546836bbf26c3fa7bdd77ded7be66f1caf39801a0490f37"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F06_01.svg",
+      "bytes": 7254,
+      "sha256": "7a7290fc99be9a0198d154d8b067507319964c6dbf98d910a9b8f112e6a52311"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F06_02.svg",
+      "bytes": 15333,
+      "sha256": "1e48273687e4ef8e52db359063d97cf4f2603d1fa07d1eac56ad643ac05f29d9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F07_01.svg",
+      "bytes": 12412,
+      "sha256": "a798547be8f26bf79d878cff26c7ff4bd223c4064fb121a1994c9ed60358f818"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F07_02.svg",
+      "bytes": 11949,
+      "sha256": "99e258451a0e7f90d8a59a529f33960ccf02271f8aecaaa06d16a934ae468597"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F08_01.svg",
+      "bytes": 7751,
+      "sha256": "c8b4aa358f42feb05c06774adf1a495096aa4698ff19a5ed8e37708556ccc8ec"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F08_02.svg",
+      "bytes": 7492,
+      "sha256": "e989373f6ba250555d0db43a22f86e871ed1e48c83db6d6a97309060a030de8f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F08_03.svg",
+      "bytes": 8632,
+      "sha256": "55f1b9dc68f30f124ba1ed6b8974f2644926bc90460f539aee3a9cd4842d154b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F08_04.svg",
+      "bytes": 8091,
+      "sha256": "dea94e146fbb0118fbc09708560453d2710c2aabb0f721d3f6b588a5b6209ef7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F09_01.svg",
+      "bytes": 7415,
+      "sha256": "2695378333d91e4ac270f4dd84a9cb3021fc1a95e8eb2721bbdff1f7c59aa69e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F09_02.svg",
+      "bytes": 7956,
+      "sha256": "11d31aedca346adfd43b7ef43460204d7b7824f216593028f37a1822ad27cdc1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F10_01.svg",
+      "bytes": 9536,
+      "sha256": "af14e7aa3ce373338d7fa15b3c3d3918ad410b74f8a6933b3caab9a9c0c30c51"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F10_02.svg",
+      "bytes": 5202,
+      "sha256": "5476bb2ba9166b60364b6800c5c683ac3e233e2e8e01c902b2ae3c92d162b4ab"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F11_01.svg",
+      "bytes": 12017,
+      "sha256": "115b03e81d196623c8db22b928c3a61b6fe782664e21a32d0d10f742aa8ffcd2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F11_02.svg",
+      "bytes": 14689,
+      "sha256": "298b631affb10e2780d00288b50886431da2a0e48412ebcf8c4ec1c85792ba73"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F11_03.svg",
+      "bytes": 12196,
+      "sha256": "cdcf2cf016ec6f8788f189df8796954533921241e8dcc308577e33b008d9637f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F12_01.svg",
+      "bytes": 8869,
+      "sha256": "e314ba1ec0b8a2fdff5b195c3cbfe357774e0a641f2ca53e82500d9bffb04f28"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F12_02.svg",
+      "bytes": 9732,
+      "sha256": "7dff6b780750d947505c3f03aeb48115275bfee40e22c18b2934d0334781b48c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F12_03.svg",
+      "bytes": 7039,
+      "sha256": "a59c9efb3f40bdb7f5d20fa756dd90a57056fc67a870a83f3f7b3997ecf2809d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F13_01.svg",
+      "bytes": 9823,
+      "sha256": "b714ef7f93bbdf946eeb3a9f00ccfa6675a9cfab0a850f6b0c340a7d4e139a0a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F13_02.svg",
+      "bytes": 12175,
+      "sha256": "0ed5979a5bfc6497a479bc8b67dc656ca6fbe3e79d5589c2d55588da8bf83801"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F13_03.svg",
+      "bytes": 10468,
+      "sha256": "faeff7f8186335c50252b05fe1d8d4d290478064a3a44707950c7388df7514e7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F14_01.svg",
+      "bytes": 10906,
+      "sha256": "3fcca31f57440caf511c0a8f12d266847a6154cee361445b397b895a3b3f94be"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F14_02.svg",
+      "bytes": 6606,
+      "sha256": "e746049e5332ea4dd55e7bdc51efcceb48dafbb27a19e4d2226dc9e0ba195edb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F15_01.svg",
+      "bytes": 10552,
+      "sha256": "6dc10131a893a8654f7d1615482e0b04ab770c946d71e316cf679bb78367fa35"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F15_02.svg",
+      "bytes": 7218,
+      "sha256": "0681894bd113ffb190c5315a8faefd5bcdaffbb98519fac73d0f612aaa216a84"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F16_01.svg",
+      "bytes": 6599,
+      "sha256": "71c05dc4d43777aa205e25e98b30050700a409c2d69ed33b443229104fbdfe80"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F16_02.svg",
+      "bytes": 10355,
+      "sha256": "9ab8290fec6df1f20495a0cf1ee131ad222a0b6b854db682f46ee4aaf717ab6b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F17_01.svg",
+      "bytes": 8174,
+      "sha256": "8158f8031f6435259e48fd798cb4d1a2a92d6703e5a5eb4b2ae24cabf29f1445"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F18_01.svg",
+      "bytes": 10201,
+      "sha256": "19f91373cc84869541face21e4477652c2d5f649e371cef8337e1f34e6290efe"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F18_02.svg",
+      "bytes": 7382,
+      "sha256": "7c63b10208918a698a5e1e067dad46e8895bf1eae4893d425554f9b56877235f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F19_01.svg",
+      "bytes": 15628,
+      "sha256": "abdbaee936ca8fe47fa6a1b0a46ff8af31b491c2cc82d737cbd18256d02f3d79"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F19_02.svg",
+      "bytes": 8942,
+      "sha256": "52939c4a565d08a941d6db038049c32e82e6d4db6a48de4d0608fe18d199ccb0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F20_01.svg",
+      "bytes": 9268,
+      "sha256": "37a08dadecaaee541bd6dc28845796f9bec996729771961e0f08c17eecc8053c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F20_02.svg",
+      "bytes": 7296,
+      "sha256": "2692ec80e7c5cb0ed443f1e6addc22015a9a50ccc5df10ca7db050bf5991d4d0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F21_01.svg",
+      "bytes": 8495,
+      "sha256": "a1820e771799c9fb4bbc683d1247276d6e3ae05183e0b21f051aa9cc475c1e35"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F21_02.svg",
+      "bytes": 19596,
+      "sha256": "8f1946356c72dfdea85a5773fb0d9ddbe6649a32f06d0c1f249125b4e973ebd1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F22_01.svg",
+      "bytes": 12816,
+      "sha256": "3a828efbe932a0f8fa675bcd845c51fa72976f3ef3938cb168f8a5674d060d8e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F22_02.svg",
+      "bytes": 13761,
+      "sha256": "320c888af7216ee3d14c514e57af2a986348b6585af186d17f5d9a1ed13a351e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F23_01.svg",
+      "bytes": 10088,
+      "sha256": "dea562b036a5d5e138fa13d19c3988ed0a5b62fef62b2237379b7f4ecf895f70"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F23_02.svg",
+      "bytes": 6959,
+      "sha256": "86007b4dbacff0dd6c6f96fddb23daedf2d1859025aca1814d3573e9391c6b86"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F24_01.svg",
+      "bytes": 9158,
+      "sha256": "34e3c9380ddeafb129ea933490764c2564f68bb77861b4cfe1e4cfa8e10dd3cf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F24_02.svg",
+      "bytes": 7382,
+      "sha256": "193ccd6719a6b059680b95a4e07674b5aa8ea2a260d2d4659c2cd1355305ea87"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F25_01.svg",
+      "bytes": 12168,
+      "sha256": "cc6a95ad76945940a25b7feb7f48c4d07f8121f54dc50329b89ec7fb97706bee"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F25_02.svg",
+      "bytes": 17655,
+      "sha256": "76da0de109d21ee045cda4d3579d0cf3aba094e545a4acbb687c68ec83e1b9e3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F26_01.svg",
+      "bytes": 10485,
+      "sha256": "180611c795774ba3db2f5a5dd15fff31530fd62d80b21cbac29de8c7281a8df3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F26_02.svg",
+      "bytes": 11723,
+      "sha256": "7567fa733f4b67f446a2cd721fc3191ecbd5340ffd3a131a6387a27b1eae94d5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F26_03.svg",
+      "bytes": 11515,
+      "sha256": "38207df3d8e565f30fb58e669eb3bae14da1ef72b8cb1aed8a27438af40b16a5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F27_01.svg",
+      "bytes": 7341,
+      "sha256": "93f3d51bac49d8b160bf81038e4ef3eaef0264cdf1f21f8dd386220a02f996b4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F27_02.svg",
+      "bytes": 12692,
+      "sha256": "59a267c03a7b16f5800dd91aea53360110e09cd6b13c6c653fc432eb5c7e47ea"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F27_03.svg",
+      "bytes": 8355,
+      "sha256": "1b9dec5312ec0fd08d47c7abe0c7bf39d63aa3fc7626a6fa62635927dd8efe33"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F28_01.svg",
+      "bytes": 15344,
+      "sha256": "0d35f3993e9f661c1b4179eef7e301139b20bca7946ff28d1766f1045ef028f1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F28_02.svg",
+      "bytes": 12857,
+      "sha256": "a0eaeef51bb0b1cb09b0b7e1263b98a4a67d7acf1f4e5259427744d5f1a927ef"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F29_01.svg",
+      "bytes": 15742,
+      "sha256": "9b8e90f16d4c67bae80b0ff9b91ecaa562ca702adf4b779a270fb8f19cf45859"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F29_02.svg",
+      "bytes": 13763,
+      "sha256": "52699c8b826c878dda1a525bdb1173fce310e41703ed8c478e8a600f540286fb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F29_03.svg",
+      "bytes": 9422,
+      "sha256": "40fa2abe3c5944d5ed217bf8a7ea0a3ae1d33c1caaa75d874a3fbf973437277f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F30_01.svg",
+      "bytes": 10603,
+      "sha256": "1eeefa817e6115a652cc7d640bbd62779620665aabf64b5682c43a743751f749"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F30_02.svg",
+      "bytes": 9289,
+      "sha256": "e8f117c2296008da765c20f942b17b4aadd939c890ec5e964e7558e0d5b4be59"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F30_03.svg",
+      "bytes": 5407,
+      "sha256": "bdbe3c6ba56352e57d485c98087dd3ff40117e263da6174950da0700f7b7f2b3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F31_01.svg",
+      "bytes": 18429,
+      "sha256": "7aa4369e329624ea10f304ad2739db9a332db7da3acf016f4bce173ba3533f4d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/F31_02.svg",
+      "bytes": 15847,
+      "sha256": "8465a628d0efceff67d31318e12189fa72fe9d4fb7d5373ac129763eff18cd26"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/five_free_base.png",
+      "bytes": 181061,
+      "sha256": "56d55238e79f26adcec3cd6bc15775acacee9b0fbee4e07b85ba9f40c7a36236"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/five_free_base.svg",
+      "bytes": 110758,
+      "sha256": "59a9426d04281c6777de7daaf7cad3f3bde6c05f77977bef1e75f83894f22569"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/five_free_pulse.png",
+      "bytes": 216165,
+      "sha256": "7648c8dfc6ed84f9242dc04697d427c38399ca57651b903812454980a81bf51b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/assets/five_free_pulse.svg",
+      "bytes": 94638,
+      "sha256": "3a07eecf0e0adf66bc7c2775b24bebd3a0236c10b6b5f1df4c17e1189809cde4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/AUDIT.md",
+      "bytes": 25392,
+      "sha256": "7d7a88e3bd0f7f918902294ecd92ee596b1983672c0d517d52f6b1335e958e34"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/build_review.py",
+      "bytes": 26269,
+      "sha256": "6d06159ee73752be150ba07ea3c4f179c6cc2b412ee82b8dc1ad3e5a35919687"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/content.py",
+      "bytes": 67986,
+      "sha256": "305f856b75ec7061246d11cc519cbcb55cceb8e1af18914abf4627dab10430a4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/coverage.json",
+      "bytes": 13292,
+      "sha256": "b0a1c21006ef6c69808c3d12dcc0e20c0cf055b65ce06b06fe0d68e314a59b17"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/FORMULAS.md",
+      "bytes": 50880,
+      "sha256": "dc9e86ed24a0705a9358ab485b633ae8fbf0c95e85a115c82e7ac7b657570514"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/README.md",
+      "bytes": 2224,
+      "sha256": "7c6d4b7e8592ad0413f57b1f238e44f91b4868e1179bd9166f9f7a56999d9c96"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/verification.json",
+      "bytes": 2671,
+      "sha256": "f88be432a0090c1522155e19aa7cb4486cb47b4a1e1b2496bc0a3e8446ef9904"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/verify.py",
+      "bytes": 3904,
+      "sha256": "f07b6a96187d35c2d461a591aedd9631258ba0b06a818ba9524f2a835c70520e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/review_20261112/Критическая_проверка_и_формулы.html",
+      "bytes": 1594800,
+      "sha256": "b88e2bfd40dfde17975ff6b01f2aeeafc06e3e4d3ff0727e0e67e7a2c4922c53"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/artifact_manifest.json",
+      "bytes": 1497,
+      "sha256": "bed43ad48bc08a1352075094115ebe388abf21171d6abc27ab66c66656707f94"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/ecg_and_lateral_signal.png",
+      "bytes": 816960,
+      "sha256": "60ec6a812475a016ebc9e0cc9dabfe6ef4d5739880be033073811d5deed4e0a4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/ecg_and_lateral_signal.svg",
+      "bytes": 267205,
+      "sha256": "2574b90f5b62676dea9d64b01827cdf89a12cb707cde08815c3ec3df83ef48a3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/frequency_scenarios.csv",
+      "bytes": 1363,
+      "sha256": "e5d206a8ea7d92252970a82e9be65054736d69a60d3f570a1bd19411bc2aa96e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/README.md",
+      "bytes": 6081,
+      "sha256": "121046e800bc7148a3ff3e8cf5d6bf18005e32a5c360068b9c59b8b20cfdf352"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/sampling_and_quality.csv",
+      "bytes": 1652,
+      "sha256": "cc4ba1e7e5bade3b88001394c0454af305c4616a84c97ec7a1a6658089cd18ac"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/sampling_check.html",
+      "bytes": 590445,
+      "sha256": "e05e19053a764a5dec68290f1c7f8b21e03793a53aedcf4ab8e69814ca7efe71"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/timebase_and_repeatability.png",
+      "bytes": 229890,
+      "sha256": "3eaa5a30c8e6d1c973cef482ef32594f4be6d1131acdd1ac32f0a58a889e18d6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/timebase_and_repeatability.svg",
+      "bytes": 169959,
+      "sha256": "f364a63cc24cfb505c0ede8151085b709655a09b7f9a54c9e9ac9ab6e7ef574b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sampling_check_nik/verification.json",
+      "bytes": 371,
+      "sha256": "0442f219a4a7a157319c27435ff70130e7952d3a168105900af14761f85259ce"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_georg_apparent.png",
+      "bytes": 215494,
+      "sha256": "7fe803078b92849e8c939c481f0ca6044a311739eabba39c5dfe3ca16ff1c48b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_georg_cross_ensembles.png",
+      "bytes": 198344,
+      "sha256": "3bc1f4fb86d5b07ef1dfa463daa835e67a074b7ab6974ad063879688073ddbbf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_georg_cross_pulses.png",
+      "bytes": 352078,
+      "sha256": "f147429b2937b361ff46f13c966f235a0eaee867ceb1fd2f6139e87af664dadc"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_georg_inverse_methods.png",
+      "bytes": 133902,
+      "sha256": "640a4a277b87fa23bf8cf4c7a7f501193d219787b7478fc54005f6c42b61b56c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_georg_pulse_waves.png",
+      "bytes": 603828,
+      "sha256": "7de5d3b73c3245014cd71d46f231469f53b238c23ff42bef0c9d35f203c4a7b6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_nik_apparent.png",
+      "bytes": 197259,
+      "sha256": "3cb7823addc2820630deb63e8debb5c390b8f51c8ed990efe534f27b6c0dd063"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_nik_inverse_methods.png",
+      "bytes": 127630,
+      "sha256": "cfad15a224d5c00bf714ad8072bbea34b58a3c75a65eb47219dd8795fcb68af8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/scorpion_nik_pulse_waves.png",
+      "bytes": 409813,
+      "sha256": "733c3349f961028d4f3c2cf3d95ad34eae15cc31513c14cd5af1fb19b60f8b59"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sensitivities.py",
+      "bytes": 4859,
+      "sha256": "ab5c6e983ad06cd61de2ac055b893aca1f902bb3a61b886f6a78a818cf537ecb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/sensitivity_all_placements.csv",
+      "bytes": 43118,
+      "sha256": "ecd13760f96e65b34159c231e9a1968126559651e63496a8c1a43dd2c189d582"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/source_hashes.json",
+      "bytes": 118478,
+      "sha256": "da7ab5d6ebe8c0465afc9382abec3537116f5b68f3da98d6e88a843839ac606d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/TASK.md",
+      "bytes": 5333,
+      "sha256": "fdc7b8fe95e5c2ac2818d94c3920fa6c8d2b92a19a9a3b7951e89c60d7851fa9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/tissue_estimates_and_pulses.csv",
+      "bytes": 29808,
+      "sha256": "b4d42ba0858a46ac29aa531238e1627c08399602964bf94b1ed069c40fdb4d4f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/uniform.py",
+      "bytes": 2329,
+      "sha256": "ad3487b63b14534f5441a36c781f57b60d92ca315a7f71b01247110af7c9031b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/verification.json",
+      "bytes": 4210,
+      "sha256": "e980c0ea17f45c684ac90172d5be5b54576fecd4726a3ace4ce99c6556b2aaef"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/verify.py",
+      "bytes": 12394,
+      "sha256": "ae3c344ba3ea903d47b29829918fd54cee46aa120d03ee80b54eeb4aa4c1683b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check.py",
+      "bytes": 14867,
+      "sha256": "2962a99cd9295080b8c066c2ee395909929440f0ce249cd5597cefd71b44c4c9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/artifact_manifest.json",
+      "bytes": 7275,
+      "sha256": "9ce3e0148a47c24796167bb2ef0e06ec4e83dd37a1635a52437e07f90722e890"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/build.py",
+      "bytes": 26524,
+      "sha256": "d891bc42117d3a83c977c7cb89a1d1c8827e505a2e8313f4ea825479b8d53cd1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/findings.json",
+      "bytes": 10115,
+      "sha256": "56fe655c1123b16639ae89c041cb3decfd51416410e19e409c042d3f2ec0189f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/georg003_later_start.csv",
+      "bytes": 293,
+      "sha256": "cf9818f912e5d3c8f7cf8fae25d59decbebd62cd46977ca6ed8e651fc71768d0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/inner_window_check.csv",
+      "bytes": 4065,
+      "sha256": "899931ebe56d42e49fee6e90c0aae942887579d61cd2d639b95ddf6ef883eec4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/nik60_windows.png",
+      "bytes": 509340,
+      "sha256": "3259f7bb283e27c8ffd6bc87469f2df844258d82ab61b19a995c6c8667c436a9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/nik60_windows.svg",
+      "bytes": 348969,
+      "sha256": "ef02abb0bad13ea1f69e9c72222d817ef5b53d7ade148b634c21c58e0568965e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/README.md",
+      "bytes": 13308,
+      "sha256": "bedf66df6a36a91fb0c422a19cba2d6b52e95bf3448815b8faa36d5e8a27b364"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-002.png",
+      "bytes": 607361,
+      "sha256": "5fa227cf305d1932f19facda5b84a53d5d5b2c0b7fb0819413597ceeb86b2fa5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-002.svg",
+      "bytes": 192250,
+      "sha256": "fc2b51f63411484d20b97b05392efeb2b8321b2d88a01d17e695f7e3bd6de785"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-003.png",
+      "bytes": 570387,
+      "sha256": "b7f8be8056adc8f7eff480f96b1fab8ee4efd1285417b376a3f362a80dd4054a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-003.svg",
+      "bytes": 181287,
+      "sha256": "402641f8d58f8e698c9b431359ecc8583d4b56effc4f4d67a67eea24af5cfbe5"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-004.png",
+      "bytes": 522985,
+      "sha256": "3bdc8944c2d7c543492cf35f6445da70d9950d238703e55f44ab61b36c3a0f1b"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-004.svg",
+      "bytes": 168183,
+      "sha256": "699754969a32a65ba8c0d7b0c5ac1e8af1c8521873e3b1523b827cf50c288374"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-005.png",
+      "bytes": 455859,
+      "sha256": "232cd17e028c0115d388a304e9abc7f713a3effc7eb2e6fadac6ad202140da84"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-005.svg",
+      "bytes": 156170,
+      "sha256": "84157b8250970c81af17f2a854efe377fa1c740134d1e408b59ec92d85c22cd2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-006.png",
+      "bytes": 458162,
+      "sha256": "0ea169941efcc280efc1dd30bc96b448e7e07535ac884e5c8a7c4ed27153dc53"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-006.svg",
+      "bytes": 159504,
+      "sha256": "289ee80c99d310e3d8958c7fc93972856eb3ed96e83a73c6ce0f86ddc8d81d60"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-007.png",
+      "bytes": 505377,
+      "sha256": "3caf3f4c97713170c0bdaaf1670b0f6be0f836db5d8974eb1926661dd1121c1f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-007.svg",
+      "bytes": 166481,
+      "sha256": "b0099ff1e9cbbcf5509bb4b1a57f7f1b50a6948410562f1ddce813a86c8eba1d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-008.png",
+      "bytes": 573231,
+      "sha256": "c3edd710ee0c23721bd75842f3ecaca324294ed72dc0c045f140727ce6bd2d6a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-008.svg",
+      "bytes": 180862,
+      "sha256": "99ba635c2989f54ac107ed09f53d6ce796b963316c68f65102d52adea7c8fa48"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-009.png",
+      "bytes": 492069,
+      "sha256": "f6fece41161858d391d1a253177893f1fb9a141c87e35725ed063456da8a521a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-009.svg",
+      "bytes": 162763,
+      "sha256": "e681dd931ac1ca39c8b369d192b12c25a42c85c58a85c7eeb9e75ba69565cdd2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-010.png",
+      "bytes": 550453,
+      "sha256": "e00e232ec0ad884915e616da4456aa43c6ee1b24b67b801920382e43cf537320"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-010.svg",
+      "bytes": 183551,
+      "sha256": "e6daaf877b91fb5c2dd46d5fe66ff9207a43ff63aef6681dade59c16b00811b8"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-011.png",
+      "bytes": 648496,
+      "sha256": "2cef5eb318cb57bc7678e756d925154c3ad434ff272108b78ef3c9b593ab104d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-G-011.svg",
+      "bytes": 206288,
+      "sha256": "f7cf68eaf800d3afd4c7c302e8b55d78fa94aeb85820ecb851aa2f003ab39570"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-001.png",
+      "bytes": 523484,
+      "sha256": "0daba63f8af6a67e506c366d6ef073f290e06a79699a1a06bf5fb014b9b349c9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-001.svg",
+      "bytes": 165144,
+      "sha256": "34fbf3de9d18e151983ca151e98e8df75a1387cc68b381e9aecc9d404e925f94"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-003.png",
+      "bytes": 525850,
+      "sha256": "dee5303b380cee6b7c2d770af1d597f5d9e179571c1e13b0224753160080c077"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-003.svg",
+      "bytes": 175334,
+      "sha256": "bffcc1441f2bdbe190201ec6ee1bcd4592b9046748ec94d3fb93a4da19539402"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-005.png",
+      "bytes": 535573,
+      "sha256": "c704c73a61d42184a7c566bbb712db1db5add1aebb4911ef566d6448b14011f9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-005.svg",
+      "bytes": 171248,
+      "sha256": "a586094da749f0fd0afd1464c3782aeb5e57997e8b2461f6e3e629f0476c6a85"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-006.png",
+      "bytes": 593182,
+      "sha256": "c467bea9bc14b3897aab33882ab2a9a97232add6b19bb32d47ac2718fe286044"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-006.svg",
+      "bytes": 183682,
+      "sha256": "3a8fc5a61eb95caaf51df03073be3b14700c37f0368c3bc485e4bff41b8f1c9c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-007.png",
+      "bytes": 645384,
+      "sha256": "08169055174c338f2e46f7f13a5d65417c876c181c0af51e50d0956b4275442e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-007.svg",
+      "bytes": 194152,
+      "sha256": "9aa386be5e82506e8faa36030007166ff106e1d9e7b6458cd67fdd03e54e0150"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-008.png",
+      "bytes": 640258,
+      "sha256": "795c5b35175461f084e3f6c84900509bb61ce66a421f10f481e952759d0c78f4"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/SCV2-N-008.svg",
+      "bytes": 196268,
+      "sha256": "bb8210040c89831334283cea8c4321f83cbcd13f76da69f1582aaa2604494c01"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/trimmed_pulse_comparison.png",
+      "bytes": 1161845,
+      "sha256": "422e09857388ea0ee4b898bb5447c22858440765ff8544af2621135ae43e138c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/trimmed_pulse_comparison.svg",
+      "bytes": 412653,
+      "sha256": "81e7c364095a50a13727490b5b0456c264668c6d97d911b14df5a318a381bb7c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/used_cycles.csv",
+      "bytes": 7663,
+      "sha256": "5a20c157772414b7fc7bcd47cdcade304f1f4542f8c118875bf41d45c568c792"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/verification.json",
+      "bytes": 753,
+      "sha256": "4aa0a4808b019c8872919ff29feeb130fe75ec94edd0d196bf2ded710bde6e22"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/window_metrics.csv",
+      "bytes": 3154,
+      "sha256": "b9ca748ba305b86966108cad951a2ffd6dd3b6434eadea8de0d7a51873d4adc3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_model_diagnosis_20261111/window_check_20261112/Проверка_окон_Scorpion.html",
+      "bytes": 14068925,
+      "sha256": "a6d1b5a471fad71a475a206c6285ec967bd0580b148e4301931fda6df13ddfb3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/build_summary.py",
+      "bytes": 6759,
+      "sha256": "9ade836971c3fe15c11c2a67e61a8eb332fe2212edac04343911e319c3f37c7e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/prepare_archive.py",
+      "bytes": 3193,
+      "sha256": "d13e917c9548c5f54f85829ef4ea3cbd872eae117d547d5168b1a1aa9c8de38e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/README.md",
+      "bytes": 7154,
+      "sha256": "1bc1b9e079aa24adac085c7a46ed9a3d2d6e2cbef058bcb4b641ceb3fe18dea6"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_060.png",
+      "bytes": 396571,
+      "sha256": "b94081f78b1d9d3331a4d7d355c60f2b4efa5280444628313caedf8392144d73"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_060.svg",
+      "bytes": 174740,
+      "sha256": "73b941a235f0410bb061f2cfbc66467323b92a7c6158e5dd4b38e47ac944969e"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_070.png",
+      "bytes": 386184,
+      "sha256": "912329dddc01ece8619cb7f28ccef92f986ce557b2d51d008af6b385934417ff"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_070.svg",
+      "bytes": 178398,
+      "sha256": "96c470195563a238c0ae38165cf68cb16b1d175118f590c7235db00cbb850e5d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_080.png",
+      "bytes": 392146,
+      "sha256": "54438996f0ecab8a46a6984319b9268ca5167286a1c92f127121e3c9d4a82720"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_080.svg",
+      "bytes": 176834,
+      "sha256": "96db0d7eebce88f69c9ae752175ecd0f1127af3f8bb07b36272441273cce1e32"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_090.png",
+      "bytes": 385049,
+      "sha256": "ae2915a1e2a103fe44f8aae0605ab8afd2cca8d1d14d40e2ac95127f360b26fb"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_090.svg",
+      "bytes": 178370,
+      "sha256": "dd28fdc0453beb4d19895479655654f4c8bb829a6f7b79a91e41adb842cef75c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_100.png",
+      "bytes": 405713,
+      "sha256": "319070b04df9d3aee492225abd3b63436c1a1a6494d58199f72458e02050245c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_100.svg",
+      "bytes": 175186,
+      "sha256": "6575567879af5613a2bbf443a1ca17c85bf938ec8f37523fecc49038b9df08e7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_110.png",
+      "bytes": 392292,
+      "sha256": "8f93a5ebf445a5879ad7023dee3e3a65a75be3a2b45ebcc03cc02fa4aa634ef7"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_110.svg",
+      "bytes": 179257,
+      "sha256": "5e7657ffbcd2176179b2afc632c2521ffd6ac337b1e24b547a310cfee20e4f5a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_120.png",
+      "bytes": 398444,
+      "sha256": "fabcaa749ec31955a366eddb673641bc7164ff371b3bfb70940da454d5f88653"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_120.svg",
+      "bytes": 178110,
+      "sha256": "5f8cf84b627f646aa02bdf6c005a9200d3b9f555133f302677e9a537b8eeb92c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_130.png",
+      "bytes": 395467,
+      "sha256": "0d1c96bbe62899b2508f8badb55f665b800be1055c0c42afd27ae81cd3369ba2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_130.svg",
+      "bytes": 179681,
+      "sha256": "5a88b08d020cdab7e09acc281590e60f08b21c744aa84fd544d33503655836f9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_140.png",
+      "bytes": 412219,
+      "sha256": "7fb1343aadbe33279846bb41fbb965ca1f5878060f0668f3892d039b9337cff2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_140.svg",
+      "bytes": 176901,
+      "sha256": "e1972054677774d2a5a3a63b52f30720d5f5a1e7d427f9c185a0fcb1cce7b70c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_160.png",
+      "bytes": 239274,
+      "sha256": "a53aaccaac15b4490992f2679e9bac091e9a9c1deb3e8c1c2b60a53953abddf1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_160.svg",
+      "bytes": 106075,
+      "sha256": "74e6b2e11fa6e7c95d0b470641a3bfb9eba49b975f275fb0dc64a3d0003fbe94"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_180.png",
+      "bytes": 244769,
+      "sha256": "768397152ad1a40cfe5c6d6bea810d6d80d7c85a8a6ed9e2265e304ddfca627d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_180.svg",
+      "bytes": 106309,
+      "sha256": "4b585a10b6f5e21665fbd5eea80cb6b754e46af722abffc9a933c434302aa37d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_200.png",
+      "bytes": 247521,
+      "sha256": "63724102b6da5314880304ad5d3d84cdb107479970dde36f962df2c403d5f08a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_200.svg",
+      "bytes": 106707,
+      "sha256": "adffd5a54a684f1a7f2cac0d67dec9dcbd69c2c061715a4568424d1e15d43edf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/sensitivity_source.csv",
+      "bytes": 50423,
+      "sha256": "b10410069c4929da827b1afeafea5b1142d02cd8946ed904a7f7f905f7df7967"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/verification.json",
+      "bytes": 526,
+      "sha256": "6d3dc48148abf57c7e98c57d2ca2d98429fa0e4df7468827a25b1d59148f479c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/Итоги_и_влияние_тканей_все_размеры.html",
+      "bytes": 2579375,
+      "sha256": "d5958d68fa35936490ea5cc868c86c1081f60cd1cbc52dcc45e2d2ff36fcafb9"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/electrode_summary_20261113/ИТОГИ_И_ВЫВОДЫ.md",
+      "bytes": 22013,
+      "sha256": "83bdb3cce851b6c893131d13721a279f96eb37f4d10be1c2287ccb828b74253c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/BACK_NEXT.md",
+      "bytes": 5024,
+      "sha256": "e9b2b41c63e8fb575f193278675c8b81872955750be73530cfa92c0445c7d576"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/baseline_vs_h.png",
+      "bytes": 118002,
+      "sha256": "dcb2f3426f47b9e97c24a7a462281ed9ef7f64dadf28466fe6cb709898655aff"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/depth_profiles.csv",
+      "bytes": 39652,
+      "sha256": "a99243a65c97fab14bb8b4e32cc8ad7fc6ff316f39b8199597b23d27e59b06fa"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/depth_profiles.png",
+      "bytes": 113599,
+      "sha256": "0896d3ddc69dd042a89094bc51781d99b97a40e775dc6020af43a0ddf5825087"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/estimator_derivatives.csv",
+      "bytes": 5553,
+      "sha256": "80e6c9de137b14e0746f54537c150b6c960e775fed4ec6cc28378bcf4e3b5266"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/export.py",
+      "bytes": 10023,
+      "sha256": "e42586b02aece837a016427c0e9a411f6f481f98d06e6cf309f744a9a8414817"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/geometry.py",
+      "bytes": 8047,
+      "sha256": "9cdb73efa608c933ed2d633180d0c4e249246f22340b5855b6f271887b757a9f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/geometry_summary.csv",
+      "bytes": 563,
+      "sha256": "99ddf5ed1d908f2aa27c58919d84f10938af8404b96ebddecec08885badb8f98"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/h_scenarios.csv",
+      "bytes": 22771,
+      "sha256": "00f19fdb52deb7710dbe9cb5e226b4351b016d8689c48fcefbeb39351e301dcf"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/known_truth.csv",
+      "bytes": 1553,
+      "sha256": "90c17a637c84cc6c30c8f230a5c2a342806088f2fe3caa56224818ee6247d422"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/METHODS.md",
+      "bytes": 17562,
+      "sha256": "61d917c6cdb12b9e70971027f520a9f1e99b31b3c5f94e2f9e97673069828c26"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/pairs.csv",
+      "bytes": 86056,
+      "sha256": "c3dba94ddeb40118684bb691fa0ca4533e2a0b69fa4178ae03648e7faae8e95d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/README.md",
+      "bytes": 15251,
+      "sha256": "926fb74e51e3dd3f4e7430e41c08d4f34491d5b14e4f7bda58fc295b4e8982c1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/sensitivities.csv",
+      "bytes": 338932,
+      "sha256": "e874b0eba300769cffe505fc390cda9dae108af745fffcfcf7b4aa22cf467ef0"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/source_hashes.json",
+      "bytes": 9194,
+      "sha256": "69cfaa311eb4e7e34a917066ac5b333f5fe3344c4ac937948dd8a55c9eafc93a"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/study.py",
+      "bytes": 16114,
+      "sha256": "5949d8f5e439c07e2043e21519c52bfe812f8f812823bb1c19a3e18feac97d6c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/summary.csv",
+      "bytes": 3924,
+      "sha256": "c401aea028a8cf7c239553f76c559cf3430d017f1f956d62f265d1ff96dbd21c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/tissue_transfer.png",
+      "bytes": 101659,
+      "sha256": "59833ce6e023c7993e5f0bfcc11fb311b2e2ca7819c3e5a4c843e7df4db136d3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/flat_ct_comparison_20261111/verification.json",
+      "bytes": 6156,
+      "sha256": "76e627fbb8d882c3b4c2e64769d78582b6f611e0ddf87ec8aea346449a4d2f93"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/causes.png",
+      "bytes": 150067,
+      "sha256": "bef29f89b4cb76905a65480e3b71da08183d1ed9024419482763899e230fdc56"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/diagnose.py",
+      "bytes": 13677,
+      "sha256": "2e552d8450680eb8310681d4a7abe5d89fdf013323f290b93d239ab86649d14f"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/flat_lung_profiles.csv",
+      "bytes": 52442,
+      "sha256": "b03724f498174dc7bca656f664ea543b89c0f2d370a6b6e474f5a74bba405d1c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/full_FEM_fixed_lung12.csv",
+      "bytes": 1330,
+      "sha256": "acb40631a98aaaaae10c55fa41ad227ea2339d5c7216be9fd06167f83b239cef"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/holdout_diagnostic.csv",
+      "bytes": 7714,
+      "sha256": "4a29e9c214d73fdde2ef4e1dc869049b9ef524636fe96053f46ccac4391b845c"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/README.md",
+      "bytes": 20257,
+      "sha256": "45ed8ef684291e4e4c955de5bb0a894361805f495c3c232c78ca43edd6b63c42"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/real_FEM_baselines.csv",
+      "bytes": 3314,
+      "sha256": "49a538ed7d3ae6e2d96db02cd301c2d9da79c48619b225fbe8ed0dab6fb3a6ae"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/real_FEM_profiles.csv",
+      "bytes": 25704,
+      "sha256": "6ea1222c1176007cda93fdf58b901ff0f915d1e6115af829fc614173f5876d02"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/residual_direction.csv",
+      "bytes": 2005,
+      "sha256": "9c6bf37d7265257a39eae78e5ca067c85b5ff395760f78d6c806d865f5d25828"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/same_FEM_recovery.csv",
+      "bytes": 1945,
+      "sha256": "d471884b4d62b76ab1dadfe859da83e0a6b4146848b185831bec0a86671676b2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/source_hashes.json",
+      "bytes": 12016,
+      "sha256": "2b30fcb36baeb118a2d42c0c3173fb2de88c4a90b31107a5e6a6e5da321044f2"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/thickness_only_control.csv",
+      "bytes": 1779,
+      "sha256": "bf84dd791e831197c7ee21194ef1035698a1f5a5ac3a9e00377779bbbd5d35f3"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/rho_overestimation_20261111/verification.json",
+      "bytes": 435,
+      "sha256": "b1838359d117a810d44a1ef6366c40d49fdac0fe258048ad3b62d05baaf007a1"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/scorpion_result_audit_20261110/audit.py",
+      "bytes": 7058,
+      "sha256": "364e2a34e6f288fcddcf79d5d7db1322268bab943091bdaa4eb9b60e546ad323"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/scorpion_result_audit_20261110/bound_profiles.csv",
+      "bytes": 353,
+      "sha256": "44884d776e04f5d2a9e6cb427b348fc23640e52c88565308bda90898f7f8fa06"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/scorpion_result_audit_20261110/case_comparison.csv",
+      "bytes": 1975,
+      "sha256": "9cd520b6b124f5b9b064ec1999fe744fe22156dd9afa0293e4afcc9ee5bb7268"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/scorpion_result_audit_20261110/pulse_direct_checks.csv",
+      "bytes": 2880,
+      "sha256": "834fddbb33aa4ffd087eb520bcfce88502bc3aaa024671ee0e7bad891e79b013"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/scorpion_result_audit_20261110/pulse_tissue_traces.csv",
+      "bytes": 153079,
+      "sha256": "94770dc7966468f6930dcffda5ca23d699d2d237c2ce6fde8e5e9df1a12b2b25"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/scorpion_result_audit_20261110/README.md",
+      "bytes": 10439,
+      "sha256": "0171a86450261da3554571d878906cd67c95a5f1aadc29b8cbce5f10a44b354d"
+    },
+    {
+      "path": "Colab Notebooks/exploratory/scorpion_result_audit_20261110/verification.json",
+      "bytes": 2933,
+      "sha256": "0e20fc6fa5992aebb454293eb8ac6786feb277c09f04c7598577af95ae7aaa9d"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_back_comparison.m",
+      "bytes": 6145,
+      "sha256": "01b21e9c3565f800df5998b7fe5e61b1190c40bd4abcad680874e1c116e8f779"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_back_controls.m",
+      "bytes": 4475,
+      "sha256": "b134b69b7bcc752f7d80a0127a6e78b1dfe214ae4405926c417bd74fcc82fc50"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_back_uniform_flux.m",
+      "bytes": 2891,
+      "sha256": "258b17cbb28188037fa20ef17491e545effd186403ea209c2610f9df96d5503d"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_bmstu_inverse_worker.m",
+      "bytes": 6384,
+      "sha256": "b917159693a9dca1e5ec694ac3e3bae15b408cdfaa317acee47d19285696bfde"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_layer_phantom.m",
+      "bytes": 3580,
+      "sha256": "e4c52d04c86169b580eadaa3ed278bb48a91cba9d4124d572a33d4bb4a1500be"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_requested_tissue_checks.m",
+      "bytes": 2746,
+      "sha256": "563c70ec6d45087fe09c98297430c6c35e8690017d58d851906833e825bbf5b4"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_scorpion_tissue_worker.m",
+      "bytes": 5396,
+      "sha256": "da079bb12f0c4ecb37a446777475462b1a2414bba6f29fcdbd55fba8b050dd2b"
+    },
+    {
+      "path": "MATLAB_TRKG4_real_subjects/src/trkg4_warm_tissue_worker.m",
+      "bytes": 951,
+      "sha256": "f1338249ef190b343fa5eec22418bb6faa3f5bb90b150dd1a48ae5665a720163"
+    }
+  ],
+  "README_links_valid": true,
+  "embedded_figures": 12
+}
