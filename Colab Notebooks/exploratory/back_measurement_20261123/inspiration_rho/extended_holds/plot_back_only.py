@@ -177,7 +177,7 @@ def reasons(r):
            'qrs_morphology':'форма QRS','ecg_artifact_or_filter_edge':'QC ЭКГ',
            'bei_artifact_or_filter_edge':'QC импеданса','rr_outside_bounds':'длительность RR'}
     parts=[f'{words.get(k,k)}: {v}' for k,v in d.items() if v]
-    if r['row']['qrs_status']=='visible_QRS_rejected_by_original_raw_QC':
+    if r['row']['visual_review_status']=='visible_QRS_rejected_by_original_raw_QC':
         return 'Видимые QRS отвергнуты исходным QC ЭКГ2; повторный счёт на отдельной странице'
     return 'Отказы: '+', '.join(parts[:3]) if parts else 'Канал прошёл технические критерии; тканевое происхождение не проверено'
 
