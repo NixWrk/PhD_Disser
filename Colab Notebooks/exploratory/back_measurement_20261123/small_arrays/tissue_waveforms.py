@@ -51,6 +51,8 @@ def main():
     output = ROOT/"MATLAB_TRKG4_real_subjects/output/exploratory/back_measurement_20261123/small_arrays"
     output.mkdir(parents=True, exist_ok=True)
     fig, axes = plt.subplots(2, 2, sharex=True, figsize=(8.7, 5.1), layout="constrained")
+    wall_fig, wall_axes = plt.subplots(1, 2, sharex=True, sharey=True, figsize=(8.2, 3.4),
+                                       layout="constrained")
     for key, data in iter_exports(args.archive):
         participant, posture, pair, size = key
         if pair != "bilateral":
@@ -114,6 +116,14 @@ def main():
                 np.savez_compressed(output/f"{participant}_{posture}_100_effective_wall.npz",
                     rr_fraction=PHASE, right_mohm=right, left_mohm=left,
                     predicted_left_mohm=gain*right, conditional_delta_rho_ohm_m=scale*right)
+                ax_wall = wall_axes[int(participant[-1])-1]
+                for i, (wave, _) in enumerate(blocks):
+                    ax_wall.plot(100*PHASE, 1000*scale*wave, color="#87a4ae", lw=1,
+                                 label="Половины окна" if i == 0 else None)
+                ax_wall.plot(100*PHASE, 1000*scale*right, color="#633660", lw=2, label="Всё окно")
+                ax_wall.axhline(0, color="#777777", lw=.5)
+                ax_wall.set_title(f"{participant.replace('U','У')} · {len(pairs)} циклов")
+                ax_wall.set_xlabel("Фаза R–R, %")
             if posture == "seated" and size == 100:
                 ax = axes[int(participant[-1])-1, int(window.window != "whole")]
                 ax.plot(100*PHASE, left, color="#141b22", lw=2, label="Левое отведение")
@@ -135,6 +145,12 @@ def main():
     fig.legend(handles, labels, loc="outside lower center", ncol=3, frameon=False)
     fig.savefig(output/"paired_100mm.png", dpi=170)
     plt.close(fig)
+    wall_axes[0].set_ylabel("Изменение эффективного ρ, мОм·м")
+    wall_fig.suptitle("Условная оценка для мягких тканей и жира, 100 мм")
+    h, lab = wall_axes[0].get_legend_handles_labels()
+    wall_fig.legend(h, lab, loc="outside lower center", ncol=2, frameon=False)
+    wall_fig.savefig(output/"effective_wall_100mm.png", dpi=170)
+    plt.close(wall_fig)
 
 
 if __name__ == "__main__":
