@@ -1,7 +1,11 @@
 """Audit existing muscle labels against the frozen static-CT posterior ROIs.
 
 python -B muscle_coverage.py [--check] [--source-root PATH]
-Only this CSV/code and private muscle_coverage/ audit are written. No inference,
+The historical CSV is frozen; this validator writes only a new private audit
+(--check is read-only). Its historical producer SHA stays in the CSV; current
+validator SHA is separate. Only geometry.csv/muscle_coverage.csv guards hash
+canonical CRLF text, retaining their original IDs across LF checkouts. All
+NIfTI/NPZ/receipt and other hashes use original bytes. No inference,
 registration, resampling, FEM or changes to geometry.csv. Candidate folders are
 NOT participant identity: match mask/phase CT grids, then original DICOM patient
 identity and static CT HU slices. Keep identities and paths only in private audit.
@@ -48,8 +52,16 @@ spec=importlib.util.spec_from_file_location('ct_geometry_dependency',HERE/'geome
 geo=importlib.util.module_from_spec(spec);spec.loader.exec_module(geo)
 WORK=geo.WORK/'muscle_coverage'
 GEOMETRY_SHA='544de9960cb530f0dd03e572a1fa0c94632deae55bd69491953c887e7927d0c6'
+PHASE_SHA='285c988fb77944882398724b72f138bdfd7da5daec069596af335d233d75c348'
+HISTORICAL_PRODUCER_SHA='c76e7971fb1a508513c9ce43f50d5f26eededbdf0fc156e728837dc60fc52afd'
 sha=geo.core.sha
 read=geo.core.read
+
+
+def frozen():
+    for name,digest in [('geometry.csv',GEOMETRY_SHA),('muscle_coverage.csv',PHASE_SHA)]:
+        data=(HERE/name).read_bytes().replace(b'\r\n',b'\n').replace(b'\n',b'\r\n')
+        assert hashlib.sha256(data).hexdigest()==digest,'Frozen input changed: '+name
 
 
 def grid_equal(a,b):return a.shape==b.shape and np.array_equal(a.affine,b.affine)
@@ -128,7 +140,7 @@ def direct_identity(folder,phase,phase_conversion,static):
 
 
 def run(source_root,check=False):
-    started=time.monotonic();assert sha(HERE/'geometry.csv')==GEOMETRY_SHA
+    started=time.monotonic();frozen()
     assert subprocess.run(['git','check-ignore','-q',str(WORK/'audit.local.json')],cwd=geo.ROOT).returncode==0
     protocol=read(geo.WORK/'protocol.local.json');assert protocol['csv_sha256']==GEOMETRY_SHA
     sources={s['participant']:s for s in protocol['sources']}
@@ -136,7 +148,8 @@ def run(source_root,check=False):
     phase_paths=list((source_root/'_DERIVED_CARDIAC4D').glob('*/phases/phase_00.nii.gz'))
     candidates=[p for p in source_root.glob('*/TotalSegmentator_anatomy') if (p/'raw_tissue_types/skeletal_muscle.nii.gz').exists()]
     primary=[r for r in geo.readcsv(HERE/'geometry.csv') if r['primary']=='True'];rows=[]
-    audit=dict(definition=__doc__,geometry_csv_sha256=GEOMETRY_SHA,code_sha256=sha(__file__),sources=[],
+    audit=dict(definition=__doc__,geometry_csv_sha256=GEOMETRY_SHA,historical_phase_csv_sha256=PHASE_SHA,
+        historical_producer_code_sha256=HISTORICAL_PRODUCER_SHA,current_validator_code_sha256=sha(__file__),sources=[],
         dependencies=dict(numpy=np.__version__,nibabel=nib.__version__,pydicom=pydicom.__version__))
     for candidate in candidates:
         muscle_path=candidate/'raw_tissue_types/skeletal_muscle.nii.gz';mi=nib.load(muscle_path)
@@ -223,25 +236,22 @@ def run(source_root,check=False):
                     six_compartment_direct_use_ready=usable,segmentation_status=manifest['status'],
                     automatic_labels_independently_validated=False,geometry_csv_sha256=GEOMETRY_SHA,
                     roi_sha256=sha(roi_path),muscle_sha256=source_info['muscle_sha256'],phase_ct_sha256=source_info['phase_ct_sha256'],
-                    static_ct_sha256=source_info['static_ct_sha256'],code_sha256=sha(__file__))
+                    static_ct_sha256=source_info['static_ct_sha256'],code_sha256=HISTORICAL_PRODUCER_SHA)
                 rows.append(row)
                 print(u,size,row['status'],'FOV wall',round(row['unregistered_source_FOV_wall_fraction'],6),'residual',round(covered/n,6),flush=True)
         del muscle,fat
     rows.sort(key=lambda r:(r['participant'],r['size_mm']));assert len(rows)==8
     assert len({(r['participant'],r['size_mm'],r['variant']) for r in rows})==8
-    assert sha(HERE/'geometry.csv')==GEOMETRY_SHA
+    frozen()
     target=HERE/'muscle_coverage.csv'
-    if check:
-        saved=geo.readcsv(target);assert len(saved)==len(rows)
-        for a,b in zip(rows,saved):
-            for k,v in a.items():assert ('' if v is None else str(v))==b[k],k
-        print('8 rows reproduced; geometry.csv unchanged',flush=True)
-    else:
+    saved=geo.readcsv(target);assert len(saved)==len(rows)
+    for a,b in zip(rows,saved):
+        for k,v in a.items():assert ('' if v is None else str(v))==b[k],k
+    print('8 historical rows reproduced; both frozen CSV unchanged',flush=True)
+    if not check:
         WORK.mkdir(parents=True,exist_ok=True)
-        with target.open('w',encoding='utf-8',newline='') as f:
-            writer=csv.DictWriter(f,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
-        audit.update(csv_sha256=sha(target),elapsed_s=time.monotonic()-started)
-        geo.tf.write(WORK/'audit.local.json',audit)
+        audit.update(current_csv_raw_sha256=sha(target),elapsed_s=time.monotonic()-started)
+        geo.tf.write(WORK/'validation.local.json',audit)
     print('CSV SHA',sha(target),'elapsed_s',round(time.monotonic()-started,2),flush=True)
 
 
