@@ -1,0 +1,151 @@
+{
+  "schema": "ecg_endpoint_fem_v1",
+  "status": "awaiting_real_ECG_values",
+  "parent_audit_sha256": "8bf7bf48b9ee549984c9c2836c3c6ad89c753f4de32254ffec2e417b451567a1",
+  "alignment": "own_ECG_landmarks_in_sequential_records",
+  "deltaZb_axis_order": [
+    "endpoint",
+    "lateral_140_then_60"
+  ],
+  "timing_definition": "Ts is electrical interval; TPR is P_peak to R_peak; neither establishes mechanical ejection",
+  "subjects": [
+    {
+      "participant_code": "У1",
+      "primary_record_number": "001",
+      "lateral_record_numbers": [
+        "001",
+        "006"
+      ],
+      "endpoint_names": [
+        "QRS_onset",
+        "T_end"
+      ],
+      "deltaZb_ohm": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "deltaZT_ohm": [
+        null,
+        null
+      ],
+      "RR_s": null,
+      "Ts_s": null,
+      "TPR_s": null,
+      "Rref": {
+        "landmark": "dominant_R_peak",
+        "baseline_rule": "each_cycle_median_then_own_R_baseline",
+        "coincides_with_previous_candidate_QRS": null,
+        "volume_anchor": "static_V0_assigned_to_R_not_absolute_radius_inverse"
+      },
+      "measured_timing_per_record": [
+        {
+          "record_number": "001",
+          "ECGRonset_s_from_Rref": null,
+          "Tend_s_from_Rref": null,
+          "TPRpeak_s": null,
+          "RR_s": null,
+          "annotation_status": null,
+          "evidence": {
+            "raw_sha256": "6a60a6dfe7821f5c0f4fa8966c51c6b6a9f7cf409c71ab0d40323be2c884ccad",
+            "raw_source": "Experiments\\scorpion_20261022\\raw\\Scorp_22_10_26\\Ник\\оба канала 140 2х2.txt"
+          }
+        },
+        {
+          "record_number": "006",
+          "ECGRonset_s_from_Rref": null,
+          "Tend_s_from_Rref": null,
+          "TPRpeak_s": null,
+          "RR_s": null,
+          "annotation_status": null,
+          "evidence": {
+            "raw_sha256": "2ecc20240c95ed166bfc398ded8a7c7eb235ed8b7b6881dd33a7c892188350f8",
+            "raw_source": "Experiments\\scorpion_20261022\\raw\\Scorp_22_10_26\\Ник\\оба канала 60 2х2.txt"
+          }
+        }
+      ],
+      "qc": {
+        "endpoint_values_from_actual_samples": null,
+        "centering_and_R_baseline_confirmed": null,
+        "R_peak_reannotation_performed": null,
+        "accepted_cycles_per_record": null,
+        "notes": []
+      },
+      "diagnostic_R_peak_to_T_end": null
+    },
+    {
+      "participant_code": "У2",
+      "primary_record_number": "003",
+      "lateral_record_numbers": [
+        "003",
+        "010"
+      ],
+      "endpoint_names": [
+        "QRS_onset",
+        "T_end"
+      ],
+      "deltaZb_ohm": [
+        [
+          null,
+          null
+        ],
+        [
+          null,
+          null
+        ]
+      ],
+      "deltaZT_ohm": [
+        null,
+        null
+      ],
+      "RR_s": null,
+      "Ts_s": null,
+      "TPR_s": null,
+      "Rref": {
+        "landmark": "dominant_R_peak",
+        "baseline_rule": "each_cycle_median_then_own_R_baseline",
+        "coincides_with_previous_candidate_QRS": null,
+        "volume_anchor": "static_V0_assigned_to_R_not_absolute_radius_inverse"
+      },
+      "measured_timing_per_record": [
+        {
+          "record_number": "003",
+          "ECGRonset_s_from_Rref": null,
+          "Tend_s_from_Rref": null,
+          "TPRpeak_s": null,
+          "RR_s": null,
+          "annotation_status": null,
+          "evidence": {
+            "raw_sha256": "2199d38369649672dec7dd1a56fa426afe8d6a7791417f1d662ef5ce9687c498",
+            "raw_source": "Experiments\\scorpion_v2_georg\\raw\\Георг_05_10_26\\140 горизонт 2х2.txt"
+          }
+        },
+        {
+          "record_number": "010",
+          "ECGRonset_s_from_Rref": null,
+          "Tend_s_from_Rref": null,
+          "TPRpeak_s": null,
+          "RR_s": null,
+          "annotation_status": null,
+          "evidence": {
+            "raw_sha256": "4b78ca87eef6cbd94accf5824641794acdf61afb3582d6fe988cbccc5c20a621",
+            "raw_source": "Experiments\\scorpion_v2_georg\\raw\\Георг_05_10_26\\60 горизонт 1х4.txt"
+          }
+        }
+      ],
+      "qc": {
+        "endpoint_values_from_actual_samples": null,
+        "centering_and_R_baseline_confirmed": null,
+        "R_peak_reannotation_performed": null,
+        "accepted_cycles_per_record": null,
+        "notes": []
+      },
+      "diagnostic_R_peak_to_T_end": null
+    }
+  ]
+}

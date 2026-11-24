@@ -1,0 +1,322 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 27,
+    "sha256": "e8064813f13c2637279f354cfdd3bcfe9bfad658023192a478507dfd434f353b"
+  },
+  {
+    "path": "analyze.py",
+    "bytes": 21236,
+    "sha256": "d0fc9d6c0089eacd632e7bac9eb3f30dd1e7312fa0e7c3970f0557de4efcdea8"
+  },
+  {
+    "path": "ct_reference/adjacent_intervals.csv",
+    "bytes": 27493,
+    "sha256": "c5b6dfb278e3c7686ec6ef5691dd4a88f86da5943399d209ea11df1d09ce9757"
+  },
+  {
+    "path": "ct_reference/analyze_ct_reference.py",
+    "bytes": 22581,
+    "sha256": "f91b3799ec593a4ac71410e31ef9e5b22ad06039027a195565ca5c06aa4a1e2f"
+  },
+  {
+    "path": "ct_reference/ct_reference.json",
+    "bytes": 320904,
+    "sha256": "2effcefc513fd86cbaf75a2cff003363df1f90ce720d540988e029539648d324"
+  },
+  {
+    "path": "ct_reference/maximal_joint_decrease.csv",
+    "bytes": 5770,
+    "sha256": "c18680e83d24be1686e8d8ef41b9953b84aeee2919f5e2f5a921122df91be5e3"
+  },
+  {
+    "path": "ct_reference/phase_table.csv",
+    "bytes": 28250,
+    "sha256": "c4bb97919527b9721d4a5b29c117d1c2dfaae50c4332733c49d7045fb08c1f3d"
+  },
+  {
+    "path": "ct_reference/provenance.json",
+    "bytes": 3727,
+    "sha256": "f49300e8d4df9448c5cc86c7b9afdb585e0da9bd340aaa64037b5a3b688c4f18"
+  },
+  {
+    "path": "ct_reference/README.md",
+    "bytes": 12125,
+    "sha256": "dc5c7489698a68540917b3fbbf5764e21da6b0c6c020dcffb12d570e4effca35"
+  },
+  {
+    "path": "ct_reference/rr_coverage.csv",
+    "bytes": 611,
+    "sha256": "9e63b071fc03b4ed71bdfb9143946913c374d0d8c341f18adb64e6a4a5cbbfa0"
+  },
+  {
+    "path": "ct_reference/scenario_references.csv",
+    "bytes": 14212,
+    "sha256": "2a870c51cdeca6abbd4e38e3398e79b891b7c7d960c9207c8f398221bc3d48f7"
+  },
+  {
+    "path": "ct_reference/verify_ct_reference.py",
+    "bytes": 11389,
+    "sha256": "711675e123fc81960f1234f152df1a569f98a4aef61edd1c915bdb1b44da1ba7"
+  },
+  {
+    "path": "exploratory/atrial_factor_stress.csv",
+    "bytes": 322,
+    "sha256": "0281ad5ec0f49dbdf429823b8601b4d67b94745253f29a7738651fcba96629cb"
+  },
+  {
+    "path": "exploratory/direct_property_checks.csv",
+    "bytes": 1019,
+    "sha256": "0df99c9b875d32799dfd816540ea209a383b39d660809865a07b139ab5250b99"
+  },
+  {
+    "path": "exploratory/electrical_operators.csv",
+    "bytes": 6384,
+    "sha256": "0c1111e564adc74026ec849bd1b27e75314fe688ee4f0f36958354a3040f08b5"
+  },
+  {
+    "path": "exploratory/electrical_phase_series.csv",
+    "bytes": 576135,
+    "sha256": "9eada69f07c1f2b740641e919b124e7a1b83f079f9badbff57548dae03319b36"
+  },
+  {
+    "path": "exploratory/fem/georg_h120_blood_scenario.json",
+    "bytes": 7084,
+    "sha256": "3b3c75017f5f33f5547b58e4f056ad0ce1ad74b27879275c783bb708600c5eac"
+  },
+  {
+    "path": "exploratory/fem/georg_h120_myocardial_endpoint.json",
+    "bytes": 7180,
+    "sha256": "367cff6dc418d278659962c4da06c780695a0a2061438cec2dc465b5d425f375"
+  },
+  {
+    "path": "exploratory/fem/georg_h20_blood_scenario.json",
+    "bytes": 7078,
+    "sha256": "998a057e9a25220ac457ed5daab838a33160e995a06d9c3108f69a305829c4de"
+  },
+  {
+    "path": "exploratory/fem/georg_h20_myocardial_endpoint.json",
+    "bytes": 7176,
+    "sha256": "201e1241196df83bc03a67f8dedfab672d0e72405ec8409ac7ff7805f1607e63"
+  },
+  {
+    "path": "exploratory/fem/georg_h60_blood_scenario.json",
+    "bytes": 10045,
+    "sha256": "48253b84e63b9c5e54b3f245d196dc5407675d80060a69128a50401fea349a6c"
+  },
+  {
+    "path": "exploratory/fem/georg_h60_myocardial_endpoint.json",
+    "bytes": 10169,
+    "sha256": "5701fe5fd2f7b46fe52661f5091148bf8961ded35b927f7610d953b924af66a8"
+  },
+  {
+    "path": "exploratory/fem/nik_h120_blood_scenario.json",
+    "bytes": 7060,
+    "sha256": "e5908e67072e0812f2a061d5cb4a7f2b5c59119b60b42437d63c1ea32439811b"
+  },
+  {
+    "path": "exploratory/fem/nik_h120_myocardial_endpoint.json",
+    "bytes": 7160,
+    "sha256": "a70f0273709ea3c021c309fa2059f2ac124b3b69f72eb9231ac4f9e7a807eb88"
+  },
+  {
+    "path": "exploratory/fem/nik_h20_blood_scenario.json",
+    "bytes": 7058,
+    "sha256": "30d7829f523e32aa069c36e969a5c75c61fdb08d65890006684ce9131d779740"
+  },
+  {
+    "path": "exploratory/fem/nik_h20_myocardial_endpoint.json",
+    "bytes": 7144,
+    "sha256": "c591a6e0d7e4c7d9cf0208791974033f97acfc2b4d6d93bfba81ccb259562e80"
+  },
+  {
+    "path": "exploratory/fem/nik_h60_blood_scenario.json",
+    "bytes": 10030,
+    "sha256": "ead8e628bd1a28674d5f97f6cfddb8bd6e7897cf0fee9c4a636dd0b4f78a8294"
+  },
+  {
+    "path": "exploratory/fem/nik_h60_myocardial_endpoint.json",
+    "bytes": 10147,
+    "sha256": "e1c176cc362b8a5df04c6f25094a06b9a5040a38c7942a6f723f7358bf409bf3"
+  },
+  {
+    "path": "exploratory/fem_forward.csv",
+    "bytes": 6060,
+    "sha256": "128abdc6fae127c61057b184e27b0b0b891db4f3b5432aca74bf792a597ff012"
+  },
+  {
+    "path": "exploratory/forward_jobs.json",
+    "bytes": 25915,
+    "sha256": "5fa48687c8d0c868cc780515b59b25fe0acdb0dbfc891b71e8496edb71705914"
+  },
+  {
+    "path": "exploratory/input_hashes.json",
+    "bytes": 9347,
+    "sha256": "3ec2362631405592531ebaa4f506b416331c311bf49f02636138d91dba4ff1b3"
+  },
+  {
+    "path": "exploratory/lateral_baseline.csv",
+    "bytes": 4527,
+    "sha256": "06d1f3b4c306c1eecae14e9f7f22b6de6e330b8f77050700145352c9bd15e380"
+  },
+  {
+    "path": "exploratory/lateral_pulse_heldout.csv",
+    "bytes": 6276,
+    "sha256": "a391db32514afc64d0789f40449c9e64df4a9747c7c6d40ccd496f7573d3bc7d"
+  },
+  {
+    "path": "exploratory/matlab.log",
+    "bytes": 3518,
+    "sha256": "1f7b106d2a395b7715e8da6611d0d014eba8ef06a708819d3aa2d0076e315f0d"
+  },
+  {
+    "path": "exploratory/matlab_job.json",
+    "bytes": 599,
+    "sha256": "ceebe11cea103b3457dd44eb2462067ec18ec147ba4a754c7f38aa226a255dc0"
+  },
+  {
+    "path": "exploratory/per_cycle_estimates.csv",
+    "bytes": 21966,
+    "sha256": "07158db0da8752a7b3a7adabcc10a54bb7ec0200c927dc12115317ad2bcc9042"
+  },
+  {
+    "path": "exploratory/physical_equations.json",
+    "bytes": 765100,
+    "sha256": "438019cf4acf82c3f33dc747a47cc61db3687e20d235e5ebefa9fcc79dcc6990"
+  },
+  {
+    "path": "exploratory/prepared.json",
+    "bytes": 1865395,
+    "sha256": "167141314e05841c9c3a81f0a8e42a6aa05c235db01e165f87257a7f835a51cf"
+  },
+  {
+    "path": "exploratory/SCV2-G-003_window.csv",
+    "bytes": 1818379,
+    "sha256": "5b1128aff4591e4d699269f173502784d5c7e1cbfceaecc772a68263aa475de5"
+  },
+  {
+    "path": "exploratory/SCV2-G-007_window.csv",
+    "bytes": 1592172,
+    "sha256": "09674496219381a2deb32409db22497dd2add0437acd32def695db814b3c8f70"
+  },
+  {
+    "path": "exploratory/SCV2-G-008_window.csv",
+    "bytes": 1101193,
+    "sha256": "b25b4983ea1291a6e5694e922af935457573f92fc672a8ef219118ca7e2498d1"
+  },
+  {
+    "path": "exploratory/SCV2-G-009_window.csv",
+    "bytes": 1236201,
+    "sha256": "2f06d5e716c5da884ce25c311caccd4089195f3ea8bb0e979fe26199fbd9f42c"
+  },
+  {
+    "path": "exploratory/SCV2-G-010_window.csv",
+    "bytes": 1960403,
+    "sha256": "3c03b48e84c2931fc90a7ff6175ad3b32f30fe5df7d253dba19e1511d62a6625"
+  },
+  {
+    "path": "exploratory/SCV2-N-001_window.csv",
+    "bytes": 1322695,
+    "sha256": "0e451f350bba3332d8639ef8441b7892ba7cd223a6435fc98c1b7c5ddef10071"
+  },
+  {
+    "path": "exploratory/SCV2-N-005_window.csv",
+    "bytes": 966942,
+    "sha256": "486fbd6683df6142bb45e2e562392a33ebc616b687a51d2b098a21ba27f03ac0"
+  },
+  {
+    "path": "exploratory/SCV2-N-006_window.csv",
+    "bytes": 602847,
+    "sha256": "78fd184847f7300d80f031f5e55216b45b94e863b760f19d1f9aa3cfe430c1ed"
+  },
+  {
+    "path": "exploratory/timing_sensitivity.csv",
+    "bytes": 28514,
+    "sha256": "ca2c4d044acabfebb36c060ca62c934f923e008134756fede12c78b6374c0acf"
+  },
+  {
+    "path": "exploratory/tissue_phase_series.csv",
+    "bytes": 170353,
+    "sha256": "6785f7c62aa4636211a29bce06d6f4922757bd95ba3737d8510ea6c902ac04e7"
+  },
+  {
+    "path": "figures/A0_A1_scenarios.png",
+    "bytes": 63937,
+    "sha256": "6062b75b816e45d793009afdc7864d2fd699ce92c97fe9236f08a98c62338687"
+  },
+  {
+    "path": "figures/atrial_multiplier.png",
+    "bytes": 37688,
+    "sha256": "7dbfef182afa2320ecdb35b7b7a8625cb7e72db5e1c92bf941aaf915f289467e"
+  },
+  {
+    "path": "figures/georg_ecg_window.png",
+    "bytes": 138712,
+    "sha256": "f89191fa8adc0e653418156127b42e35984674235c59f30c76eb6ffae66573ff"
+  },
+  {
+    "path": "figures/georg_signals_tissues.png",
+    "bytes": 305634,
+    "sha256": "4c1f374146262678acb710deb12396dd058d775fbd02d7d4357327cdaae82124"
+  },
+  {
+    "path": "figures/georg_volume_forward.png",
+    "bytes": 294331,
+    "sha256": "06559d437f3960fb016ab7c77bb8d40493c6dc884f9b42e4215378a144861cfd"
+  },
+  {
+    "path": "figures/nik_ecg_window.png",
+    "bytes": 153362,
+    "sha256": "14bef86e56cb268801dbb1ec1dc923578d5300c858bea7215f14a3ef8230bfda"
+  },
+  {
+    "path": "figures/nik_signals_tissues.png",
+    "bytes": 272740,
+    "sha256": "5600db3188176b21dfb5a28355c7b109482f3d68009c5703226ab01ae6cc61d9"
+  },
+  {
+    "path": "figures/nik_volume_forward.png",
+    "bytes": 266343,
+    "sha256": "1be0a0ce80112490de9aba4af6da6880657e5db293709dfd04467d95fa8c7669"
+  },
+  {
+    "path": "main_results.csv",
+    "bytes": 78244,
+    "sha256": "06878d18893f7b90b921aa8a714e41a8d8738bbf0ca39d06e10c812cf7015b9d"
+  },
+  {
+    "path": "prepare.py",
+    "bytes": 15263,
+    "sha256": "520cdcb0ed161b745bb8c35c6458a1aca6dd0b3f0bc5af929248d207a93a44a7"
+  },
+  {
+    "path": "README.md",
+    "bytes": 6549,
+    "sha256": "6f4eed1396f75a8591cb2a3939ac14af06d8c9ebd29d3e9d7f3db7d968ee8a33"
+  },
+  {
+    "path": "results.json",
+    "bytes": 213155,
+    "sha256": "97eda4969535451e8bc76d4e45cc0e5790e2b966aa63ce1a3a956026bd47f0d8"
+  },
+  {
+    "path": "RESULTS.md",
+    "bytes": 22426,
+    "sha256": "e5dd7aa1f1f8dec95081f5b817c1594d30f504c98348ad150581799deecc290e"
+  },
+  {
+    "path": "run_forward.m",
+    "bytes": 4174,
+    "sha256": "c4186d3320256e5cb26fbc5a905ceeff04d2408dc4b8a61c863f78f5f9f57daa"
+  },
+  {
+    "path": "run_matlab.py",
+    "bytes": 3420,
+    "sha256": "dea3fe7c6edb04ab5d80aa8f6e07c425bb3efed0fab49e3192d0b90645016ea5"
+  },
+  {
+    "path": "verify.py",
+    "bytes": 4973,
+    "sha256": "6a2c4f9e693233b266980ff6ef95a3b6c6a80c8dc864a9af6e21876489af2a1b"
+  }
+]

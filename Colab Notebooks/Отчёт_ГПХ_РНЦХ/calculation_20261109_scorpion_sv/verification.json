@@ -1,0 +1,322 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "unchanged_input:Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_scorpion_sv\\prepare.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Colab Notebooks\\scorpion_v2\\lateral_pilot.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Colab Notebooks\\scorpion_v2\\scorpion_protocol.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Colab Notebooks\\scorpion_v2\\session_20261022.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:MATLAB_TRKG4_real_subjects\\tools\\scorpion_pulse_resistivity.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:MATLAB_TRKG4_real_subjects\\tools\\scorpion_apparent_resistivity.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:MATLAB_TRKG4_real_subjects\\configs\\tissue_literature_v2.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\session_3340\\summary.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\annotations\\session_1140\\candidate_annotations.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Colab Notebooks\\scorpion_v2\\scorpion_qc.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\raw\\Scorp_22_10_26\\Ник\\оба канала 140 2х2.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\session_3340\\SCV2-N-001.local.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\raw\\Scorp_22_10_26\\Ник\\оба канала 100 2х2.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\session_3340\\SCV2-N-005.local.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\raw\\Scorp_22_10_26\\Ник\\оба канала 60 2х2.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\session_3340\\SCV2-N-006.local.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\plan.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\reference_materials.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v095_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v095_q4096\\parts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v100_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v100_q4096\\parts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v105_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v105_q4096\\parts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\materials\\mesh.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\solve_sphere_v100_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\cem\\cem_contacts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\electrical\\prepared_materials.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\derived\\scorpion_review\\summary.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\annotations\\scorpion_review\\annotations_candidates.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\raw\\Георг_05_10_26\\140 горизонт 2х2.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\derived\\scorpion_review\\SCV2-G-003_fs1000.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\derived\\scorpion_bin_review\\working_sampling_rates.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\raw\\Георг_05_10_26\\120 горизонт 1х4.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\derived\\scorpion_review\\SCV2-G-007_fs1000.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\raw\\Георг_05_10_26\\100 горизонт 1х4.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\derived\\scorpion_review\\SCV2-G-008_fs1000.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\raw\\Георг_05_10_26\\80 горизонт 1х4.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\derived\\scorpion_review\\SCV2-G-009_fs1000.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\raw\\Георг_05_10_26\\60 горизонт 1х4.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_v2_georg\\derived\\scorpion_review\\SCV2-G-010_fs1000.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\plan.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\reference_materials.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v095_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v095_q4096\\parts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v100_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v100_q4096\\parts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v105_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v105_q4096\\parts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\materials\\mesh.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\solve_sphere_v100_q4096\\report.local.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\cem\\cem_contacts.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\electrical\\prepared_materials.mat",
+      "passed": true
+    },
+    {
+      "name": "unchanged_input:MATLAB_TRKG4_real_subjects\\output\\georg_current_model.local.json",
+      "passed": true
+    },
+    {
+      "name": "radius_mm_to_half_volume_ml",
+      "passed": true,
+      "max_error_ml": 3.126388037344441e-13
+    },
+    {
+      "name": "signed_volume_decrease",
+      "passed": true
+    },
+    {
+      "name": "A0_half_volume",
+      "passed": true
+    },
+    {
+      "name": "k_from_scenario_times",
+      "passed": true
+    },
+    {
+      "name": "A1_from_same_electrical_A0",
+      "passed": true
+    },
+    {
+      "name": "A1_valid_domain",
+      "passed": true
+    },
+    {
+      "name": "no_A1_on_partial_CT",
+      "passed": true
+    },
+    {
+      "name": "no_CT_errors_when_reference_missing",
+      "passed": true
+    },
+    {
+      "name": "difference_A0_DL",
+      "passed": true
+    },
+    {
+      "name": "difference_A0_DR",
+      "passed": true
+    },
+    {
+      "name": "difference_A1_DL",
+      "passed": true
+    },
+    {
+      "name": "difference_A1_DR",
+      "passed": true
+    },
+    {
+      "name": "all_direct_solves_complete",
+      "passed": true
+    },
+    {
+      "name": "CEM_system_residual",
+      "passed": true,
+      "maximum": 1.4838083448189314e-14
+    },
+    {
+      "name": "CEM_reciprocity",
+      "passed": true,
+      "maximum_ohm": 1.1368683772161605e-13
+    },
+    {
+      "name": "finite_direct_numbers",
+      "passed": true
+    },
+    {
+      "name": "electrical_freeze_before_CT",
+      "passed": true
+    },
+    {
+      "name": "baseline_failure_is_exposed",
+      "passed": true
+    },
+    {
+      "name": "extrapolation_is_exposed",
+      "passed": true
+    },
+    {
+      "name": "all_lateral_heldout_checks",
+      "passed": true
+    },
+    {
+      "name": "independent_CT_nix_0",
+      "passed": true
+    },
+    {
+      "name": "independent_CT_nix_1",
+      "passed": true
+    },
+    {
+      "name": "independent_CT_georg_0",
+      "passed": true
+    },
+    {
+      "name": "independent_CT_georg_1",
+      "passed": true
+    }
+  ],
+  "n_checks": 78,
+  "scope": "arithmetic, origin hashes, local direct CEM controls; not physiological validation"
+}

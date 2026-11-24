@@ -1,0 +1,6224 @@
+{
+  "status": "passed_numerical_reproducibility_not_physiological_validation",
+  "check_count": 1243,
+  "failed": [],
+  "max_CEM_relative_residual": 5.2662443599675546e-14,
+  "max_CEM_reciprocity_ohm": 1.1368683772161603e-13,
+  "checks": [
+    {
+      "name": "all_four_scenarios_complete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "electrical_result_frozen_before_CT_comparison",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/raw/Scorp_22_10_26/Ник/оба канала 140 2х2.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/raw/Scorp_22_10_26/Ник/оба канала 100 2х2.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/raw/Scorp_22_10_26/Ник/оба канала 60 2х2.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/electrical/forward.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/material_range/scan/results/forward.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/material_range/heart/results/forward.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_linear_predictions.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v095_q4096/parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v100_q4096/parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v105_q4096/parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_v2_georg/raw/Георг_05_10_26/140 горизонт 2х2.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_v2_georg/raw/Георг_05_10_26/120 горизонт 1х4.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_v2_georg/raw/Георг_05_10_26/100 горизонт 1х4.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_v2_georg/raw/Георг_05_10_26/80 горизонт 1х4.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_v2_georg/raw/Георг_05_10_26/60 горизонт 1х4.txt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical/forward.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/material_range/scan/results/forward.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/material_range/heart/results/forward.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_linear_predictions.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v095_q4096/parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v100_q4096/parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v105_q4096/parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "input_sha:Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "jobs_sha:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "driver_sha:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical_kernel_sha:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fit_uses_own_cases:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive_rho:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fat_is_separate_fixed_material:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "delta_rho_comes_from_FEM_Jb:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:nik_F2_H1.35SCV2-N-001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:nik_F2_H1.35SCV2-N-005",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:nik_F2_H1.35SCV2-N-006",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sphere_units:nik_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "jobs_sha:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "driver_sha:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical_kernel_sha:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fit_uses_own_cases:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive_rho:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fat_is_separate_fixed_material:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "delta_rho_comes_from_FEM_Jb:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:nik_F2_H4.64881SCV2-N-001",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:nik_F2_H4.64881SCV2-N-005",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:nik_F2_H4.64881SCV2-N-006",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sphere_units:nik_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "jobs_sha:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "driver_sha:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical_kernel_sha:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fit_uses_own_cases:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive_rho:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fat_is_separate_fixed_material:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "delta_rho_comes_from_FEM_Jb:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H1.35SCV2-G-003",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H1.35SCV2-G-007",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H1.35SCV2-G-008",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H1.35SCV2-G-009",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H1.35SCV2-G-010",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sphere_units:georg_F2_H1.35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "jobs_sha:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "driver_sha:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "canonical_kernel_sha:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fit_uses_own_cases:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "positive_rho:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fat_is_separate_fixed_material:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "delta_rho_comes_from_FEM_Jb:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H4.64881SCV2-G-003",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H4.64881SCV2-G-007",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H4.64881SCV2-G-008",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H4.64881SCV2-G-009",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original_TT_linear_equation:georg_F2_H4.64881SCV2-G-010",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CEM_QC:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sphere_units:georg_F2_H4.64881",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:50",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:50",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:50",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:50",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:51",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:51",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:51",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:51",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:52",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:52",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:52",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:52",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:53",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:54",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:54",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:54",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:54",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:55",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:56",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:56",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:56",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:56",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:57",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:57",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:57",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:57",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:58",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:58",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:58",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:58",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:59",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:59",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:59",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:59",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:60",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:60",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:60",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:60",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:61",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:61",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:61",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:61",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:62",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:62",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:62",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:62",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:63",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:63",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:63",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:63",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:64",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:64",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:64",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:64",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:65",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:65",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:65",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:65",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:66",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:66",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:66",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:66",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:67",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:67",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:67",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:67",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:68",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:68",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:68",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:68",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:69",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:69",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:69",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:69",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:70",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:70",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:70",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:70",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:71",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:71",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:71",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:71",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:72",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:72",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:72",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:72",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:73",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:73",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:73",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:73",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:74",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:75",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:75",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:75",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:75",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:76",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:76",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:76",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:76",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:77",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:77",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:77",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:77",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:78",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:78",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:78",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:78",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:79",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:79",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:79",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:79",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:80",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:80",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:80",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:80",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:81",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:81",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:81",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:81",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:82",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:82",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:82",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:82",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:83",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:83",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:83",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:83",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:84",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:84",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:84",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:84",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:85",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:85",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:85",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:85",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:86",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:86",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:86",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:86",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:87",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:87",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:87",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:87",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:88",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:88",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:88",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:88",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:89",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:89",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:89",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:89",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:90",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:90",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:90",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:91",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:91",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:91",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:92",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:92",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:92",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:93",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:93",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:93",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:94",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:94",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:94",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:95",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:95",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:95",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:96",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:96",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:96",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:97",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:97",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:97",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:98",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:98",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:98",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:99",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:99",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:99",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:100",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:101",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:101",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:101",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:102",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:102",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:102",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:104",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:104",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:104",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:105",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:105",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:105",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:106",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:106",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:106",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:107",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:107",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:107",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:108",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:108",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:108",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:109",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:109",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:109",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:110",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:110",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:110",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:111",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:111",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:111",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:112",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:112",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:112",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:113",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:113",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:113",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:114",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:115",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:115",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:115",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:116",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:116",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:116",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:117",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:117",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:117",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:118",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:118",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:118",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:119",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:119",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:119",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:120",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:120",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:120",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:121",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:121",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:121",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:122",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:122",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:122",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:123",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:123",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:123",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:124",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:124",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:124",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:125",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:125",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:125",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:126",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:126",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:126",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:127",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:127",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:127",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:128",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:128",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:128",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:129",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:129",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:129",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:130",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:130",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:130",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:131",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:131",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:131",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:132",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:132",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:132",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:133",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:133",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:133",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:134",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:134",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:134",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:135",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:136",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:136",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:136",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:137",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:137",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:137",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:138",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:138",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:138",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:139",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:139",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:139",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:140",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:140",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:140",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:141",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:141",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:141",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:142",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:142",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:142",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:143",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:143",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:143",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:144",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:144",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:144",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:145",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:145",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:145",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:146",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:146",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:146",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:147",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:147",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:147",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:148",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:148",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:148",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:149",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:149",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:149",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:150",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:150",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:150",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:151",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:151",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:151",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:152",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:152",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:152",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:153",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:153",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:153",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:154",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:154",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:154",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:155",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:155",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:155",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:156",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:156",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:156",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:157",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:157",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:157",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:158",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:158",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:158",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:159",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:159",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:159",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:160",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:160",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:160",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:161",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:161",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:161",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:162",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:162",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:162",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:163",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:163",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:163",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:164",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:164",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:164",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:165",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:165",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:165",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:165",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:166",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:166",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:166",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:166",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:167",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:167",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:167",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:167",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:168",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:168",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:168",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:168",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:170",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:170",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:170",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:170",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:171",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:171",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:171",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:171",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:172",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:172",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:172",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:172",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:173",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:173",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:173",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:173",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:174",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:174",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:174",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:174",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:175",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:175",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:175",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:175",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:176",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:176",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:176",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:176",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:177",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:177",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:177",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:177",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:178",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:178",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:178",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:178",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:179",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:179",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:179",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:179",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:180",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:180",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:180",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:180",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:181",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:181",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:181",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:181",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:182",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:182",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:182",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:182",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:183",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:183",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:183",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:183",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:184",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:184",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:184",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:184",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:185",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:185",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:185",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:185",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:186",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:186",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:186",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:186",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:187",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:187",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:187",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:187",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:188",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:188",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:188",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:188",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:190",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:190",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:190",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:190",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:191",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:191",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:191",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:191",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:192",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:192",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:192",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:192",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:193",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:193",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:193",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:193",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:194",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:194",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:194",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:194",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:195",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:195",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:195",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:195",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:196",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:196",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:196",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:196",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:197",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:197",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:197",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:197",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:198",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:198",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:198",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:198",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:199",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:199",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:199",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:199",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:200",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:200",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:200",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:200",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:201",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:202",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:202",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:202",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:202",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:203",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:203",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:203",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:203",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:204",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:204",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:204",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:204",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:205",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:205",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:205",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:205",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:206",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:206",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:206",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:206",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:207",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:207",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:207",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:207",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:208",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:208",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:208",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:208",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:209",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:209",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:209",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:209",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:210",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:210",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:210",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:210",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:211",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:211",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:211",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:211",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:212",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:212",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:212",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:212",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:213",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:213",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:213",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:213",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:214",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:214",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:214",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:214",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:215",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:215",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:215",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:215",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:216",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:216",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:216",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:216",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:217",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:217",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:217",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:217",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:218",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:218",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:218",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:218",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:219",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:219",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:219",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:219",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:220",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:220",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:220",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:220",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:221",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:221",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:221",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:221",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:222",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:222",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:222",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:222",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:223",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:223",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:223",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:223",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:224",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:224",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:224",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:224",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:225",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:225",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:225",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:225",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:226",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:226",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:226",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:226",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:227",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:227",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:227",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:227",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:228",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:228",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:228",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:228",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:230",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:230",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:230",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:230",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:231",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:231",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:231",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:231",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:232",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:232",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:232",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:232",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:233",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:233",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:233",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:233",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:234",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:234",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:234",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:234",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:235",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:235",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:235",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:235",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:236",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:236",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:236",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:236",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:237",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:237",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:237",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:237",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:238",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:238",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:238",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:238",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:239",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:239",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A1_domain_and_formula:239",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:239",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:240",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:240",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:240",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:241",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:241",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:241",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:241",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:242",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:242",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:242",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:243",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:243",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:243",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:243",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:244",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:244",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:244",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:245",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:245",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:245",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:245",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:246",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:246",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:246",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:246",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:247",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:247",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nonpositive_volume_rejected:247",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:248",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:248",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:248",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:248",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:249",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:249",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:249",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:250",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:250",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:250",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:250",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:251",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:251",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:251",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:252",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:252",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:252",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:253",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:253",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:253",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:253",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:254",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:254",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:254",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:255",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:255",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:255",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:255",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:257",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:257",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:257",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:257",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:258",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:258",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:258",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:259",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:259",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:259",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:259",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:260",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:260",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:260",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:261",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:261",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:261",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:261",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:262",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:262",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:262",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:262",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:263",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:263",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:263",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:264",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:264",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:264",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:264",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:265",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:265",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:265",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:266",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:266",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:266",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:266",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:267",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:267",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:267",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:268",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:268",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:268",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:268",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:269",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:269",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:269",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:270",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:270",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:270",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "negative_ejection_preserved:270",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "DH_and_A0:271",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "radius_volume_formula:271",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_A1_on_partial_CT:271",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "invalid_k_rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CT_balance_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CT_reference_sha:Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_scorpion_sv/ct_reference/phase_table.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CT_reference_sha:Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_scorpion_sv/ct_reference/maximal_joint_decrease.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CT_reference_sha:Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_scorpion_sv/ct_reference/scenario_references.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CT_reference_sha:Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_scorpion_sv/ct_reference/verification.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_DiskModel_in_main_code",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "global_QC_not_promoted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_both_subjects",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_24_direct_checks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_canonical_assembly_QC",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_CEM_QC",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_A0_formula",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_A1_formula",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v060_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:nik",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v060_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v080_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:nik",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v080_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v120_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:nik",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v120_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v140_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:nik",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v140_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v060_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:georg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v060_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v080_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:georg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v080_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v120_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:georg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v120_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_driver_sha:checked_sphere_v160_q4096",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_fit_binding:georg",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "extended_input_fraction_sha:checked_sphere_v160_q4096",
+      "passed": true,
+      "detail": null
+    }
+  ]
+}

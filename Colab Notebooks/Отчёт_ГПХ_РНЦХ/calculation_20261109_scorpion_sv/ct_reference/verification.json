@@ -1,0 +1,46 @@
+{
+  "status": "passed_numerical_checks_not_anatomical_or_physiological_validation",
+  "checked_utc": "2026-11-09T07:56:54.521432+00:00",
+  "independent_method": "decimal_40_digits_from_source_JSON; analysis_module_not_imported",
+  "tolerance": "1E-9",
+  "numeric_comparisons": 3437,
+  "max_absolute_numeric_difference": "1.449719776771373545586158853E-11",
+  "phase_count": 39,
+  "analysis_phase_count": 27,
+  "RR_count": 4,
+  "adjacent_interval_count": 23,
+  "maximal_joint_decrease_count": 4,
+  "scenario_count": 20,
+  "covered_scenario_count": 5,
+  "null_scenario_count": 15,
+  "source_hashes_verified": 8,
+  "checks_passed": [
+    "source_and_output_hashes",
+    "all_phase_volumes_and_times",
+    "no_cross_RR_intervals",
+    "all_adjacent_pairs_present",
+    "maximal_runs_exhaustive_enumeration",
+    "all_interval_arithmetic",
+    "whole_window_coverage",
+    "interpolation_values_and_brackets",
+    "all_out_of_coverage_references_null",
+    "requested_Nix_rounded_values",
+    "all_CSV_values_equal_JSON",
+    "README_local_links"
+  ],
+  "support_sha256": {
+    "README.md": "dc5c7489698a68540917b3fbbf5764e21da6b0c6c020dcffb12d570e4effca35",
+    "analyze_ct_reference.py": "f91b3799ec593a4ac71410e31ef9e5b22ad06039027a195565ca5c06aa4a1e2f",
+    "verify_ct_reference.py": "711675e123fc81960f1234f152df1a569f98a4aef61edd1c915bdb1b44da1ba7",
+    "provenance.json": "f49300e8d4df9448c5cc86c7b9afdb585e0da9bd340aaa64037b5a3b688c4f18"
+  },
+  "data_output_sha256": {
+    "phase_table.csv": "c4bb97919527b9721d4a5b29c117d1c2dfaae50c4332733c49d7045fb08c1f3d",
+    "rr_coverage.csv": "9e63b071fc03b4ed71bdfb9143946913c374d0d8c341f18adb64e6a4a5cbbfa0",
+    "adjacent_intervals.csv": "c5b6dfb278e3c7686ec6ef5691dd4a88f86da5943399d209ea11df1d09ce9757",
+    "maximal_joint_decrease.csv": "c18680e83d24be1686e8d8ef41b9953b84aeee2919f5e2f5a921122df91be5e3",
+    "scenario_references.csv": "2a870c51cdeca6abbd4e38e3398e79b891b7c7d960c9207c8f398221bc3d48f7",
+    "ct_reference.json": "2effcefc513fd86cbaf75a2cff003363df1f90ce720d540988e029539648d324"
+  },
+  "write_scope": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_scorpion_sv/ct_reference"
+}

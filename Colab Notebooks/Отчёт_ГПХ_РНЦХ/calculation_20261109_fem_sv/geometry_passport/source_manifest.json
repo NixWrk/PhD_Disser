@@ -1,0 +1,595 @@
+{
+  "schema": "geometry_passport_sources_v1",
+  "sources": [
+    {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/scope.json",
+      "sha256": "8367fd89a6e55bacd6ecd0b19cb018cf8428f164672d37a9473dac3be8904866",
+      "bytes": 1071,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/configuration.local.json",
+      "sha256": "cc889d87afc3b383dd1bf0086cd9d42b7d151f450b3700cd15108f3b9eedecdf",
+      "bytes": 56314,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/model_sources.local.json",
+      "sha256": "ddbe07a4b57f854f1b51248ec8f47007b4151ef9a9831d0f5d9bd9dc34f315a1",
+      "bytes": 666,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/materials/preparation.local.json",
+      "sha256": "363ddca46177821b13d5181ce52d6522c6e0313b7864d0090236e27a7ba7ea7a",
+      "bytes": 112027,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/materials/material_inventory.local.json",
+      "sha256": "67c77a9a38560d30ab5408eb6e183e845b19ce1beebeb8b80398516e5c943d21",
+      "bytes": 2989,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/materials/mesh_quality.local.json",
+      "sha256": "2b8e781c95d41d01bdff6e1cf8b5a7a8099b28f87178f4eee3110871bdbea065",
+      "bytes": 1267,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem_contacts_input/cem_contacts_input.local.json",
+      "sha256": "804e4417b5b9b1f284a162f2051b707d57a643cc007c9fa84695da8a7ca47b8a",
+      "bytes": 96796,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem_contacts_input/source_contacts.local.json",
+      "sha256": "9f5629e465dbba43dd152af9839c0ce1bb58afea9055900c18403a8f2f4891c3",
+      "bytes": 34326,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_manifest.local.json",
+      "sha256": "fbac8c67e0e9c2c01b727bd4378329868ea8a123fd86511aa99ea4a0e06188fa",
+      "bytes": 60536,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+      "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+      "bytes": 449780,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/electrical_inputs.local.json",
+      "sha256": "ffa306b95a77a3321526691c294bb6c182bc4b8749526ee98d988828a532fc74",
+      "bytes": 124197,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/electrical/forward.local.json",
+      "sha256": "552f7c15b1e8ccc2de94f505cce45997aefd28a3051e399db98ce4168acc1ca8",
+      "bytes": 214739,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/electrical/derivative_checks.local.json",
+      "sha256": "c7513234909121d1c3f2fb2dd4b9537a8d506c42b435cceb7212c813f80a14ec",
+      "bytes": 944,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/reference_materials.local.json",
+      "sha256": "8b970ce6600c9a55be200e1465a1eec2612c4834eca764c5f7070f19e931459a",
+      "bytes": 1501,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot_config.local.json",
+      "sha256": "d46f532abf6b2c1d06d4debcf6f45409d8615fbfa4e8e9b87facd9f1b2d30ac2",
+      "bytes": 500,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/plan.local.json",
+      "sha256": "322bda1563cc91fdb3c612d693efc341e0fad3b495ec9eb723d90166e36d7418",
+      "bytes": 13603,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot_summary.local.json",
+      "sha256": "bf5b5d5dccb572f749d090d65fd5ca84c971e335ba1c4789963369b430924166",
+      "bytes": 17696,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/placement_prepared/contact_plan.local.json",
+      "sha256": "2642c9c1102dfdf70a0287a0050a10cfbb1ca322a5003fb667d97481b1303970",
+      "bytes": 23258,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "MATLAB_TRKG4_real_subjects/src/run_scorpion_session_fem.m",
+      "sha256": "cbe270e86ade647b58eccdc6f136156d6574af15f4e4ae24af93e45234104373",
+      "bytes": 19028,
+      "kind": "canonical_code",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "MATLAB_TRKG4_real_subjects/src/trkg4_lateral_cem_response.m",
+      "sha256": "3ec838f002014fd8f813d40c4ddeaec85f724c391d08354d1ba36b01c47d43b4",
+      "bytes": 1378,
+      "kind": "canonical_code",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/materials/mesh.mat",
+      "sha256": "a523b6eaa3cd235bbb5c15c7e0a53ffc5ad0ae2c4f1b4475835657d098de6f2c",
+      "bytes": 54120272,
+      "kind": "read_only_MAT_mesh",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_wholeheart_ct_q1024/report.local.json",
+      "sha256": "dddc9a1680fe70d0ebe32f418c638e82a4c47bcfb2953e03b7ff969972864f71",
+      "bytes": 1404,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_wholeheart_ct_q1024/report.local.json",
+      "sha256": "fdf98748664a75caeac5d614189b96b21da6afe9c828ae6bd6be24e8ae278eea",
+      "bytes": 6196,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_wholeheart_ct_q4096/report.local.json",
+      "sha256": "e7ad204c9c6fe2bdc63ba3ab5ac856d8770465831163095d8ca9cb58af1b4ae0",
+      "bytes": 1404,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_wholeheart_ct_q4096/report.local.json",
+      "sha256": "2981be5a8625f44588d73d8b302444e470fbb01c7cc2d9d812d5988e2051c79e",
+      "bytes": 6163,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v095_q1024/report.local.json",
+      "sha256": "d90b068a22fa5018f5ebc4bf11ab159ab187ca3b5358160506eb16f4cc1ef18b",
+      "bytes": 1398,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_sphere_v095_q1024/report.local.json",
+      "sha256": "564e5d816839df9daa811b045635ae050815b50dc1f2bf933a87dfbcdf676465",
+      "bytes": 6200,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v095_q4096/report.local.json",
+      "sha256": "3a22e4835c5636dfc16eea09cb8435f478d16923aacf8599206460a5a31b2e64",
+      "bytes": 1399,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_sphere_v095_q4096/report.local.json",
+      "sha256": "f7491e08fba3e8ba1b854c29d29f526da1f1e8ca2b733dfbc595c668e6d07c2b",
+      "bytes": 6209,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v100_q1024/report.local.json",
+      "sha256": "70f29b3b8fc7771012dff6d7bd6ca519b5212caeaf79575a972c64ac4bb698cc",
+      "bytes": 1399,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_sphere_v100_q1024/report.local.json",
+      "sha256": "f8e85b0af09539d97f697bd25727113b2024ebfa41c63d3b7293ef9c5cf6e932",
+      "bytes": 6192,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v100_q4096/report.local.json",
+      "sha256": "43bd32fd83d19ac7d093b29ae5507a727ad61e2546982ce95dbba5c9c684d420",
+      "bytes": 1397,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_sphere_v100_q4096/report.local.json",
+      "sha256": "c819a9726b4f1f12e0e82a2c5f28af521208df83ee92bfa3832441453e9aaec5",
+      "bytes": 6186,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v105_q1024/report.local.json",
+      "sha256": "0877d16de8b847b2f2ba54cf86b68424da2429460c0af97b09067a99b70b8d5e",
+      "bytes": 1399,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_sphere_v105_q1024/report.local.json",
+      "sha256": "474a4ec7a696fa0b77da2eb1f9f90b438ec230f23e9a819f9fd16853eba912cf",
+      "bytes": 6190,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/assemble_sphere_v105_q4096/report.local.json",
+      "sha256": "9265d172c89089b05816b05aefba8efa070f0d98c54521df6392d14cb8b5074c",
+      "bytes": 1399,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/solve_sphere_v105_q4096/report.local.json",
+      "sha256": "3cd58661ac5491ed95226a41094e1b693639b82e52fec09b0c6cac0516fd4807",
+      "bytes": 6180,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/placement_prepared/Y_minus5mm_input/cem_contacts_input.local.json",
+      "sha256": "64177f56b08ae845f7468cc2d0508dc5a89ad4b69f50fdafe3d45eb07406f449",
+      "bytes": 85323,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/placement_prepared/Y_minus5mm_cem/cem_contacts_failed.local.json",
+      "sha256": "e2c052df1a84caedb7dbfb6c3b5e30ac161d29a1c5c88cb3b28468e86b27c2d1",
+      "bytes": 228,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/placement_prepared/Y_plus5mm_input/cem_contacts_input.local.json",
+      "sha256": "39f55ea35c587ff089dfabb94bcdf2bfec612964b841d211aacb8c2995f50519",
+      "bytes": 85320,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/placement_prepared/Y_plus5mm_cem/cem_contacts_failed.local.json",
+      "sha256": "e2c052df1a84caedb7dbfb6c3b5e30ac161d29a1c5c88cb3b28468e86b27c2d1",
+      "bytes": 228,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/configuration.local.json",
+      "sha256": "c3ba0e372a87f0dc52ccf7e4eaeb0c36f7a8b8157bbbcaf8356af3f760975c1a",
+      "bytes": 70307,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/model_sources.local.json",
+      "sha256": "d1e8fa7c94aedf0a9689e8ffb3b6284282faf024fdd808b8ca04c1786951e182",
+      "bytes": 673,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/materials/preparation.local.json",
+      "sha256": "6e5aa1125f873d21cf6ad84392eefd259dfecb454acec4ea7c7f3cd5bf05523e",
+      "bytes": 127334,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/materials/material_inventory.local.json",
+      "sha256": "e3c22ebcfff2908ccd94c44e7faf7695ac29ee49a221ea838603517ddf02f8fa",
+      "bytes": 3005,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/materials/mesh_quality.local.json",
+      "sha256": "98a1d89a015cae64776590e4335cfff16720c8c834251b0767c279e2658905cf",
+      "bytes": 1265,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem_contacts_input/cem_contacts_input.local.json",
+      "sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562",
+      "bytes": 120753,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem_contacts_input/source_contacts.local.json",
+      "sha256": "366c6c146fb7458a2cd11df273b12f44d20b66ab691db3ffdb1c816120dc2aed",
+      "bytes": 54115,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_manifest.local.json",
+      "sha256": "ab6f8f67528f97b54485bc6e7b1db1c7a67cb8d3d723d335a6a16865dea2b0bc",
+      "bytes": 60982,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+      "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+      "bytes": 1054606,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical_inputs.local.json",
+      "sha256": "3ffb6d9fc4c04920b26305e191057b0c4451b421a5e8e6f91f8bbb6c04fcb2e6",
+      "bytes": 777896,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical/forward.local.json",
+      "sha256": "1df145f06fd3e69f4da3e88cae044b4bb6a79e95ed4188b0ad405016650bc3e3",
+      "bytes": 929107,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical/derivative_checks.local.json",
+      "sha256": "5a1fc3550f13279bfc737b46c01ce3e12d051bf7bfc24547d77742a118327be8",
+      "bytes": 943,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/reference_materials.local.json",
+      "sha256": "8b970ce6600c9a55be200e1465a1eec2612c4834eca764c5f7070f19e931459a",
+      "bytes": 1501,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot_config.local.json",
+      "sha256": "dbf6ab92ea0ea2832f1d5df60b11bd3f1136fa36d9d864c823da2ffcd848f033",
+      "bytes": 437,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/plan.local.json",
+      "sha256": "2f0335f0978e805646e1ecd9e25ec1444ce3a328894fd1171d587ed12e672479",
+      "bytes": 13595,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot_summary.local.json",
+      "sha256": "ae0dad8ada67a58f33a9c643bd9af8cfd42564e898cd81aaff8e745fdbd246f3",
+      "bytes": 17874,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/placement_prepared/contact_plan.local.json",
+      "sha256": "4d68540025d93e9686615473ba451ae3bd892ff0031739b08fcda8c1210e2d66",
+      "bytes": 22903,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/materials/mesh.mat",
+      "sha256": "765dd355bcdb9f9cd415f239ec5565ff89df2360fa2faf10dcf98666877827ed",
+      "bytes": 69160960,
+      "kind": "read_only_MAT_mesh",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_wholeheart_ct_q1024/report.local.json",
+      "sha256": "580b4979cc08fe5bc4e3c2e1c4dbe72d0b3cef17fd243276fe225b9ff00af973",
+      "bytes": 1409,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_wholeheart_ct_q1024/report.local.json",
+      "sha256": "bac0831fd6a58a62a49fe6b3251f82e87b1246dd71b49e0189044f3ebdd2d164",
+      "bytes": 6230,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_wholeheart_ct_q4096/report.local.json",
+      "sha256": "3b3489de567ca8b85dab24827e2dbb9170b36c18528718af16c4a03a626bf2c6",
+      "bytes": 1409,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_wholeheart_ct_q4096/report.local.json",
+      "sha256": "a8dd404512c3abb58d4fe3bafe45ffd473fd8965cab4c5152365a53635322bae",
+      "bytes": 6208,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v095_q1024/report.local.json",
+      "sha256": "6c3381ba1cf02953650725b15b45126fceb4abcf6398833b2bf6bd4d6932ec27",
+      "bytes": 1403,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_sphere_v095_q1024/report.local.json",
+      "sha256": "ee81708705b8efe89b368423af3e01bf69a8958ba62cc3e74f4a9caed93d29c2",
+      "bytes": 6215,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v095_q4096/report.local.json",
+      "sha256": "c7561ba68bc378bdc862a8f97e2cec6b41aee9631eddf9bcab09c52444cfd223",
+      "bytes": 1403,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_sphere_v095_q4096/report.local.json",
+      "sha256": "db44e3a6f5d083b9f6e167e338022d939c3ef4e4ab9bec0bbae12dba3de57f52",
+      "bytes": 6213,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v100_q1024/report.local.json",
+      "sha256": "0ec2b021187948ba5beac9fa4593b257722ee9080f88e44e921201df05f309c5",
+      "bytes": 1403,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_sphere_v100_q1024/report.local.json",
+      "sha256": "263d65d51d40edacee01ddf34565897e1cd82fb25adb477b3d689aa08fbf399e",
+      "bytes": 6209,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v100_q4096/report.local.json",
+      "sha256": "98d288620c6ab3d85d4b6054d5c6a063ed804fd429b016ad1f6755efed11cd23",
+      "bytes": 1402,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_sphere_v100_q4096/report.local.json",
+      "sha256": "c18b9c3a76d50337bf0b5f0d1aca403a13b7c95d85d91ca6b01f7d44dce39b13",
+      "bytes": 6212,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v105_q1024/report.local.json",
+      "sha256": "70f243082578e2b263c89e1a44b9876deaf64d4edbca1b745e841cae4a1ec59e",
+      "bytes": 1403,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_sphere_v105_q1024/report.local.json",
+      "sha256": "bb8cb918883520bc9e31d49916f4599789ac127ba08db8958b7096747c642c36",
+      "bytes": 6227,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/assemble_sphere_v105_q4096/report.local.json",
+      "sha256": "24e11dd66bcbee6751ad5b13231358208e0dafd1ac1027ea103e71ace668f876",
+      "bytes": 1403,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/solve_sphere_v105_q4096/report.local.json",
+      "sha256": "532ce859d2a507e7a1bfc46082b23682fb51bdb1f6ee8b813e9f340b6d8ac85c",
+      "bytes": 6212,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/placement_prepared/Y_minus5mm_input/cem_contacts_input.local.json",
+      "sha256": "40955310da74e015c9a79fd29f1df071d74d46992293a09777831381384fa0d8",
+      "bytes": 89738,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/placement_prepared/Y_minus5mm_cem/cem_contacts_failed.local.json",
+      "sha256": "e2c052df1a84caedb7dbfb6c3b5e30ac161d29a1c5c88cb3b28468e86b27c2d1",
+      "bytes": 228,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/placement_prepared/Y_plus5mm_input/cem_contacts_input.local.json",
+      "sha256": "e0f058c1783c578cc932e1cff8aaa2366d1de61fe662edbdc2031e1f853da41d",
+      "bytes": 89741,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/placement_prepared/Y_plus5mm_cem/cem_contacts_failed.local.json",
+      "sha256": "e2c052df1a84caedb7dbfb6c3b5e30ac161d29a1c5c88cb3b28468e86b27c2d1",
+      "bytes": 228,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "MATLAB_TRKG4_real_subjects/output/georg_current_model.local.json",
+      "sha256": "f118a92da8713876c57cbc5f0c517fe479e9a28a9db2d6cc14e7d0840dbe5a75",
+      "bytes": 30800,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Colab Notebooks/scorpion_v2/session_ct_geometry.py",
+      "sha256": "b8fcbc3abbb513876bfd467b553349eaae11f0d5fd333727213798d2575ec3ab",
+      "bytes": 10905,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Colab Notebooks/scorpion_v2/build_georg_geometry_revision_report.py",
+      "sha256": "0fe835229e4e8a811dfeee63cdfa4458bf46b3b88130e6bf587ac43ebcb41274",
+      "bytes": 66793,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Colab Notebooks/scorpion_v2/33.26_Толщина_до_120_мм_и_проверка_прогноза_Георгия_Scorpion_v2.md",
+      "sha256": "676ce824103d1419cd7c2af448ffe7fb751eec5d80c64913886ef0a479765ce4",
+      "bytes": 8043,
+      "kind": "metadata",
+      "sha256_recomputed": true
+    },
+    {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/build_passport.py",
+      "sha256": "ae17e883f863ac3a359b50a47931c358043bd0bcdba34999381b6b363970c8b7",
+      "bytes": 42594,
+      "kind": "passport_code",
+      "sha256_recomputed": true
+    }
+  ],
+  "no_raw_medical_arrays_read": true,
+  "no_inverse_rho_analysis": true
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Неизменяемый итоговый аудит: две боковые сборки и ТТРКГ",
+  "type": "object",
+  "required": ["schema", "status", "subjects", "narrow_comparison", "all_pairs", "ct_partial_intervals", "checks", "evidence"],
+  "properties": {
+    "schema": {"const": "numeric_audit_two_lateral_fem_v1"},
+    "status": {"const": "final"},
+    "compatible_core": {"const": "numeric_audit_scorpion_sv_v2"},
+    "subjects": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["participant_code", "record_number", "record_label", "evidence", "inputs", "multi_size_inputs", "absolute", "sensitivity", "phases", "interval", "extended"],
+        "properties": {
+          "participant_code": {"enum": ["У1", "У2"]},
+          "record_number": {"type": "string"},
+          "record_label": {"type": "string"},
+          "evidence": {"type": "object"},
+          "inputs": {"type": "object", "required": ["rho0_ohm_m", "sigma0_S_m", "V0_ml", "R0_mm", "center_LPS_mm"]},
+          "multi_size_inputs": {"type": "array", "minItems": 2, "maxItems": 2},
+          "absolute": {"type": "object", "required": ["Zb_measured_ohm", "Zb_FEM_ohm", "ZT_raw_median_ohm", "F0_FEM_ohm", "RMSE_b_ohm"]},
+          "sensitivity": {"type": "object", "required": ["Jb_free", "Jt_free", "KV_TT_ohm_per_ml", "KV_both_lateral_ohm_per_ml", "condition_Jb", "normalization"]},
+          "phases": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "object", "required": ["phase_rr", "deltaZ_TT_ohm", "deltaZ_both_lateral_ohm", "dlogrho_soft_lung", "rho_all_ohm_m", "sigma_all_S_m", "deltaV_ml", "V_ml", "R_mm"]}},
+          "interval": {"type": "object", "required": ["V_start_ml", "V_end_ml", "DH_ml", "A0_ml", "A1_ml", "RR_s", "Ts_s", "PR_s", "k", "multiplier", "value_status", "status"]},
+          "extended": {"type": "object", "required": ["equation", "endpoints", "nodes", "extrapolation_performed", "V_start_ml", "V_end_ml", "DH_ml", "A0_ml", "A1_ml", "status"]}
+        }
+      }
+    },
+    "narrow_comparison": {
+      "description": "Шесть строк: по три сценария на участника. Одинаковые старые границы при 3/5 и двух записях; затем две записи с техническими границами.",
+      "type": "array", "minItems": 6, "maxItems": 6,
+      "items": {"type": "object", "required": ["participant", "scenario", "n_records", "rho_soft_ohm_m", "rho_lung_ohm_m", "RMSE_same_selected_pair_ohm", "A0_ml", "A1_ml"]}
+    },
+    "all_pairs": {
+      "type": "object", "required": ["normalization", "prior_baseline", "two_record_baseline"],
+      "properties": {
+        "normalization": {"type": "string"},
+        "prior_baseline": {"type": "array", "minItems": 13, "maxItems": 13},
+        "two_record_baseline": {"type": "array", "minItems": 13, "maxItems": 13}
+      }
+    },
+    "ct_partial_intervals": {
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "items": {"type": "object", "required": ["participant_code", "record_number", "start_phase_rr", "end_phase_rr", "V_start_ml", "V_end_ml", "V_min_interval_ml", "DH_ml", "A0_ml", "A1_ml", "value_status", "CT_DL_ml", "CT_DR_ml", "CT_DH_ml", "evidence"]}
+    },
+    "checks": {"type": "array"},
+    "evidence": {"type": "object"}
+  }
+}

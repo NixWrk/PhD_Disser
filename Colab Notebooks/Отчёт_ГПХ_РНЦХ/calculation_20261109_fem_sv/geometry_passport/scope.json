@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-09",
+  "authority": "explicit_current_task_instruction",
+  "main_method": "FEM_only",
+  "two_layer_model_role": "comparison_only",
+  "h_is_scalar_FEM_input": false,
+  "conditional_computations_authorized": true,
+  "authorization_is_validation": false,
+  "old_calculation_modified": false,
+  "new_FEM_solutions": false,
+  "rho_inverse_analysis": false,
+  "raw_medical_arrays_read_or_copied": false,
+  "MAT_read_scope": "existing_mesh.mat: nodes_mm and boundary only, read-only",
+  "unknown_values": "null; no inferred measured contact positions or individual tissue properties",
+  "new_F2_context_from_current_user": {
+    "execution_status": "running_reported_by_user_not_checked_here",
+    "PID_reported_by_user": 12336,
+    "wrapper": "sphere parts and canonical trkg4_lateral_cem_response",
+    "free_materials": [
+      "soft_background",
+      "lung"
+    ],
+    "fixed_materials": [
+      "bone",
+      "fat",
+      "heart"
+    ],
+    "scope": "user_declared_new_scenario_not_an_existing_result_audited_here"
+  }
+}

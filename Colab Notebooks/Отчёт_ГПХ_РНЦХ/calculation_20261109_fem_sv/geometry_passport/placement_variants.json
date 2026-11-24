@@ -1,0 +1,1394 @@
+[
+  {
+    "subject": "nik",
+    "model": "nik_ct_pipeline_v5",
+    "scenario_id": "L140_TT2x2_Y_minus5mm_lateral",
+    "input_json": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\placement_prepared\\Y_minus5mm_input\\cem_contacts_input.local.json",
+    "input_sha256": "64177f56b08ae845f7468cc2d0508dc5a89ad4b69f50fdafe3d45eb07406f449",
+    "cem_directory": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\placement_prepared\\Y_minus5mm_cem",
+    "CEM_contacts_QC_passed": false,
+    "failure": {
+      "identifier": "ct_fem:projection",
+      "message": "Actual FEM projection exceeds limit for side140_A",
+      "refine_or_change_scenario_required": true,
+      "tolerances_relaxed": false
+    },
+    "placement": {
+      "schema": "scorpion_placement_reconfiguration_v1",
+      "baseline_cem_input_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\cem_contacts_input\\cem_contacts_input.local.json",
+      "baseline_cem_input_sha256": "804e4417b5b9b1f284a162f2051b707d57a643cc007c9fa84695da8a7ca47b8a",
+      "baseline_cem_mat_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\cem\\cem_contacts.mat",
+      "baseline_cem_mat_sha256": "151aa6ff321bf2bff7bdcdb571370de1151ae4e35417c9dac2ec9de7c7a76c2a",
+      "baseline_cem_manifest_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\cem\\cem_contacts_manifest.local.json",
+      "baseline_cem_manifest_sha256": "fbac8c67e0e9c2c01b727bd4378329868ea8a123fd86511aa99ea4a0e06188fa",
+      "unchanged_CT_mesh_materials": true,
+      "requested_axis_LPS": [
+        0,
+        1,
+        0
+      ],
+      "requested_offset_mm": -5,
+      "offset_is_confidence_interval": false,
+      "surface_arc_length_is_not_prescribed": true,
+      "shift_details": [
+        {
+          "id": "side140_A",
+          "baseline_fem_lps_mm": [
+            -163.24061187815937,
+            0.32271752345887716,
+            -217.99723440182447
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -163.24061187815937,
+            -4.677282476541123,
+            -217.99723440182447
+          ],
+          "new_projected_lps_mm": [
+            -161.61416339956125,
+            -4.164129326965376,
+            -217.95381338631555
+          ],
+          "projection_distance_mm": 1.7060322954274572,
+          "projected_boundary_face_id": 415639,
+          "actual_shift_mm": [
+            1.626448478598121,
+            -4.486846850424253,
+            0.043421015508926075
+          ],
+          "actual_distance_mm": 4.772736604641409,
+          "baseline_face_unit_normal": [
+            -0.9666247827255924,
+            -0.25345011544698925,
+            0.037410805933700594
+          ],
+          "normal_shift_mm": [
+            0.4188860181244184,
+            0.109832389516649,
+            -0.016211940571403585
+          ],
+          "signed_normal_component_mm": -0.43334913982164336,
+          "tangential_shift_mm": [
+            1.2075624604737025,
+            -4.596679239940902,
+            0.05963295608032966
+          ],
+          "tangential_distance_mm": 4.753022535219021,
+          "baseline_raw_lps_mm": [
+            -163.33009338378906,
+            0.29925537109375,
+            -217.99377124290118
+          ],
+          "baseline_source_projected_lps_mm": [
+            -163.24061187815937,
+            0.3227175234588773,
+            -217.99723440182447
+          ]
+        },
+        {
+          "id": "side140_M",
+          "baseline_fem_lps_mm": [
+            -167.96832560606117,
+            0.2935190012285209,
+            -185.93949710308337
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -167.96832560606117,
+            -4.706480998771479,
+            -185.93949710308337
+          ],
+          "new_projected_lps_mm": [
+            -166.2957660938913,
+            -4.591763689986233,
+            -185.84092520794255
+          ],
+          "projection_distance_mm": 1.67938435183745,
+          "projected_boundary_face_id": 413486,
+          "actual_shift_mm": [
+            1.6725595121698689,
+            -4.885282691214754,
+            0.09857189514082165
+          ],
+          "actual_distance_mm": 5.164606346406668,
+          "baseline_face_unit_normal": [
+            -0.9913472391686248,
+            -0.1278428580739187,
+            -0.029780111353678387
+          ],
+          "normal_shift_mm": [
+            1.027505871341142,
+            0.13250582852295614,
+            0.030866318133653186
+          ],
+          "signed_normal_component_mm": -1.0364742350045186,
+          "tangential_shift_mm": [
+            0.6450536408287268,
+            -5.01778851973771,
+            0.06770557700716846
+          ],
+          "tangential_distance_mm": 5.0595335628411275,
+          "baseline_raw_lps_mm": [
+            -167.92384338378906,
+            0.29925537109375,
+            -185.93816085531853
+          ],
+          "baseline_source_projected_lps_mm": [
+            -167.96832560606114,
+            0.29351900122851804,
+            -185.93949710308337
+          ]
+        },
+        {
+          "id": "side140_N",
+          "baseline_fem_lps_mm": [
+            -178.73561961042722,
+            0.27898075920549525,
+            -122.82515972906535
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -178.73561961042722,
+            -4.721019240794504,
+            -122.82515972906535
+          ],
+          "new_projected_lps_mm": [
+            -176.9141082763672,
+            -4.063011646270752,
+            -122.47588348388672
+          ],
+          "projection_distance_mm": 1.9679612369165664,
+          "projected_boundary_face_id": 44308,
+          "actual_shift_mm": [
+            1.821511334060034,
+            -4.3419924054762475,
+            0.3492762451786291
+          ],
+          "actual_distance_mm": 4.721524699159018,
+          "baseline_face_unit_normal": [
+            -0.9622747461983151,
+            -0.20972308255523178,
+            -0.1733307285869985
+          ],
+          "normal_shift_mm": [
+            0.8686633415600276,
+            0.18932093397902802,
+            0.1564688780249733
+          ],
+          "signed_normal_component_mm": -0.9027186310270319,
+          "tangential_shift_mm": [
+            0.9528479925000064,
+            -4.531313339455275,
+            0.1928073671536558
+          ],
+          "tangential_distance_mm": 4.6344249436111635,
+          "baseline_raw_lps_mm": [
+            -178.64259338378906,
+            0.29925537109375,
+            -122.8084032842926
+          ],
+          "baseline_source_projected_lps_mm": [
+            -178.73561961042722,
+            0.2789807592054927,
+            -122.82515972906535
+          ]
+        },
+        {
+          "id": "side140_B",
+          "baseline_fem_lps_mm": [
+            -185.99614715650677,
+            0.31324282027089945,
+            -92.56465877600225
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -185.99614715650677,
+            -4.686757179729101,
+            -92.56465877600225
+          ],
+          "new_projected_lps_mm": [
+            -184.57235717773438,
+            -2.863079526864109,
+            -92.47715268318771
+          ],
+          "projection_distance_mm": 2.3153046023129478,
+          "projected_boundary_face_id": 84923,
+          "actual_shift_mm": [
+            1.4237899787723904,
+            -3.1763223471350086,
+            0.08750609281453592
+          ],
+          "actual_distance_mm": 3.4819332091298936,
+          "baseline_face_unit_normal": [
+            -0.7647618139102019,
+            -0.0898956747631405,
+            -0.6380110779944635
+          ],
+          "normal_shift_mm": [
+            0.6570469652398976,
+            0.07723408676658872,
+            0.5481487633938278
+          ],
+          "signed_normal_component_mm": -0.859152422739883,
+          "tangential_shift_mm": [
+            0.7667430135324929,
+            -3.2535564339015974,
+            -0.46064267057929187
+          ],
+          "tangential_distance_mm": 3.374272660491708,
+          "baseline_raw_lps_mm": [
+            -186.11514139102226,
+            0.29925537109375,
+            -92.66393104412215
+          ],
+          "baseline_source_projected_lps_mm": [
+            -185.99614715650677,
+            0.313242820270899,
+            -92.56465877600225
+          ]
+        }
+      ],
+      "baseline_distance_matrix_mm": [
+        [
+          0,
+          32.40448503466438,
+          96.42520922997691,
+          127.47998079581643
+        ],
+        [
+          32.40448503466438,
+          0,
+          64.02620099379867,
+          95.09922802784618
+        ],
+        [
+          96.42520922997691,
+          64.02620099379867,
+          0,
+          31.119356549686902
+        ],
+        [
+          127.47998079581643,
+          95.09922802784618,
+          31.119356549686902,
+          0
+        ]
+      ],
+      "new_distance_matrix_mm": [
+        [
+          0,
+          32.45516695524278,
+          96.6960890443443,
+          127.56631127906127
+        ],
+        [
+          32.45516695524278,
+          0,
+          64.25073759980671,
+          95.15154308068792
+        ],
+        [
+          96.6960890443443,
+          64.25073759980671,
+          0,
+          30.984067889469948
+        ],
+        [
+          127.56631127906127,
+          95.15154308068792,
+          30.984067889469948,
+          0
+        ]
+      ],
+      "distance_matrix_change_mm": [
+        [
+          0,
+          0.050681920578398376,
+          0.2708798143673903,
+          0.08633048324483639
+        ],
+        [
+          0.050681920578398376,
+          0,
+          0.22453660600804426,
+          0.052315052841734655
+        ],
+        [
+          0.2708798143673903,
+          0.22453660600804426,
+          0,
+          -0.13528866021695407
+        ],
+        [
+          0.08633048324483639,
+          0.052315052841734655,
+          -0.13528866021695407,
+          0
+        ]
+      ]
+    },
+    "cem_sha256": "",
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/placement_prepared/contact_plan.local.json",
+    "source_sha256": "2642c9c1102dfdf70a0287a0050a10cfbb1ca322a5003fb667d97481b1303970"
+  },
+  {
+    "subject": "nik",
+    "model": "nik_ct_pipeline_v5",
+    "scenario_id": "L140_TT2x2_Y_plus5mm_lateral",
+    "input_json": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\placement_prepared\\Y_plus5mm_input\\cem_contacts_input.local.json",
+    "input_sha256": "39f55ea35c587ff089dfabb94bcdf2bfec612964b841d211aacb8c2995f50519",
+    "cem_directory": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\placement_prepared\\Y_plus5mm_cem",
+    "CEM_contacts_QC_passed": false,
+    "failure": {
+      "identifier": "ct_fem:projection",
+      "message": "Actual FEM projection exceeds limit for side140_A",
+      "refine_or_change_scenario_required": true,
+      "tolerances_relaxed": false
+    },
+    "placement": {
+      "schema": "scorpion_placement_reconfiguration_v1",
+      "baseline_cem_input_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\cem_contacts_input\\cem_contacts_input.local.json",
+      "baseline_cem_input_sha256": "804e4417b5b9b1f284a162f2051b707d57a643cc007c9fa84695da8a7ca47b8a",
+      "baseline_cem_mat_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\cem\\cem_contacts.mat",
+      "baseline_cem_mat_sha256": "151aa6ff321bf2bff7bdcdb571370de1151ae4e35417c9dac2ec9de7c7a76c2a",
+      "baseline_cem_manifest_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\cem\\cem_contacts_manifest.local.json",
+      "baseline_cem_manifest_sha256": "fbac8c67e0e9c2c01b727bd4378329868ea8a123fd86511aa99ea4a0e06188fa",
+      "unchanged_CT_mesh_materials": true,
+      "requested_axis_LPS": [
+        0,
+        1,
+        0
+      ],
+      "requested_offset_mm": 5,
+      "offset_is_confidence_interval": false,
+      "surface_arc_length_is_not_prescribed": true,
+      "shift_details": [
+        {
+          "id": "side140_A",
+          "baseline_fem_lps_mm": [
+            -163.24061187815937,
+            0.32271752345887716,
+            -217.99723440182447
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -163.24061187815937,
+            5.322717523458877,
+            -217.99723440182447
+          ],
+          "new_projected_lps_mm": [
+            -164.75165068599787,
+            5.078179790933442,
+            -218.14195203019648
+          ],
+          "projection_distance_mm": 1.5375240399370356,
+          "projected_boundary_face_id": 34826,
+          "actual_shift_mm": [
+            -1.5110388078385029,
+            4.755462267474565,
+            -0.14471762837200686
+          ],
+          "actual_distance_mm": 4.991853648508733,
+          "baseline_face_unit_normal": [
+            -0.9666247827255924,
+            -0.25345011544698925,
+            0.037410805933700594
+          ],
+          "normal_shift_mm": [
+            -0.2415799246472402,
+            -0.06334253051000004,
+            0.009349749602914494
+          ],
+          "signed_normal_component_mm": 0.24992109551139086,
+          "tangential_shift_mm": [
+            -1.2694588831912625,
+            4.818804797984565,
+            -0.15406737797492134
+          ],
+          "tangential_distance_mm": 4.985593474617474,
+          "baseline_raw_lps_mm": [
+            -163.33009338378906,
+            0.29925537109375,
+            -217.99377124290118
+          ],
+          "baseline_source_projected_lps_mm": [
+            -163.24061187815937,
+            0.3227175234588773,
+            -217.99723440182447
+          ]
+        },
+        {
+          "id": "side140_M",
+          "baseline_fem_lps_mm": [
+            -167.96832560606117,
+            0.2935190012285209,
+            -185.93949710308337
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -167.96832560606117,
+            5.293519001228521,
+            -185.93949710308337
+          ],
+          "new_projected_lps_mm": [
+            -169.6803927558375,
+            4.501126100674554,
+            -186.09064424580012
+          ],
+          "projection_distance_mm": 1.8925923736882617,
+          "projected_boundary_face_id": 41423,
+          "actual_shift_mm": [
+            -1.712067149776317,
+            4.207607099446033,
+            -0.15114714271675211
+          ],
+          "actual_distance_mm": 4.545104716879832,
+          "baseline_face_unit_normal": [
+            -0.9913472391686248,
+            -0.1278428580739187,
+            -0.029780111353678387
+          ],
+          "normal_shift_mm": [
+            -1.1537712597899754,
+            -0.14878884974632658,
+            -0.034659335534170825
+          ],
+          "signed_normal_component_mm": 1.1638417036976514,
+          "tangential_shift_mm": [
+            -0.5582958899863415,
+            4.356395949192359,
+            -0.11648780718258128
+          ],
+          "tangential_distance_mm": 4.393569093133445,
+          "baseline_raw_lps_mm": [
+            -167.92384338378906,
+            0.29925537109375,
+            -185.93816085531853
+          ],
+          "baseline_source_projected_lps_mm": [
+            -167.96832560606114,
+            0.29351900122851804,
+            -185.93949710308337
+          ]
+        },
+        {
+          "id": "side140_N",
+          "baseline_fem_lps_mm": [
+            -178.73561961042722,
+            0.27898075920549525,
+            -122.82515972906535
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -178.73561961042722,
+            5.278980759205496,
+            -122.82515972906535
+          ],
+          "new_projected_lps_mm": [
+            -180.4580809336697,
+            3.283584669442747,
+            -123.10840142683034
+          ],
+          "projection_distance_mm": 2.65117038767022,
+          "projected_boundary_face_id": 44732,
+          "actual_shift_mm": [
+            -1.7224613232424701,
+            3.0046039102372517,
+            -0.28324169776499275
+          ],
+          "actual_distance_mm": 3.474873167013723,
+          "baseline_face_unit_normal": [
+            -0.9622747461983151,
+            -0.20972308255523178,
+            -0.1733307285869985
+          ],
+          "normal_shift_mm": [
+            -1.0358317288985146,
+            -0.22575446778724995,
+            -0.18658025576669157
+          ],
+          "signed_normal_component_mm": 1.076440728586927,
+          "tangential_shift_mm": [
+            -0.6866295943439555,
+            3.2303583780245018,
+            -0.09666144199830118
+          ],
+          "tangential_distance_mm": 3.303939903308053,
+          "baseline_raw_lps_mm": [
+            -178.64259338378906,
+            0.29925537109375,
+            -122.8084032842926
+          ],
+          "baseline_source_projected_lps_mm": [
+            -178.73561961042722,
+            0.2789807592054927,
+            -122.82515972906535
+          ]
+        },
+        {
+          "id": "side140_B",
+          "baseline_fem_lps_mm": [
+            -185.99614715650677,
+            0.31324282027089945,
+            -92.56465877600225
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -185.99614715650677,
+            5.313242820270899,
+            -92.56465877600225
+          ],
+          "new_projected_lps_mm": [
+            -187.9124631584186,
+            5.053999725560243,
+            -92.47502257513752
+          ],
+          "projection_distance_mm": 1.9358483023842523,
+          "projected_boundary_face_id": 414919,
+          "actual_shift_mm": [
+            -1.916316001911838,
+            4.740756905289343,
+            0.08963620086473156
+          ],
+          "actual_distance_mm": 5.114203525744495,
+          "baseline_face_unit_normal": [
+            -0.7647618139102019,
+            -0.0898956747631405,
+            -0.6380110779944635
+          ],
+          "normal_shift_mm": [
+            -0.7511206592532258,
+            -0.0882921940713323,
+            -0.6266307924866303
+          ],
+          "signed_normal_component_mm": 0.9821628716172042,
+          "tangential_shift_mm": [
+            -1.1651953426586121,
+            4.829049099360676,
+            0.7162669933513619
+          ],
+          "tangential_distance_mm": 5.0190072520722735,
+          "baseline_raw_lps_mm": [
+            -186.11514139102226,
+            0.29925537109375,
+            -92.66393104412215
+          ],
+          "baseline_source_projected_lps_mm": [
+            -185.99614715650677,
+            0.313242820270899,
+            -92.56465877600225
+          ]
+        }
+      ],
+      "baseline_distance_matrix_mm": [
+        [
+          0,
+          32.40448503466438,
+          96.42520922997691,
+          127.47998079581643
+        ],
+        [
+          32.40448503466438,
+          0,
+          64.02620099379867,
+          95.09922802784618
+        ],
+        [
+          96.42520922997691,
+          64.02620099379867,
+          0,
+          31.119356549686902
+        ],
+        [
+          127.47998079581643,
+          95.09922802784618,
+          31.119356549686902,
+          0
+        ]
+      ],
+      "new_distance_matrix_mm": [
+        [
+          0,
+          32.43319009968885,
+          96.33944292478347,
+          127.78341432956378
+        ],
+        [
+          32.43319009968885,
+          0,
+          63.909341102087886,
+          95.37609072086359
+        ],
+        [
+          96.33944292478347,
+          63.909341102087886,
+          0,
+          31.576986615174686
+        ],
+        [
+          127.78341432956378,
+          95.37609072086359,
+          31.576986615174686,
+          0
+        ]
+      ],
+      "distance_matrix_change_mm": [
+        [
+          0,
+          0.028705065024468013,
+          -0.08576630519344519,
+          0.30343353374735216
+        ],
+        [
+          0.028705065024468013,
+          0,
+          -0.11685989171078148,
+          0.2768626930174065
+        ],
+        [
+          -0.08576630519344519,
+          -0.11685989171078148,
+          0,
+          0.45763006548778407
+        ],
+        [
+          0.30343353374735216,
+          0.2768626930174065,
+          0.45763006548778407,
+          0
+        ]
+      ]
+    },
+    "cem_sha256": "",
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/placement_prepared/contact_plan.local.json",
+    "source_sha256": "2642c9c1102dfdf70a0287a0050a10cfbb1ca322a5003fb667d97481b1303970"
+  },
+  {
+    "subject": "georg",
+    "model": "georg_ct_pipeline_v2",
+    "scenario_id": "L140_TT2x2_Y_minus5mm_lateral",
+    "input_json": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\placement_prepared\\Y_minus5mm_input\\cem_contacts_input.local.json",
+    "input_sha256": "40955310da74e015c9a79fd29f1df071d74d46992293a09777831381384fa0d8",
+    "cem_directory": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\placement_prepared\\Y_minus5mm_cem",
+    "CEM_contacts_QC_passed": false,
+    "failure": {
+      "identifier": "ct_fem:projection",
+      "message": "Actual FEM projection exceeds limit for side140_A",
+      "refine_or_change_scenario_required": true,
+      "tolerances_relaxed": false
+    },
+    "placement": {
+      "schema": "scorpion_placement_reconfiguration_v1",
+      "baseline_cem_input_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\cem_contacts_input\\cem_contacts_input.local.json",
+      "baseline_cem_input_sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562",
+      "baseline_cem_mat_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\cem\\cem_contacts.mat",
+      "baseline_cem_mat_sha256": "14c23a92c5a1a549cee02efb38f0f1dfff7bae3fd2ba8f964448095b58d9122d",
+      "baseline_cem_manifest_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\cem\\cem_contacts_manifest.local.json",
+      "baseline_cem_manifest_sha256": "ab6f8f67528f97b54485bc6e7b1db1c7a67cb8d3d723d335a6a16865dea2b0bc",
+      "unchanged_CT_mesh_materials": true,
+      "requested_axis_LPS": [
+        0,
+        1,
+        0
+      ],
+      "requested_offset_mm": -5,
+      "offset_is_confidence_interval": false,
+      "surface_arc_length_is_not_prescribed": true,
+      "shift_details": [
+        {
+          "id": "side140_A",
+          "baseline_fem_lps_mm": [
+            -191.25607756368805,
+            -20.215925375853715,
+            -270.0077446360398
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -191.25607756368805,
+            -25.215925375853715,
+            -270.0077446360398
+          ],
+          "new_projected_lps_mm": [
+            -190.63137494716412,
+            -24.887625157441914,
+            -269.14437526882585
+          ],
+          "projection_distance_mm": 1.115096882223446,
+          "projected_boundary_face_id": 508854,
+          "actual_shift_mm": [
+            0.6247026165239333,
+            -4.671699781588199,
+            0.8633693672139202
+          ],
+          "actual_distance_mm": 4.791705215539291,
+          "baseline_face_unit_normal": [
+            -0.997732419708902,
+            -0.010841187910626063,
+            -0.06642655573267345
+          ],
+          "normal_shift_mm": [
+            0.6285613786258138,
+            0.006829839227869109,
+            0.04184806128769031
+          ],
+          "signed_normal_component_mm": -0.6299899313777964,
+          "tangential_shift_mm": [
+            -0.0038587621018805196,
+            -4.678529620816068,
+            0.8215213059262299
+          ],
+          "tangential_distance_mm": 4.750110689130206,
+          "baseline_raw_lps_mm": [
+            -191.17091369628906,
+            -20.215,
+            -270.0020746364763
+          ],
+          "baseline_source_projected_lps_mm": [
+            -191.25607756368805,
+            -20.21592537585371,
+            -270.0077446360398
+          ]
+        },
+        {
+          "id": "side140_M",
+          "baseline_fem_lps_mm": [
+            -199.0810546875,
+            -20.215,
+            -239.9079988295034
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -199.0810546875,
+            -25.215,
+            -239.9079988295034
+          ],
+          "new_projected_lps_mm": [
+            -197.2502422927232,
+            -24.843823558975682,
+            -239.72456484993998
+          ],
+          "projection_distance_mm": 1.8770439526282725,
+          "projected_boundary_face_id": 59985,
+          "actual_shift_mm": [
+            1.8308123947768138,
+            -4.628823558975682,
+            0.1834339795634321
+          ],
+          "actual_distance_mm": 4.9811173033622875,
+          "baseline_face_unit_normal": [
+            -1,
+            0,
+            0
+          ],
+          "normal_shift_mm": [
+            1.8308123947768138,
+            0,
+            0
+          ],
+          "signed_normal_component_mm": -1.8308123947768138,
+          "tangential_shift_mm": [
+            0,
+            -4.628823558975682,
+            0.1834339795634321
+          ],
+          "tangential_distance_mm": 4.632456752629945,
+          "baseline_raw_lps_mm": [
+            -199.0810546875,
+            -20.215,
+            -239.9079988295034
+          ],
+          "baseline_source_projected_lps_mm": [
+            -199.0810546875,
+            -20.215,
+            -239.9079988295034
+          ]
+        },
+        {
+          "id": "side140_N",
+          "baseline_fem_lps_mm": [
+            -207.95425556770132,
+            -20.224578230081015,
+            -175.09231662104514
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -207.95425556770132,
+            -25.224578230081015,
+            -175.09231662104514
+          ],
+          "new_projected_lps_mm": [
+            -206.01273210732106,
+            -24.97322772157128,
+            -175.02267663666294
+          ],
+          "projection_distance_mm": 1.9589640509105375,
+          "projected_boundary_face_id": 63589,
+          "actual_shift_mm": [
+            1.9415234603802674,
+            -4.748649491490266,
+            0.06963998438220642
+          ],
+          "actual_distance_mm": 5.130695378568336,
+          "baseline_face_unit_normal": [
+            -0.9935757524560883,
+            -0.1131076820967064,
+            -0.003725101613150077
+          ],
+          "normal_shift_mm": [
+            1.3832574661451915,
+            0.1574686634128188,
+            0.005186091353177494
+          ],
+          "signed_normal_component_mm": -1.392201312004467,
+          "tangential_shift_mm": [
+            0.5582659942350758,
+            -4.906118154903084,
+            0.06445389302902893
+          ],
+          "tangential_distance_mm": 4.938199122606896,
+          "baseline_raw_lps_mm": [
+            -207.8701171875,
+            -20.215,
+            -175.09200117049693
+          ],
+          "baseline_source_projected_lps_mm": [
+            -207.95425556770132,
+            -20.224578230081015,
+            -175.09231662104517
+          ]
+        },
+        {
+          "id": "side140_B",
+          "baseline_fem_lps_mm": [
+            -212.37271100126446,
+            -20.23436360257531,
+            -142.68463508630035
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            -5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -212.37271100126446,
+            -25.23436360257531,
+            -142.68463508630035
+          ],
+          "new_projected_lps_mm": [
+            -210.39155706852475,
+            -24.87679082183198,
+            -142.6916730358962
+          ],
+          "projection_distance_mm": 2.0131762792843233,
+          "projected_boundary_face_id": 512759,
+          "actual_shift_mm": [
+            1.9811539327397156,
+            -4.642427219256671,
+            -0.007037949595854798
+          ],
+          "actual_distance_mm": 5.047489566511236,
+          "baseline_face_unit_normal": [
+            -0.9843058854556839,
+            -0.17637660365013277,
+            -0.005763466157293555
+          ],
+          "normal_shift_mm": [
+            1.1134521007708404,
+            0.19951816072922193,
+            0.006519663851841388
+          ],
+          "signed_normal_component_mm": -1.1312053673796418,
+          "tangential_shift_mm": [
+            0.8677018319688752,
+            -4.841945379985893,
+            -0.013557613447696185
+          ],
+          "tangential_distance_mm": 4.919098021065577,
+          "baseline_raw_lps_mm": [
+            -212.2646484375,
+            -20.215,
+            -142.6840023409939
+          ],
+          "baseline_source_projected_lps_mm": [
+            -212.37271100126446,
+            -20.23436360257531,
+            -142.68463508630035
+          ]
+        }
+      ],
+      "baseline_distance_matrix_mm": [
+        [
+          0,
+          31.10024060136198,
+          96.37306521427668,
+          129.062336772275
+        ],
+        [
+          31.10024060136198,
+          0,
+          65.42022963694602,
+          98.12772778402397
+        ],
+        [
+          96.37306521427668,
+          65.42022963694602,
+          0,
+          32.707501687370396
+        ],
+        [
+          129.062336772275,
+          98.12772778402397,
+          32.707501687370396,
+          0
+        ]
+      ],
+      "new_distance_matrix_mm": [
+        [
+          0,
+          30.15520798471339,
+          95.3702659600517,
+          127.9873072490477
+        ],
+        [
+          30.15520798471339,
+          0,
+          65.29266659856701,
+          97.91872821208946
+        ],
+        [
+          95.3702659600517,
+          65.29266659856701,
+          0,
+          32.626326822817234
+        ],
+        [
+          127.9873072490477,
+          97.91872821208946,
+          32.626326822817234,
+          0
+        ]
+      ],
+      "distance_matrix_change_mm": [
+        [
+          0,
+          -0.9450326166485894,
+          -1.002799254224982,
+          -1.0750295232272862
+        ],
+        [
+          -0.9450326166485894,
+          0,
+          -0.12756303837900873,
+          -0.20899957193451257
+        ],
+        [
+          -1.002799254224982,
+          -0.12756303837900873,
+          0,
+          -0.08117486455316225
+        ],
+        [
+          -1.0750295232272862,
+          -0.20899957193451257,
+          -0.08117486455316225,
+          0
+        ]
+      ]
+    },
+    "cem_sha256": "",
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/placement_prepared/contact_plan.local.json",
+    "source_sha256": "4d68540025d93e9686615473ba451ae3bd892ff0031739b08fcda8c1210e2d66"
+  },
+  {
+    "subject": "georg",
+    "model": "georg_ct_pipeline_v2",
+    "scenario_id": "L140_TT2x2_Y_plus5mm_lateral",
+    "input_json": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\placement_prepared\\Y_plus5mm_input\\cem_contacts_input.local.json",
+    "input_sha256": "e0f058c1783c578cc932e1cff8aaa2366d1de61fe662edbdc2031e1f853da41d",
+    "cem_directory": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\placement_prepared\\Y_plus5mm_cem",
+    "CEM_contacts_QC_passed": false,
+    "failure": {
+      "identifier": "ct_fem:projection",
+      "message": "Actual FEM projection exceeds limit for side140_A",
+      "refine_or_change_scenario_required": true,
+      "tolerances_relaxed": false
+    },
+    "placement": {
+      "schema": "scorpion_placement_reconfiguration_v1",
+      "baseline_cem_input_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\cem_contacts_input\\cem_contacts_input.local.json",
+      "baseline_cem_input_sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562",
+      "baseline_cem_mat_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\cem\\cem_contacts.mat",
+      "baseline_cem_mat_sha256": "14c23a92c5a1a549cee02efb38f0f1dfff7bae3fd2ba8f964448095b58d9122d",
+      "baseline_cem_manifest_path": "D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\cem\\cem_contacts_manifest.local.json",
+      "baseline_cem_manifest_sha256": "ab6f8f67528f97b54485bc6e7b1db1c7a67cb8d3d723d335a6a16865dea2b0bc",
+      "unchanged_CT_mesh_materials": true,
+      "requested_axis_LPS": [
+        0,
+        1,
+        0
+      ],
+      "requested_offset_mm": 5,
+      "offset_is_confidence_interval": false,
+      "surface_arc_length_is_not_prescribed": true,
+      "shift_details": [
+        {
+          "id": "side140_A",
+          "baseline_fem_lps_mm": [
+            -191.25607756368805,
+            -20.215925375853715,
+            -270.0077446360398
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -191.25607756368805,
+            -15.215925375853715,
+            -270.0077446360398
+          ],
+          "new_projected_lps_mm": [
+            -192.94897309902558,
+            -15.261631489000452,
+            -270.0849881597484
+          ],
+          "projection_distance_mm": 1.695273106109938,
+          "projected_boundary_face_id": 512084,
+          "actual_shift_mm": [
+            -1.6928955353375272,
+            4.954293886853263,
+            -0.07724352370860288
+          ],
+          "actual_distance_mm": 5.236113995400813,
+          "baseline_face_unit_normal": [
+            -0.997732419708902,
+            -0.010841187910626063,
+            -0.06642655573267345
+          ],
+          "normal_shift_mm": [
+            -1.636757434922836,
+            -0.017784723203932644,
+            -0.10897126005336251
+          ],
+          "signed_normal_component_mm": 1.6404773490274833,
+          "tangential_shift_mm": [
+            -0.05613810041469125,
+            4.972078610057196,
+            0.03172773634475963
+          ],
+          "tangential_distance_mm": 4.972496741090941,
+          "baseline_raw_lps_mm": [
+            -191.17091369628906,
+            -20.215,
+            -270.0020746364763
+          ],
+          "baseline_source_projected_lps_mm": [
+            -191.25607756368805,
+            -20.21592537585371,
+            -270.0077446360398
+          ]
+        },
+        {
+          "id": "side140_M",
+          "baseline_fem_lps_mm": [
+            -199.0810546875,
+            -20.215,
+            -239.9079988295034
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -199.0810546875,
+            -15.215,
+            -239.9079988295034
+          ],
+          "new_projected_lps_mm": [
+            -199.71863329820354,
+            -15.317604017461079,
+            -240.01595871876228
+          ],
+          "projection_distance_mm": 0.6547437719555635,
+          "projected_boundary_face_id": 512187,
+          "actual_shift_mm": [
+            -0.6375786107035424,
+            4.897395982538921,
+            -0.1079598892588649
+          ],
+          "actual_distance_mm": 4.939903767514485,
+          "baseline_face_unit_normal": [
+            -1,
+            0,
+            0
+          ],
+          "normal_shift_mm": [
+            -0.6375786107035424,
+            0,
+            0
+          ],
+          "signed_normal_component_mm": 0.6375786107035424,
+          "tangential_shift_mm": [
+            0,
+            4.897395982538921,
+            -0.1079598892588649
+          ],
+          "tangential_distance_mm": 4.898585790560082,
+          "baseline_raw_lps_mm": [
+            -199.0810546875,
+            -20.215,
+            -239.9079988295034
+          ],
+          "baseline_source_projected_lps_mm": [
+            -199.0810546875,
+            -20.215,
+            -239.9079988295034
+          ]
+        },
+        {
+          "id": "side140_N",
+          "baseline_fem_lps_mm": [
+            -207.95425556770132,
+            -20.224578230081015,
+            -175.09231662104514
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -207.95425556770132,
+            -15.224578230081015,
+            -175.09231662104514
+          ],
+          "new_projected_lps_mm": [
+            -209.74623002017853,
+            -15.430974993307688,
+            -175.3046017638747
+          ],
+          "projection_distance_mm": 1.8162700911669483,
+          "projected_boundary_face_id": 510603,
+          "actual_shift_mm": [
+            -1.7919744524772057,
+            4.793603236773327,
+            -0.21228514282955757
+          ],
+          "actual_distance_mm": 5.121998575927258,
+          "baseline_face_unit_normal": [
+            -0.9935757524560883,
+            -0.1131076820967064,
+            -0.003725101613150077
+          ],
+          "normal_shift_mm": [
+            -1.2310997708651183,
+            -0.1401471817001633,
+            -0.004615623651303852
+          ],
+          "signed_normal_component_mm": 1.2390597977274285,
+          "tangential_shift_mm": [
+            -0.5608746816120873,
+            4.93375041847349,
+            -0.20766951917825371
+          ],
+          "tangential_distance_mm": 4.969869236655682,
+          "baseline_raw_lps_mm": [
+            -207.8701171875,
+            -20.215,
+            -175.09200117049693
+          ],
+          "baseline_source_projected_lps_mm": [
+            -207.95425556770132,
+            -20.224578230081015,
+            -175.09231662104517
+          ]
+        },
+        {
+          "id": "side140_B",
+          "baseline_fem_lps_mm": [
+            -212.37271100126446,
+            -20.23436360257531,
+            -142.68463508630035
+          ],
+          "requested_LPS_shift_mm": [
+            0,
+            5,
+            0
+          ],
+          "raw_scenario_lps_mm": [
+            -212.37271100126446,
+            -15.23436360257531,
+            -142.68463508630035
+          ],
+          "new_projected_lps_mm": [
+            -214.14187482280394,
+            -15.804019971525618,
+            -142.87804033669403
+          ],
+          "projection_distance_mm": 1.868650474810542,
+          "projected_boundary_face_id": 511097,
+          "actual_shift_mm": [
+            -1.769163821539479,
+            4.430343631049693,
+            -0.19340525039368117
+          ],
+          "actual_distance_mm": 4.774441423612462,
+          "baseline_face_unit_normal": [
+            -0.9843058854556839,
+            -0.17637660365013277,
+            -0.005763466157293555
+          ],
+          "normal_shift_mm": [
+            -0.9460204062634605,
+            -0.1695162740627342,
+            -0.005539290860873385
+          ],
+          "signed_normal_component_mm": 0.9611040838443233,
+          "tangential_shift_mm": [
+            -0.8231434152760184,
+            4.599859905112427,
+            -0.1878659595328078
+          ],
+          "tangential_distance_mm": 4.6767050203668346,
+          "baseline_raw_lps_mm": [
+            -212.2646484375,
+            -20.215,
+            -142.6840023409939
+          ],
+          "baseline_source_projected_lps_mm": [
+            -212.37271100126446,
+            -20.23436360257531,
+            -142.68463508630035
+          ]
+        }
+      ],
+      "baseline_distance_matrix_mm": [
+        [
+          0,
+          31.10024060136198,
+          96.37306521427668,
+          129.062336772275
+        ],
+        [
+          31.10024060136198,
+          0,
+          65.42022963694602,
+          98.12772778402397
+        ],
+        [
+          96.37306521427668,
+          65.42022963694602,
+          0,
+          32.707501687370396
+        ],
+        [
+          129.062336772275,
+          98.12772778402397,
+          32.707501687370396,
+          0
+        ]
+      ],
+      "new_distance_matrix_mm": [
+        [
+          0,
+          30.821712536119165,
+          96.25745769886501,
+          128.9613928398611
+        ],
+        [
+          30.821712536119165,
+          0,
+          65.48377866265511,
+          98.20408181006876
+        ],
+        [
+          96.25745769886501,
+          65.48377866265511,
+          0,
+          32.72526152343695
+        ],
+        [
+          128.9613928398611,
+          98.20408181006876,
+          32.72526152343695,
+          0
+        ]
+      ],
+      "distance_matrix_change_mm": [
+        [
+          0,
+          -0.2785280652428135,
+          -0.1156075154116678,
+          -0.10094393241388389
+        ],
+        [
+          -0.2785280652428135,
+          0,
+          0.0635490257090936,
+          0.07635402604478259
+        ],
+        [
+          -0.1156075154116678,
+          0.0635490257090936,
+          0,
+          0.017759836066552737
+        ],
+        [
+          -0.10094393241388389,
+          0.07635402604478259,
+          0.017759836066552737,
+          0
+        ]
+      ]
+    },
+    "cem_sha256": "",
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/placement_prepared/contact_plan.local.json",
+    "source_sha256": "4d68540025d93e9686615473ba451ae3bd892ff0031739b08fcda8c1210e2d66"
+  }
+]

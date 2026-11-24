@@ -1,0 +1,405 @@
+{
+  "immutable_audit_sha256": "c8f9ad78fadbb656b00b4bf9bd05f3b0914d692b83e895e4494db06f6bbc4407",
+  "input_sha256": "5c519a25fd8dfacba496253cebf572e2d12549e325f01aa73201c86ae4a64d6e",
+  "check_count": 99,
+  "failed_count": 0,
+  "checks": [
+    {
+      "name": "final immutable SHA",
+      "passed": true
+    },
+    {
+      "name": "final author input SHA",
+      "passed": true
+    },
+    {
+      "name": "parent unchanged",
+      "passed": true
+    },
+    {
+      "name": "source QC reflected",
+      "passed": true
+    },
+    {
+      "name": "У1 absolute base unchanged",
+      "passed": true
+    },
+    {
+      "name": "У1 Jacobians unchanged",
+      "passed": true
+    },
+    {
+      "name": "У1 absolute rho unchanged",
+      "passed": true
+    },
+    {
+      "name": "У1 no invented direct SV",
+      "passed": true
+    },
+    {
+      "name": "У1 no mechanical claim",
+      "passed": true
+    },
+    {
+      "name": "У1 timing RR_s",
+      "passed": true
+    },
+    {
+      "name": "У1 timing Ts_s",
+      "passed": true
+    },
+    {
+      "name": "У1 timing TPR_s",
+      "passed": true
+    },
+    {
+      "name": "У1 input lateral 0",
+      "passed": true
+    },
+    {
+      "name": "У1 input TT 0",
+      "passed": true
+    },
+    {
+      "name": "У1 lateral identity 0",
+      "passed": true
+    },
+    {
+      "name": "У1 TT identity 0",
+      "passed": true
+    },
+    {
+      "name": "У1 input lateral 1",
+      "passed": true
+    },
+    {
+      "name": "У1 input TT 1",
+      "passed": true
+    },
+    {
+      "name": "У1 lateral identity 1",
+      "passed": true
+    },
+    {
+      "name": "У1 TT identity 1",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV QRS_onset_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV QRS_onset_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV QRS_onset_to_T_end V_start_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV QRS_onset_to_T_end V_end_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV QRS_onset_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV R_peak_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV R_peak_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV R_peak_to_T_end V_start_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV R_peak_to_T_end V_end_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 CSV R_peak_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У1 no extrapolation QRS_onset",
+      "passed": true
+    },
+    {
+      "name": "У1 interpolated level",
+      "passed": true
+    },
+    {
+      "name": "У1 interpolated volume",
+      "passed": true
+    },
+    {
+      "name": "У1 exact root not falsely claimed",
+      "passed": true
+    },
+    {
+      "name": "У1 no extrapolation T_end",
+      "passed": true
+    },
+    {
+      "name": "У1 range QRS_onset_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 range QRS_onset_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 range QRS_onset_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У1 range R_peak_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 range R_peak_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У1 range R_peak_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У2 absolute base unchanged",
+      "passed": true
+    },
+    {
+      "name": "У2 Jacobians unchanged",
+      "passed": true
+    },
+    {
+      "name": "У2 absolute rho unchanged",
+      "passed": true
+    },
+    {
+      "name": "У2 no invented direct SV",
+      "passed": true
+    },
+    {
+      "name": "У2 no mechanical claim",
+      "passed": true
+    },
+    {
+      "name": "У2 timing RR_s",
+      "passed": true
+    },
+    {
+      "name": "У2 timing Ts_s",
+      "passed": true
+    },
+    {
+      "name": "У2 timing TPR_s",
+      "passed": true
+    },
+    {
+      "name": "У2 input lateral 0",
+      "passed": true
+    },
+    {
+      "name": "У2 input TT 0",
+      "passed": true
+    },
+    {
+      "name": "У2 lateral identity 0",
+      "passed": true
+    },
+    {
+      "name": "У2 TT identity 0",
+      "passed": true
+    },
+    {
+      "name": "У2 input lateral 1",
+      "passed": true
+    },
+    {
+      "name": "У2 input TT 1",
+      "passed": true
+    },
+    {
+      "name": "У2 lateral identity 1",
+      "passed": true
+    },
+    {
+      "name": "У2 TT identity 1",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV QRS_onset_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV QRS_onset_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV QRS_onset_to_T_end V_start_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV QRS_onset_to_T_end V_end_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV QRS_onset_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV R_peak_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV R_peak_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV R_peak_to_T_end V_start_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV R_peak_to_T_end V_end_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 CSV R_peak_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У2 no extrapolation QRS_onset",
+      "passed": true
+    },
+    {
+      "name": "У2 no extrapolation T_end",
+      "passed": true
+    },
+    {
+      "name": "У2 range QRS_onset_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 range QRS_onset_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 range QRS_onset_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У2 range R_peak_to_T_end A0_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 range R_peak_to_T_end A1_ml",
+      "passed": true
+    },
+    {
+      "name": "У2 range R_peak_to_T_end k",
+      "passed": true
+    },
+    {
+      "name": "У2 nonphysical rejection retained",
+      "passed": true
+    },
+    {
+      "name": "22 node sources",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_1.0.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_0.2.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_0.8.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_0.8.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_0.4.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_1.0.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_0.95.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_0.95.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\continuation\\40d7724f33\\direct\\sphere_v100p04594329609864_q4096.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_zero_limit.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_0.4.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_1.4.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_0.6.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_1.2.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_1.6.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_1.05.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У2\\direct\\volume_0.2.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_1.05.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\continuation\\40d7724f33\\direct\\sphere_v060p87991539222977_q4096.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_zero_limit.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_0.6.json",
+      "passed": true
+    },
+    {
+      "name": "direct source D:\\Аспа\\Kalmykov_PhD\\Colab Notebooks\\Отчёт_ГПХ_РНЦХ\\calculation_20261109_ecg_boundaries_fem\\exploratory\\runs\\3989b7ee17beb5a0\\У1\\direct\\volume_1.2.json",
+      "passed": true
+    }
+  ],
+  "scope": "packaging_and_identity_checks_not_physiological_validation"
+}

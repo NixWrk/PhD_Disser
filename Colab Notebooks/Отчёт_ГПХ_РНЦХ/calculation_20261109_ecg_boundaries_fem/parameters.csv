@@ -1,0 +1,113 @@
+﻿participant,category,parameter,value,unit,source,role
+У1,physical_and_geometry,frequency_hz,100000,Гц,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,fs_hz,1000,Гц,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,window_s,"[21.0, 32.0]",с,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,window_samples,"[21000, 32000]",отсчёт,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,n_cycles,11,цикл,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,breathing_status,pending_manual_review,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,phase_origin,dominant_R_peak_confirmed_within_one_sample_algorithmic_visual_QC,1,new ECG endpoints,fixed_in_current_calculation
+У1,physical_and_geometry,rho0_ohm_m,"[2.17034482193277, 99.99999994595154, 48.09767352557847, 1.35, 23.040605218284004]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,rho_order,"[""soft_background"", ""lung"", ""bone"", ""heart"", ""fat""]",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,search_lower_ohm_m,"[0.1, 0.1]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,search_upper_ohm_m,"[100, 100]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,pulse_dlogrho_unconstrained,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,fixed_delta_rho_assumption,"[""bone"", ""heart"", ""fat""]",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,V0_ml,578.4381811523438,мл,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,R0_mm,51.687966613929035,мм,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,center_LPS_mm,"[18.84591379413925, -20.196572780507665, -154.98637063232252]",См/м,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,center_fixed,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,CT_anchor_mechanical_phase_unknown,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,h_scalar_FEM_input,,мм; не применяется как скалярный вход,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,nominal_contact_diameter_mm,5,мм,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,z_contact_ohm_m2,0.01,Ом·м²,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,own_drive,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,TT_readout,"T(2,1)",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,lateral_readout,"T(4,3)",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,FEM_unit_current_A,1,А,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,sigma0_S_m,"[0.4607562770184436, 0.010000000005404845, 0.02079102639898367, 0.7407407407407407, 0.04340163769684506]",См/м,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,n_lateral_records,2,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,initial_rho_ohm_m,"[2.5, 7]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,sequential_records_not_physically_synchronous,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,historical_QC_promoted,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,technical_bound_not_individual_measurement,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,shared_export_rows_within_record,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,hardware_channel_delay_measured,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,materials_replaced_without_mechanical_displacement,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,phase_zero_is_not_measured_CT_phase,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,literature_bounds_are_not_hard_constraints_in_main,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,volume_parameter_definition,nominal analytic sphere volume; not weighted FEM material volume,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,V0_integrated_FEM_ml,578.4314894493723,мл,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,pulse_bound_applied,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,pulse_log_linearization_max_abs_by_material,"[0.0004824929794234589, 0.1675900384472803]",1,new ECG endpoints,fixed_in_current_calculation
+У1,physical_and_geometry,input_sha256,5c519a25fd8dfacba496253cebf572e2d12549e325f01aa73201c86ae4a64d6e,1,new ECG endpoints,fixed_in_current_calculation
+У1,physical_and_geometry,endpoint_names,"[""QRS_onset"", ""T_end""]",1,new ECG endpoints,fixed_in_current_calculation
+У1,physical_and_geometry,deltaZb_ohm,"[[-0.0020178463353755505, 0.02083933981648703], [-0.10543040572714335, -0.05745421063369865]]",Ом,new ECG endpoints,fixed_in_current_calculation
+У1,physical_and_geometry,deltaZT_ohm,"[-0.0023599193677587976, -0.14005793278977052]",Ом,new ECG endpoints,fixed_in_current_calculation
+У1,physical_and_geometry,baseline_reestimated,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,physical_and_geometry,endpoint_alignment,own_ECG_landmarks_in_sequential_records,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У1,QRS_onset_to_T_end,RR_s,0.932,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,QRS_onset_to_T_end,Ts_s,0.3381207432054996,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,QRS_onset_to_T_end,TPR_s,0.143,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,QRS_onset_to_T_end,k,0.42854340076742664,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,QRS_onset_to_T_end,multiplier,1.7499141690601365,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,R_peak_to_T_end,RR_s,0.932,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,R_peak_to_T_end,Ts_s,0.3201207432054996,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,R_peak_to_T_end,TPR_s,0.143,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,R_peak_to_T_end,k,0.40572971255449886,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У1,R_peak_to_T_end,multiplier,1.682735989205429,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,physical_and_geometry,frequency_hz,100000,Гц,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,fs_hz,1000,Гц,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,window_s,"[29.0, 44.0]",с,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,window_samples,"[29000, 44000]",отсчёт,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,n_cycles,15,цикл,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,breathing_status,pending_manual_review,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,phase_origin,dominant_R_peak_confirmed_within_one_sample_algorithmic_visual_QC,1,new ECG endpoints,fixed_in_current_calculation
+У2,physical_and_geometry,rho0_ohm_m,"[1.2532046992022217, 99.99999504756286, 48.09767352557847, 1.35, 23.040605218284004]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,rho_order,"[""soft_background"", ""lung"", ""bone"", ""heart"", ""fat""]",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,search_lower_ohm_m,"[0.1, 0.1]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,search_upper_ohm_m,"[100, 100]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,pulse_dlogrho_unconstrained,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,fixed_delta_rho_assumption,"[""bone"", ""heart"", ""fat""]",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,V0_ml,650.4593658072887,мл,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,R0_mm,53.7498414299817,мм,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,center_LPS_mm,"[32.27820962848108, -33.24214493997036, -205.5096038513381]",См/м,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,center_fixed,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,CT_anchor_mechanical_phase_unknown,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,h_scalar_FEM_input,,мм; не применяется как скалярный вход,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,nominal_contact_diameter_mm,5,мм,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,z_contact_ohm_m2,0.01,Ом·м²,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,own_drive,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,TT_readout,"T(2,1)",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,lateral_readout,"T(4,3)",1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,FEM_unit_current_A,1,А,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,sigma0_S_m,"[0.7979542373537145, 0.010000000495243739, 0.02079102639898367, 0.7407407407407407, 0.04340163769684506]",См/м,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,n_lateral_records,2,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,initial_rho_ohm_m,"[2.5, 7]",Ом·м,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,sequential_records_not_physically_synchronous,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,historical_QC_promoted,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,technical_bound_not_individual_measurement,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,shared_export_rows_within_record,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,hardware_channel_delay_measured,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,materials_replaced_without_mechanical_displacement,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,phase_zero_is_not_measured_CT_phase,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,literature_bounds_are_not_hard_constraints_in_main,True,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,volume_parameter_definition,nominal analytic sphere volume; not weighted FEM material volume,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,V0_integrated_FEM_ml,650.4577102747751,мл,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,pulse_bound_applied,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,pulse_log_linearization_max_abs_by_material,"[0.0003010307892224527, 0.45253544430125836]",1,new ECG endpoints,fixed_in_current_calculation
+У2,physical_and_geometry,input_sha256,5c519a25fd8dfacba496253cebf572e2d12549e325f01aa73201c86ae4a64d6e,1,new ECG endpoints,fixed_in_current_calculation
+У2,physical_and_geometry,endpoint_names,"[""QRS_onset"", ""T_end""]",1,new ECG endpoints,fixed_in_current_calculation
+У2,physical_and_geometry,deltaZb_ohm,"[[-0.0009924211982526021, 0.009712254135235774], [-0.04739329866683301, -0.03386177413700539]]",Ом,new ECG endpoints,fixed_in_current_calculation
+У2,physical_and_geometry,deltaZT_ohm,"[0.0016127577064134271, -0.12536386092639812]",Ом,new ECG endpoints,fixed_in_current_calculation
+У2,physical_and_geometry,baseline_reestimated,False,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,physical_and_geometry,endpoint_alignment,own_ECG_landmarks_in_sequential_records,1,unchanged parent numeric_audit,fixed_in_current_calculation
+У2,QRS_onset_to_T_end,RR_s,0.934,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,QRS_onset_to_T_end,Ts_s,0.33019655743119913,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,QRS_onset_to_T_end,TPR_s,0.107,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,QRS_onset_to_T_end,k,0.3992703233750896,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,QRS_onset_to_T_end,multiplier,1.6646422491033184,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,R_peak_to_T_end,RR_s,0.934,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,R_peak_to_T_end,Ts_s,0.29819655743119916,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,R_peak_to_T_end,TPR_s,0.107,с,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,R_peak_to_T_end,k,0.3605762484053194,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical
+У2,R_peak_to_T_end,multiplier,1.5639081243167243,1,actual ECG endpoint input,measured_electrical_or_derived_not_mechanical

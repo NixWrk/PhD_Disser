@@ -1,0 +1,83 @@
+{
+  "schema": "ct_reference_provenance_v1",
+  "created_utc": "2026-11-09T07:48:44.538246+00:00",
+  "python_version": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+  "inputs": {
+    "dataset": {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/execution_20261026/single_phase/ct_dataset/dataset.json",
+      "sha256": "e10c7c8378a2ec572f5a0d8b6652655f94fe6b1c40f285e5d61ea8b4b4b2c6e6",
+      "bytes": 495556
+    },
+    "qc_json": {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/execution_20261026/single_phase/ct_dataset/qc.json",
+      "sha256": "a59d4a25009ccee14f12d942ac6ede705ef2fa70f91fefdca046f05bbed131b1",
+      "bytes": 13364
+    },
+    "qc_readme": {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/execution_20261026/single_phase/ct_dataset/QC.md",
+      "sha256": "1610b9c1f61de0a6c888dbfed4c345930819630321d529c42cb3fa67a8155fd6",
+      "bytes": 8027
+    },
+    "timing_results": {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/execution_20261026/single_phase/ct_timing/results.json",
+      "sha256": "8d461e0c8be8b684b150bc70bad0a10e8bbe055df4dcb6e4ff288dff124d94c3",
+      "bytes": 66790
+    },
+    "timing_readme": {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/execution_20261026/single_phase/ct_timing/README.md",
+      "sha256": "90fc0109dcba225e838ec0aa52992555fd0ecc95181d4ab427646832d814c80f",
+      "bytes": 4286
+    },
+    "timing_verification": {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/execution_20261026/single_phase/timing_verification.json",
+      "sha256": "9bec7edce7752adf5ff4c3a136a0d48c2de586cceeaa1449f272b161cb2eebe1",
+      "bytes": 6681
+    },
+    "ct_evidence": {
+      "path_from_repository_root": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/execution_20261026/ct/evidence.md",
+      "sha256": "4218b66d100e7d9f5dda8dea82a4d08d87a57d8736abda47eaf5fa3cd0201a2e",
+      "bytes": 22676
+    },
+    "gating_metadata": {
+      "path_from_repository_root": "Colab Notebooks/cardiac_4d_segmentation/heart_rr_analysis/cardiac_dicom_metadata_by_subject.csv",
+      "sha256": "62cc4aa97e4b2b584fa06f4a5272973c40388f8e3f71158f4ac8ae80b74142bb",
+      "bytes": 2260
+    }
+  },
+  "analysis_code": {
+    "path": "analyze_ct_reference.py",
+    "sha256": "f91b3799ec593a4ac71410e31ef9e5b22ad06039027a195565ca5c06aa4a1e2f"
+  },
+  "outputs": {
+    "phase_table.csv": {
+      "sha256": "c4bb97919527b9721d4a5b29c117d1c2dfaae50c4332733c49d7045fb08c1f3d",
+      "bytes": 28250
+    },
+    "rr_coverage.csv": {
+      "sha256": "9e63b071fc03b4ed71bdfb9143946913c374d0d8c341f18adb64e6a4a5cbbfa0",
+      "bytes": 611
+    },
+    "adjacent_intervals.csv": {
+      "sha256": "c5b6dfb278e3c7686ec6ef5691dd4a88f86da5943399d209ea11df1d09ce9757",
+      "bytes": 27493
+    },
+    "maximal_joint_decrease.csv": {
+      "sha256": "c18680e83d24be1686e8d8ef41b9953b84aeee2919f5e2f5a921122df91be5e3",
+      "bytes": 5770
+    },
+    "scenario_references.csv": {
+      "sha256": "2a870c51cdeca6abbd4e38e3398e79b891b7c7d960c9207c8f398221bc3d48f7",
+      "bytes": 14212
+    },
+    "ct_reference.json": {
+      "sha256": "2effcefc513fd86cbaf75a2cff003363df1f90ce720d540988e029539648d324",
+      "bytes": 320904
+    }
+  },
+  "write_scope": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_scorpion_sv/ct_reference",
+  "primary_arrays_read": false,
+  "primary_array_hashes_rechecked": false,
+  "FEM_executed": false,
+  "electric_model_fitted": false,
+  "source_bytes_unchanged_during_run": true
+}

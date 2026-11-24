@@ -1,0 +1,2761 @@
+{
+  "schema": "two_lateral_parameter_passport_v1",
+  "parameters": [
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Мягкотканный фон",
+      "unit": "Ом·м",
+      "value": 2.17034482193277,
+      "source_status": "Оценено по двум абсолютным измерениям; условное",
+      "range_or_nodes": "0,1–100",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "σ: Мягкотканный фон",
+      "unit": "См/м",
+      "value": 0.4607562770184436,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Лёгкие",
+      "unit": "Ом·м",
+      "value": 99.99999994595154,
+      "source_status": "Оценено по двум абсолютным измерениям; условное",
+      "range_or_nodes": "0,1–100",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "σ: Лёгкие",
+      "unit": "См/м",
+      "value": 0.010000000005404845,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Кость",
+      "unit": "Ом·м",
+      "value": 48.09767352557847,
+      "source_status": "Фиксированный сценарий",
+      "range_or_nodes": "Не изменяется в цикле",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "σ: Кость",
+      "unit": "См/м",
+      "value": 0.02079102639898367,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Сердце",
+      "unit": "Ом·м",
+      "value": 1.35,
+      "source_status": "Фиксированный сценарий",
+      "range_or_nodes": "Не изменяется в цикле",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "σ: Сердце",
+      "unit": "См/м",
+      "value": 0.7407407407407407,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Жир",
+      "unit": "Ом·м",
+      "value": 23.040605218284004,
+      "source_status": "Фиксированный сценарий",
+      "range_or_nodes": "Не изменяется в цикле",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Электрические свойства",
+      "parameter": "σ: Жир",
+      "unit": "См/м",
+      "value": 0.04340163769684506,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "V₀",
+      "unit": "мл",
+      "value": 578.4381811523438,
+      "source_status": "Статическая маска; механическая фаза неизвестна",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "R₀",
+      "unit": "мм",
+      "value": 51.687966613929035,
+      "source_status": "Равновеликая сфера",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Центр LPS",
+      "unit": "мм",
+      "value": "[18.84591379413925, -20.196572780507665, -154.98637063232252]",
+      "source_status": "По статической маске; фиксирован",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "h",
+      "unit": "—",
+      "value": "Не применяется как скалярный вход FEM",
+      "source_status": "КТ-распределение тканей",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Частота зондирования",
+      "unit": "Гц",
+      "value": 100000,
+      "source_status": "Параметр серии",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Рабочая частота дискретизации",
+      "unit": "Гц",
+      "value": 1000,
+      "source_status": "Рабочая трактовка; единицы протокола независимо не подтверждены",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Диаметр контакта",
+      "unit": "мм",
+      "value": 5,
+      "source_status": "Номинальный сценарий",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Контактный импеданс",
+      "unit": "Ом·м²",
+      "value": 0.01,
+      "source_status": "Фиксированное допущение",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Ток в FEM",
+      "unit": "А",
+      "value": 1,
+      "source_status": "Нормировка передаточного импеданса",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Число тетраэдров",
+      "unit": "шт.",
+      "value": 2266380,
+      "source_status": "Сохранённая индивидуальная сетка",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Правило интегрирования",
+      "unit": "точек",
+      "value": 4096,
+      "source_status": "Вложенное семплирование",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "RR",
+      "unit": "с",
+      "value": 0.932,
+      "source_status": "Медиана кандидатных QRS",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Ts",
+      "unit": "с",
+      "value": 0.27960000000000007,
+      "source_status": "0,30 RR; сценарий",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "PR",
+      "unit": "с",
+      "value": 0.16,
+      "source_status": "Сценарий",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "k",
+      "unit": "1",
+      "value": 0.3621761658031089,
+      "source_status": "Временная гипотеза",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Фильтр импеданса",
+      "unit": "—",
+      "value": "Баттерворт, порядок 4; вперёд и назад",
+      "source_status": "0,7–12 Гц",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Фазовая сетка",
+      "unit": "узлов",
+      "value": 200,
+      "source_status": "Шаг 0,005 RR; собственная медиана цикла вычитается перед медианным ансамблем",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "Итерации",
+      "unit": "не более",
+      "value": 30,
+      "source_status": "Явно задано",
+      "range_or_nodes": "0–30",
+      "role": "Ограничение локального решения",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "Вычисления целевой функции",
+      "unit": "не более",
+      "value": 40,
+      "source_status": "Явно задано",
+      "range_or_nodes": "0–40",
+      "role": "Ограничение локального решения",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "FunctionTolerance",
+      "unit": "1",
+      "value": 1e-07,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирован",
+      "role": "Численный критерий остановки",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "StepTolerance",
+      "unit": "1",
+      "value": 1e-06,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирован",
+      "role": "Численный критерий остановки",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "OptimalityTolerance",
+      "unit": "1",
+      "value": 1e-05,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирован",
+      "role": "Численный критерий остановки",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "Смещение центра",
+      "unit": "мм",
+      "value": "[0, 0, 0]",
+      "source_status": "Явно задано",
+      "range_or_nodes": "Только нуль",
+      "role": "Движение сердца в этом сценарии не оценивается",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "Ориентация боковых электродов",
+      "unit": "—",
+      "value": "Вдоль z LPS",
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирована",
+      "role": "Продольное расположение по описанию серии",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "Ток экспериментального источника",
+      "unit": "мА",
+      "value": 7,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Номинальный; амплитудная конвенция не установлена",
+      "role": "Контекст регистрации",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У1",
+      "category": "Численные параметры и допущения",
+      "parameter": "Нормировка отбора пары",
+      "unit": "—",
+      "value": "Строки: 1/Zбок; столбцы: 1/норма₂",
+      "source_status": "Явно задано",
+      "range_or_nodes": "Точные коэффициенты в sensitivity.normalization",
+      "role": "Сравнение направлений, без модели экспериментального шума",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "evidence_sha256": "9ed0a9975f0f8a88bed3579fb476ae9cb8821ba9a4077481405b754e679c1b88",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Мягкотканный фон",
+      "unit": "Ом·м",
+      "value": 1.2532046992022217,
+      "source_status": "Оценено по двум абсолютным измерениям; условное",
+      "range_or_nodes": "0,1–100",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "σ: Мягкотканный фон",
+      "unit": "См/м",
+      "value": 0.7979542373537145,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Лёгкие",
+      "unit": "Ом·м",
+      "value": 99.99999504756286,
+      "source_status": "Оценено по двум абсолютным измерениям; условное",
+      "range_or_nodes": "0,1–100",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "σ: Лёгкие",
+      "unit": "См/м",
+      "value": 0.010000000495243739,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Кость",
+      "unit": "Ом·м",
+      "value": 48.09767352557847,
+      "source_status": "Фиксированный сценарий",
+      "range_or_nodes": "Не изменяется в цикле",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "σ: Кость",
+      "unit": "См/м",
+      "value": 0.02079102639898367,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Сердце",
+      "unit": "Ом·м",
+      "value": 1.35,
+      "source_status": "Фиксированный сценарий",
+      "range_or_nodes": "Не изменяется в цикле",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "σ: Сердце",
+      "unit": "См/м",
+      "value": 0.7407407407407407,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "ρ: Жир",
+      "unit": "Ом·м",
+      "value": 23.040605218284004,
+      "source_status": "Фиксированный сценарий",
+      "range_or_nodes": "Не изменяется в цикле",
+      "role": "Базовая проводимость FEM",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Электрические свойства",
+      "parameter": "σ: Жир",
+      "unit": "См/м",
+      "value": 0.04340163769684506,
+      "source_status": "Вычислено как 1/ρ",
+      "range_or_nodes": "Соответствует ρ",
+      "role": "Электрическая прямая задача",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "V₀",
+      "unit": "мл",
+      "value": 650.4593658072887,
+      "source_status": "Статическая маска; механическая фаза неизвестна",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "R₀",
+      "unit": "мм",
+      "value": 53.7498414299817,
+      "source_status": "Равновеликая сфера",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Центр LPS",
+      "unit": "мм",
+      "value": "[32.27820962848108, -33.24214493997036, -205.5096038513381]",
+      "source_status": "По статической маске; фиксирован",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "h",
+      "unit": "—",
+      "value": "Не применяется как скалярный вход FEM",
+      "source_status": "КТ-распределение тканей",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Частота зондирования",
+      "unit": "Гц",
+      "value": 100000,
+      "source_status": "Параметр серии",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Рабочая частота дискретизации",
+      "unit": "Гц",
+      "value": 1000,
+      "source_status": "Рабочая трактовка; единицы протокола независимо не подтверждены",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Диаметр контакта",
+      "unit": "мм",
+      "value": 5,
+      "source_status": "Номинальный сценарий",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Контактный импеданс",
+      "unit": "Ом·м²",
+      "value": 0.01,
+      "source_status": "Фиксированное допущение",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Ток в FEM",
+      "unit": "А",
+      "value": 1,
+      "source_status": "Нормировка передаточного импеданса",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Число тетраэдров",
+      "unit": "шт.",
+      "value": 2937524,
+      "source_status": "Сохранённая индивидуальная сетка",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Правило интегрирования",
+      "unit": "точек",
+      "value": 4096,
+      "source_status": "Вложенное семплирование",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "RR",
+      "unit": "с",
+      "value": 0.934,
+      "source_status": "Медиана кандидатных QRS",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Ts",
+      "unit": "с",
+      "value": 0.28020000000000006,
+      "source_status": "0,30 RR; сценарий",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "PR",
+      "unit": "с",
+      "value": 0.16,
+      "source_status": "Сценарий",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "k",
+      "unit": "1",
+      "value": 0.36201550387596904,
+      "source_status": "Временная гипотеза",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Фильтр импеданса",
+      "unit": "—",
+      "value": "Баттерворт, порядок 4; вперёд и назад",
+      "source_status": "0,7–12 Гц",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Геометрия, регистрация и время",
+      "parameter": "Фазовая сетка",
+      "unit": "узлов",
+      "value": 200,
+      "source_status": "Шаг 0,005 RR; собственная медиана цикла вычитается перед медианным ансамблем",
+      "range_or_nodes": "",
+      "role": "Расчёт и интерпретация",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "Итерации",
+      "unit": "не более",
+      "value": 30,
+      "source_status": "Явно задано",
+      "range_or_nodes": "0–30",
+      "role": "Ограничение локального решения",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "Вычисления целевой функции",
+      "unit": "не более",
+      "value": 40,
+      "source_status": "Явно задано",
+      "range_or_nodes": "0–40",
+      "role": "Ограничение локального решения",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "FunctionTolerance",
+      "unit": "1",
+      "value": 1e-07,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирован",
+      "role": "Численный критерий остановки",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "StepTolerance",
+      "unit": "1",
+      "value": 1e-06,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирован",
+      "role": "Численный критерий остановки",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "OptimalityTolerance",
+      "unit": "1",
+      "value": 1e-05,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирован",
+      "role": "Численный критерий остановки",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "Смещение центра",
+      "unit": "мм",
+      "value": "[0, 0, 0]",
+      "source_status": "Явно задано",
+      "range_or_nodes": "Только нуль",
+      "role": "Движение сердца в этом сценарии не оценивается",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "Ориентация боковых электродов",
+      "unit": "—",
+      "value": "Вдоль z LPS",
+      "source_status": "Явно задано",
+      "range_or_nodes": "Фиксирована",
+      "role": "Продольное расположение по описанию серии",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "Ток экспериментального источника",
+      "unit": "мА",
+      "value": 7,
+      "source_status": "Явно задано",
+      "range_or_nodes": "Номинальный; амплитудная конвенция не установлена",
+      "role": "Контекст регистрации",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    },
+    {
+      "participant": "У2",
+      "category": "Численные параметры и допущения",
+      "parameter": "Нормировка отбора пары",
+      "unit": "—",
+      "value": "Строки: 1/Zбок; столбцы: 1/норма₂",
+      "source_status": "Явно задано",
+      "range_or_nodes": "Точные коэффициенты в sensitivity.normalization",
+      "role": "Сравнение направлений, без модели экспериментального шума",
+      "evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "evidence_sha256": "32e0d59b9500576e06cfc56948d94ee9984c1c459d30eae08c71d0a8ab23dcca",
+      "geometry_evidence_source": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "geometry_evidence_sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+    }
+  ],
+  "contact_geometry": [
+    {
+      "participant": "У1",
+      "contacts": [
+        {
+          "record_number": "006",
+          "contact_id": "arm0_I_top",
+          "group_id": "TT_I0",
+          "floating": false,
+          "center_LPS_mm": [
+            -325.5003247296911,
+            32.41063715263102,
+            32.998869310613
+          ],
+          "centroid_LPS_mm": [
+            -325.4722601261592,
+            32.43627623510619,
+            32.964942173472544
+          ],
+          "surface_normal_LPS": [
+            0.006275275892094765,
+            0.008284597090541943,
+            0.9999459917233159
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.846696780880805,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "arm0_I_bottom",
+          "group_id": "TT_I0",
+          "floating": false,
+          "center_LPS_mm": [
+            -325.4999888311822,
+            32.41138596480776,
+            -84.7423074479751
+          ],
+          "centroid_LPS_mm": [
+            -325.5769566302491,
+            32.2658780727387,
+            -84.72915817956896
+          ],
+          "surface_normal_LPS": [
+            0.000535263003504802,
+            -0.002905114022773995,
+            -0.9999956368934976
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.336934359184394,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "arm0_U_top",
+          "group_id": "TT_U0",
+          "floating": false,
+          "center_LPS_mm": [
+            -225.50015914027236,
+            32.41152925571648,
+            32.99309814681436
+          ],
+          "centroid_LPS_mm": [
+            -225.4682849029751,
+            32.391961685983645,
+            32.982130632568435
+          ],
+          "surface_normal_LPS": [
+            0.003399639986100648,
+            -0.0051440965849585745,
+            0.9999809901784581
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.988116998233743,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "arm0_U_bottom",
+          "group_id": "TT_U0",
+          "floating": false,
+          "center_LPS_mm": [
+            -225.4999644671226,
+            32.411426518357494,
+            -84.74230345525241
+          ],
+          "centroid_LPS_mm": [
+            -225.47452572562082,
+            32.46951301451824,
+            -84.72576180121801
+          ],
+          "surface_normal_LPS": [
+            -0.0025300207648158496,
+            0.0010104417847717434,
+            -0.9999962889942787
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.056810799673293,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "arm1_I_top",
+          "group_id": "TT_I1",
+          "floating": false,
+          "center_LPS_mm": [
+            306.5005516054718,
+            40.91778442650532,
+            33.073567339778315
+          ],
+          "centroid_LPS_mm": [
+            306.54042161975616,
+            40.746921304713396,
+            33.06741583477247
+          ],
+          "surface_normal_LPS": [
+            -0.005791066953841358,
+            -0.003991046964260692,
+            0.9999752672379778
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.156587305363995,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "arm1_I_bottom",
+          "group_id": "TT_I1",
+          "floating": false,
+          "center_LPS_mm": [
+            306.4999711146818,
+            40.917571680391646,
+            -84.64046887457093
+          ],
+          "centroid_LPS_mm": [
+            306.55086579957276,
+            40.84408058279613,
+            -84.6225664459642
+          ],
+          "surface_normal_LPS": [
+            -0.0004188864080527921,
+            -0.005534799181953265,
+            -0.9999845951474415
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.949366235666083,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "arm1_U_top",
+          "group_id": "TT_U1",
+          "floating": false,
+          "center_LPS_mm": [
+            206.499655499974,
+            40.916834374663765,
+            33.101276902345646
+          ],
+          "centroid_LPS_mm": [
+            206.4299787058796,
+            40.863629751169974,
+            33.08100512869443
+          ],
+          "surface_normal_LPS": [
+            -0.0019999325591762065,
+            0.005832541269834269,
+            0.99998099068537
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.246411431801288,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "arm1_U_bottom",
+          "group_id": "TT_U1",
+          "floating": false,
+          "center_LPS_mm": [
+            206.50044880407813,
+            40.917747677619495,
+            -84.62000449140244
+          ],
+          "centroid_LPS_mm": [
+            206.4918620592065,
+            40.83086931315822,
+            -84.60161308300181
+          ],
+          "surface_normal_LPS": [
+            -0.0048996549794494875,
+            -0.005861305691816385,
+            -0.999970818812564
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.678214404877007,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "side60_A",
+          "group_id": "A",
+          "floating": false,
+          "center_LPS_mm": [
+            -169.30667847101668,
+            0.34757439228662046,
+            -181.91492097393171
+          ],
+          "centroid_LPS_mm": [
+            -169.01693771102197,
+            0.504374177823412,
+            -181.94102531151924
+          ],
+          "surface_normal_LPS": [
+            -0.8673715231140288,
+            -0.4884287682823945,
+            -0.09541477456344355
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.780970170606967,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "side60_M",
+          "group_id": "M",
+          "floating": false,
+          "center_LPS_mm": [
+            -171.10154668274822,
+            0.2914614259031403,
+            -167.90854832610955
+          ],
+          "centroid_LPS_mm": [
+            -171.2824713794637,
+            0.24523170957504006,
+            -167.95179876864444
+          ],
+          "surface_normal_LPS": [
+            -0.8647168703518923,
+            -0.4659961128451979,
+            -0.18738291528843887
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.703481150773563,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "side60_N",
+          "group_id": "N",
+          "floating": false,
+          "center_LPS_mm": [
+            -175.6742642383044,
+            0.27574025631293075,
+            -140.85038955841952
+          ],
+          "centroid_LPS_mm": [
+            -175.90327607944013,
+            0.301804084600535,
+            -140.88575970876317
+          ],
+          "surface_normal_LPS": [
+            -0.8482637202395773,
+            -0.5141983224608127,
+            -0.12668364576297292
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.01143103923131,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "006",
+          "contact_id": "side60_B",
+          "group_id": "B",
+          "floating": false,
+          "center_LPS_mm": [
+            -178.47611059773962,
+            0.40283949167375277,
+            -127.83136522234271
+          ],
+          "centroid_LPS_mm": [
+            -178.27793639916987,
+            0.5488222481799613,
+            -127.73741664137415
+          ],
+          "surface_normal_LPS": [
+            -0.8242626711311599,
+            -0.5596773088548576,
+            -0.08574589746868355
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.713528373712137,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L60_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm0_I_top",
+          "group_id": "TT_I0",
+          "floating": false,
+          "center_LPS_mm": [
+            -325.5003247296911,
+            32.41063715263102,
+            32.998869310613
+          ],
+          "centroid_LPS_mm": [
+            -325.4722601261592,
+            32.43627623510619,
+            32.964942173472544
+          ],
+          "surface_normal_LPS": [
+            0.006275275892094765,
+            0.008284597090541943,
+            0.9999459917233159
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.846696780880805,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm0_I_bottom",
+          "group_id": "TT_I0",
+          "floating": false,
+          "center_LPS_mm": [
+            -325.4999888311822,
+            32.41138596480776,
+            -84.7423074479751
+          ],
+          "centroid_LPS_mm": [
+            -325.5769566302491,
+            32.2658780727387,
+            -84.72915817956896
+          ],
+          "surface_normal_LPS": [
+            0.000535263003504802,
+            -0.002905114022773995,
+            -0.9999956368934976
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.336934359184394,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm0_U_top",
+          "group_id": "TT_U0",
+          "floating": false,
+          "center_LPS_mm": [
+            -225.50015914027236,
+            32.41152925571648,
+            32.99309814681436
+          ],
+          "centroid_LPS_mm": [
+            -225.4682849029751,
+            32.391961685983645,
+            32.982130632568435
+          ],
+          "surface_normal_LPS": [
+            0.003399639986100648,
+            -0.0051440965849585745,
+            0.9999809901784581
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.988116998233743,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm0_U_bottom",
+          "group_id": "TT_U0",
+          "floating": false,
+          "center_LPS_mm": [
+            -225.4999644671226,
+            32.411426518357494,
+            -84.74230345525241
+          ],
+          "centroid_LPS_mm": [
+            -225.47452572562082,
+            32.46951301451824,
+            -84.72576180121801
+          ],
+          "surface_normal_LPS": [
+            -0.0025300207648158496,
+            0.0010104417847717434,
+            -0.9999962889942787
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.056810799673293,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm1_I_top",
+          "group_id": "TT_I1",
+          "floating": false,
+          "center_LPS_mm": [
+            306.5005516054718,
+            40.91778442650532,
+            33.073567339778315
+          ],
+          "centroid_LPS_mm": [
+            306.54042161975616,
+            40.746921304713396,
+            33.06741583477247
+          ],
+          "surface_normal_LPS": [
+            -0.005791066953841358,
+            -0.003991046964260692,
+            0.9999752672379778
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.156587305363995,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm1_I_bottom",
+          "group_id": "TT_I1",
+          "floating": false,
+          "center_LPS_mm": [
+            306.4999711146818,
+            40.917571680391646,
+            -84.64046887457093
+          ],
+          "centroid_LPS_mm": [
+            306.55086579957276,
+            40.84408058279613,
+            -84.6225664459642
+          ],
+          "surface_normal_LPS": [
+            -0.0004188864080527921,
+            -0.005534799181953265,
+            -0.9999845951474415
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.949366235666083,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm1_U_top",
+          "group_id": "TT_U1",
+          "floating": false,
+          "center_LPS_mm": [
+            206.499655499974,
+            40.916834374663765,
+            33.101276902345646
+          ],
+          "centroid_LPS_mm": [
+            206.4299787058796,
+            40.863629751169974,
+            33.08100512869443
+          ],
+          "surface_normal_LPS": [
+            -0.0019999325591762065,
+            0.005832541269834269,
+            0.99998099068537
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.246411431801288,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "arm1_U_bottom",
+          "group_id": "TT_U1",
+          "floating": false,
+          "center_LPS_mm": [
+            206.50044880407813,
+            40.917747677619495,
+            -84.62000449140244
+          ],
+          "centroid_LPS_mm": [
+            206.4918620592065,
+            40.83086931315822,
+            -84.60161308300181
+          ],
+          "surface_normal_LPS": [
+            -0.0048996549794494875,
+            -0.005861305691816385,
+            -0.999970818812564
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.678214404877007,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "side140_A",
+          "group_id": "A",
+          "floating": false,
+          "center_LPS_mm": [
+            -163.24061187815937,
+            0.32271752345887716,
+            -217.99723440182447
+          ],
+          "centroid_LPS_mm": [
+            -162.77555942668639,
+            0.6429177241966723,
+            -217.92730989841402
+          ],
+          "surface_normal_LPS": [
+            -0.9355166721847856,
+            -0.31870778990323645,
+            -0.15242670605671052
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.820029091585102,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "side140_M",
+          "group_id": "M",
+          "floating": false,
+          "center_LPS_mm": [
+            -167.96832560606117,
+            0.2935190012285209,
+            -185.93949710308337
+          ],
+          "centroid_LPS_mm": [
+            -168.11842098457964,
+            0.19129149004498763,
+            -186.04108985684417
+          ],
+          "surface_normal_LPS": [
+            -0.88287018460869,
+            -0.4256001781159918,
+            -0.1985062354603846
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.71565890372244,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "side140_N",
+          "group_id": "N",
+          "floating": false,
+          "center_LPS_mm": [
+            -178.73561961042722,
+            0.27898075920549525,
+            -122.82515972906535
+          ],
+          "centroid_LPS_mm": [
+            -178.88593299620896,
+            0.20905397319044056,
+            -122.85390736735005
+          ],
+          "surface_normal_LPS": [
+            -0.7857764215771303,
+            -0.5807057980377162,
+            -0.2129229706227565
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.907021013883337,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "001",
+          "contact_id": "side140_B",
+          "group_id": "B",
+          "floating": false,
+          "center_LPS_mm": [
+            -185.99614715650677,
+            0.31324282027089945,
+            -92.56465877600225
+          ],
+          "centroid_LPS_mm": [
+            -185.57833711927677,
+            0.5381390814481615,
+            -92.51449897954271
+          ],
+          "surface_normal_LPS": [
+            -0.8455668902812348,
+            -0.4855253390277563,
+            -0.22199499819163657
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.008266895273678,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem/cem_contacts_qc.local.json",
+            "sha256": "0b06c3f2cf94c3510df33db0b116cb26bbac1502251bd170efcc5dc6cd2b9931",
+            "case_id": "L140_TT2x2"
+          }
+        }
+      ]
+    },
+    {
+      "participant": "У2",
+      "contacts": [
+        {
+          "record_number": "010",
+          "contact_id": "arm00",
+          "group_id": "TT_Ileft",
+          "floating": false,
+          "center_LPS_mm": [
+            -345.49679986760407,
+            24.922337540963127,
+            -21.38546705208853
+          ],
+          "centroid_LPS_mm": [
+            -345.525885746898,
+            24.83956311779887,
+            -21.404416031996767
+          ],
+          "surface_normal_LPS": [
+            -0.00044747730643753637,
+            -0.005075947119155159,
+            0.9999870171781751
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.898690004805218,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm01",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            -345.495545150017,
+            24.922543130143392,
+            -139.07451574936738
+          ],
+          "centroid_LPS_mm": [
+            -345.54191059028517,
+            24.814115068749064,
+            -139.07816136073993
+          ],
+          "surface_normal_LPS": [
+            -0.006602848233682494,
+            -0.0046098204399884395,
+            -0.9999675754496812
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.71997706292011,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm02",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            -245.496754959348,
+            -33.9351301840812,
+            -80.2498428356132
+          ],
+          "centroid_LPS_mm": [
+            -245.4013670779525,
+            -33.92879440706231,
+            -80.12027673943098
+          ],
+          "surface_normal_LPS": [
+            -0.0010054641471311453,
+            -0.9999988077238787,
+            0.0011720036987406962
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.130065747796454,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm03",
+          "group_id": "TT_Uleft",
+          "floating": false,
+          "center_LPS_mm": [
+            -245.4975459574289,
+            24.921962787842816,
+            -21.406911345715532
+          ],
+          "centroid_LPS_mm": [
+            -245.44576653413145,
+            24.888714123219994,
+            -21.41945231394951
+          ],
+          "surface_normal_LPS": [
+            0.0009279733483176526,
+            0.004813911091843864,
+            0.9999879824905221
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.72704624300373,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm04",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            -245.49668657523011,
+            24.922507257225135,
+            -139.1096535911862
+          ],
+          "centroid_LPS_mm": [
+            -245.46802813514878,
+            24.903403603178617,
+            -139.09032998987675
+          ],
+          "surface_normal_LPS": [
+            -0.0005249620660898523,
+            -0.006344860961020738,
+            -0.9999797333717392
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.84286915012706,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm05",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            -245.49680012709217,
+            83.79135929768644,
+            -80.25030092107018
+          ],
+          "centroid_LPS_mm": [
+            -245.51681409017036,
+            83.76028589986475,
+            -80.31852709100029
+          ],
+          "surface_normal_LPS": [
+            -0.0006774881227277908,
+            0.9999966803288588,
+            0.0024860291844582927
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.903993462015787,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm06",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            245.49851290733255,
+            -42.55529332600059,
+            -95.08866954733583
+          ],
+          "centroid_LPS_mm": [
+            245.4864920518518,
+            -42.52617044150235,
+            -95.12899227293371
+          ],
+          "surface_normal_LPS": [
+            -0.00014753309661164312,
+            -0.9999973140912672,
+            0.002313016263781481
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.13448228241886,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm07",
+          "group_id": "TT_Uright",
+          "floating": false,
+          "center_LPS_mm": [
+            245.49864844669054,
+            16.31318539869708,
+            -36.216141200425646
+          ],
+          "centroid_LPS_mm": [
+            245.3788555995911,
+            16.19688019988026,
+            -36.23980147635151
+          ],
+          "surface_normal_LPS": [
+            -0.004864456208753708,
+            -0.0038552125825621654,
+            0.9999807370153371
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.728968434768838,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm08",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            245.4980421649229,
+            16.3137222867257,
+            -153.92438896440854
+          ],
+          "centroid_LPS_mm": [
+            245.5854377082873,
+            16.378667926934153,
+            -153.91857358559568
+          ],
+          "surface_normal_LPS": [
+            0.0010381187024740344,
+            -0.0010806852701752535,
+            -0.999998877213823
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.85552059931767,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm09",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            245.49864986258584,
+            75.17730950659126,
+            -95.08851070699723
+          ],
+          "centroid_LPS_mm": [
+            245.48648854165933,
+            75.16656709557603,
+            -95.10595831935277
+          ],
+          "surface_normal_LPS": [
+            0.0024692327830612335,
+            0.9999957057082505,
+            -0.0015784341991828578
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.78588010999724,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm10",
+          "group_id": "TT_Iright",
+          "floating": false,
+          "center_LPS_mm": [
+            345.49860454741656,
+            16.312768210829443,
+            -36.22722150869364
+          ],
+          "centroid_LPS_mm": [
+            345.51602488179356,
+            16.21767816516879,
+            -36.24019113485611
+          ],
+          "surface_normal_LPS": [
+            0.0027754354304966073,
+            -0.0058698013063608005,
+            0.9999789209732347
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.853666715088007,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "arm11",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            345.49878641651077,
+            16.312518221976447,
+            -153.95590119209527
+          ],
+          "centroid_LPS_mm": [
+            345.4655467296763,
+            16.28041282623147,
+            -153.93836232837916
+          ],
+          "surface_normal_LPS": [
+            0.00010814984483385807,
+            0.00012842598241135866,
+            -0.9999999859051889
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.59088331851987,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "side60_A",
+          "group_id": "A",
+          "floating": false,
+          "center_LPS_mm": [
+            -199.22761941872926,
+            -20.243490274242575,
+            -234.89959025560714
+          ],
+          "centroid_LPS_mm": [
+            -199.42505872483534,
+            -20.131687705965685,
+            -234.87116293329146
+          ],
+          "surface_normal_LPS": [
+            -0.9770298724871449,
+            -0.17835104389433531,
+            -0.11663418628152797
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.014915183140022,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "side60_M",
+          "group_id": "M",
+          "floating": false,
+          "center_LPS_mm": [
+            -201.69817444940801,
+            -20.213578772146654,
+            -221.34174744616192
+          ],
+          "centroid_LPS_mm": [
+            -201.4631699356418,
+            -20.265280676076287,
+            -221.40607398680905
+          ],
+          "surface_normal_LPS": [
+            -0.9094883121291493,
+            -0.33780455436402396,
+            -0.24232022852290794
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.705620482629634,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "side60_N",
+          "group_id": "N",
+          "floating": false,
+          "center_LPS_mm": [
+            -204.48608453247547,
+            -20.241264290083596,
+            -192.784014745387
+          ],
+          "centroid_LPS_mm": [
+            -204.8390052575234,
+            -20.295625130900188,
+            -192.76710593157785
+          ],
+          "surface_normal_LPS": [
+            -0.9092243903504105,
+            -0.38737458741549785,
+            -0.15248585841512463
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.743789052039755,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "010",
+          "contact_id": "side60_B",
+          "group_id": "B",
+          "floating": false,
+          "center_LPS_mm": [
+            -207.76983871155247,
+            -20.20971336420717,
+            -180.07046214513807
+          ],
+          "centroid_LPS_mm": [
+            -207.38093733849064,
+            -20.235738623717594,
+            -179.8966483905133
+          ],
+          "surface_normal_LPS": [
+            -0.8664574860154016,
+            -0.4515480078692998,
+            -0.21296906234741436
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.670510485859296,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L60_TT1x1"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm00",
+          "group_id": "TT_Ileft",
+          "floating": false,
+          "center_LPS_mm": [
+            -345.49679986760407,
+            24.922337540963127,
+            -21.38546705208853
+          ],
+          "centroid_LPS_mm": [
+            -345.525885746898,
+            24.83956311779887,
+            -21.404416031996767
+          ],
+          "surface_normal_LPS": [
+            -0.00044747730643753637,
+            -0.005075947119155159,
+            0.9999870171781751
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.898690004805218,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm01",
+          "group_id": "TT_Ileft",
+          "floating": false,
+          "center_LPS_mm": [
+            -345.495545150017,
+            24.922543130143392,
+            -139.07451574936738
+          ],
+          "centroid_LPS_mm": [
+            -345.54191059028517,
+            24.814115068749064,
+            -139.07816136073993
+          ],
+          "surface_normal_LPS": [
+            -0.006602848233682494,
+            -0.0046098204399884395,
+            -0.9999675754496812
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.71997706292011,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm02",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            -245.496754959348,
+            -33.9351301840812,
+            -80.2498428356132
+          ],
+          "centroid_LPS_mm": [
+            -245.4013670779525,
+            -33.92879440706231,
+            -80.12027673943098
+          ],
+          "surface_normal_LPS": [
+            -0.0010054641471311453,
+            -0.9999988077238787,
+            0.0011720036987406962
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.130065747796454,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm03",
+          "group_id": "TT_Uleft",
+          "floating": false,
+          "center_LPS_mm": [
+            -245.4975459574289,
+            24.921962787842816,
+            -21.406911345715532
+          ],
+          "centroid_LPS_mm": [
+            -245.44576653413145,
+            24.888714123219994,
+            -21.41945231394951
+          ],
+          "surface_normal_LPS": [
+            0.0009279733483176526,
+            0.004813911091843864,
+            0.9999879824905221
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.72704624300373,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm04",
+          "group_id": "TT_Uleft",
+          "floating": false,
+          "center_LPS_mm": [
+            -245.49668657523011,
+            24.922507257225135,
+            -139.1096535911862
+          ],
+          "centroid_LPS_mm": [
+            -245.46802813514878,
+            24.903403603178617,
+            -139.09032998987675
+          ],
+          "surface_normal_LPS": [
+            -0.0005249620660898523,
+            -0.006344860961020738,
+            -0.9999797333717392
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.84286915012706,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm05",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            -245.49680012709217,
+            83.79135929768644,
+            -80.25030092107018
+          ],
+          "centroid_LPS_mm": [
+            -245.51681409017036,
+            83.76028589986475,
+            -80.31852709100029
+          ],
+          "surface_normal_LPS": [
+            -0.0006774881227277908,
+            0.9999966803288588,
+            0.0024860291844582927
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.903993462015787,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm06",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            245.49851290733255,
+            -42.55529332600059,
+            -95.08866954733583
+          ],
+          "centroid_LPS_mm": [
+            245.4864920518518,
+            -42.52617044150235,
+            -95.12899227293371
+          ],
+          "surface_normal_LPS": [
+            -0.00014753309661164312,
+            -0.9999973140912672,
+            0.002313016263781481
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.13448228241886,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm07",
+          "group_id": "TT_Uright",
+          "floating": false,
+          "center_LPS_mm": [
+            245.49864844669054,
+            16.31318539869708,
+            -36.216141200425646
+          ],
+          "centroid_LPS_mm": [
+            245.3788555995911,
+            16.19688019988026,
+            -36.23980147635151
+          ],
+          "surface_normal_LPS": [
+            -0.004864456208753708,
+            -0.0038552125825621654,
+            0.9999807370153371
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.728968434768838,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm08",
+          "group_id": "TT_Uright",
+          "floating": false,
+          "center_LPS_mm": [
+            245.4980421649229,
+            16.3137222867257,
+            -153.92438896440854
+          ],
+          "centroid_LPS_mm": [
+            245.5854377082873,
+            16.378667926934153,
+            -153.91857358559568
+          ],
+          "surface_normal_LPS": [
+            0.0010381187024740344,
+            -0.0010806852701752535,
+            -0.999998877213823
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.85552059931767,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm09",
+          "group_id": "null",
+          "floating": true,
+          "center_LPS_mm": [
+            245.49864986258584,
+            75.17730950659126,
+            -95.08851070699723
+          ],
+          "centroid_LPS_mm": [
+            245.48648854165933,
+            75.16656709557603,
+            -95.10595831935277
+          ],
+          "surface_normal_LPS": [
+            0.0024692327830612335,
+            0.9999957057082505,
+            -0.0015784341991828578
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.78588010999724,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm10",
+          "group_id": "TT_Iright",
+          "floating": false,
+          "center_LPS_mm": [
+            345.49860454741656,
+            16.312768210829443,
+            -36.22722150869364
+          ],
+          "centroid_LPS_mm": [
+            345.51602488179356,
+            16.21767816516879,
+            -36.24019113485611
+          ],
+          "surface_normal_LPS": [
+            0.0027754354304966073,
+            -0.0058698013063608005,
+            0.9999789209732347
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.853666715088007,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "arm11",
+          "group_id": "TT_Iright",
+          "floating": false,
+          "center_LPS_mm": [
+            345.49878641651077,
+            16.312518221976447,
+            -153.95590119209527
+          ],
+          "centroid_LPS_mm": [
+            345.4655467296763,
+            16.28041282623147,
+            -153.93836232837916
+          ],
+          "surface_normal_LPS": [
+            0.00010814984483385807,
+            0.00012842598241135866,
+            -0.9999999859051889
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.59088331851987,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "side140_A",
+          "group_id": "A",
+          "floating": false,
+          "center_LPS_mm": [
+            -191.25607756368805,
+            -20.215925375853715,
+            -270.0077446360398
+          ],
+          "centroid_LPS_mm": [
+            -191.52219691458112,
+            -20.233225556538393,
+            -270.16923957584487
+          ],
+          "surface_normal_LPS": [
+            -0.941403264298052,
+            -0.2853050930781452,
+            -0.1798913500773262
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.687345414356592,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "side140_M",
+          "group_id": "M",
+          "floating": false,
+          "center_LPS_mm": [
+            -199.0810546875,
+            -20.215,
+            -239.9079988295034
+          ],
+          "centroid_LPS_mm": [
+            -198.9058653679571,
+            -20.288257358797544,
+            -239.95382868926933
+          ],
+          "surface_normal_LPS": [
+            -0.9718236299814887,
+            -0.14801513720256637,
+            -0.18344032099979432
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.647156935113273,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "side140_N",
+          "group_id": "N",
+          "floating": false,
+          "center_LPS_mm": [
+            -207.95425556770132,
+            -20.224578230081015,
+            -175.09231662104514
+          ],
+          "centroid_LPS_mm": [
+            -208.19559905070136,
+            -20.317772702261973,
+            -175.14338870103887
+          ],
+          "surface_normal_LPS": [
+            -0.9228886676463872,
+            -0.3773889554293227,
+            -0.07651198239387616
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 19.718323386863275,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        },
+        {
+          "record_number": "003",
+          "contact_id": "side140_B",
+          "group_id": "B",
+          "floating": false,
+          "center_LPS_mm": [
+            -212.37271100126446,
+            -20.23436360257531,
+            -142.68463508630035
+          ],
+          "centroid_LPS_mm": [
+            -212.50692829899702,
+            -20.209185759835677,
+            -142.6900152577128
+          ],
+          "surface_normal_LPS": [
+            -0.8695300060885012,
+            -0.48471353986065924,
+            -0.09471194638207053
+          ],
+          "nominal_area_mm2": 19.634954084936208,
+          "actual_area_mm2": 20.42241389759304,
+          "nominal_diameter_mm": 5.0,
+          "z_contact_ohm_m2": 0.01,
+          "coordinate_status": "model_assumption_not_instrumental_measurement",
+          "evidence": {
+            "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem/cem_contacts_qc.local.json",
+            "sha256": "abf9f6c79b72b6e8596f2023b40c8cce7cd196ac12e1fcd3706d275a4d3effca",
+            "case_id": "L140_TT2x2"
+          }
+        }
+      ]
+    }
+  ]
+}

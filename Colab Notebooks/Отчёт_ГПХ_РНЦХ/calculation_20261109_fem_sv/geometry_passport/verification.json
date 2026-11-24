@@ -1,0 +1,31 @@
+{
+  "status": "passed_metadata_binding_and_contact_geometry_checks_not_FEM_validation",
+  "parameter_rows": 9061,
+  "target_records": 8,
+  "contact_rows": 160,
+  "placement_variants": 4,
+  "source_files_hashed": 84,
+  "mesh_nodes_and_boundary_array_hashes_match_CEM_manifest": true,
+  "contact_node_indices_match_mesh": true,
+  "max_contact_area_difference_mm2": 7.105427357601002e-15,
+  "max_contact_centroid_difference_mm": 1.7989505211591227e-13,
+  "original_data_sources_unchanged": true,
+  "FEM_executed": false,
+  "source_binary_matrix_hashes_other_than_mesh": "inherited_not_recomputed",
+  "output_sha256": {
+    "scope.json": "8367fd89a6e55bacd6ecd0b19cb018cf8428f164672d37a9473dac3be8904866",
+    "parameters.csv": "971ba132c4c16cd3a3667cfd4a16a5b508e59b75012e0af41b776f2d47f16e61",
+    "parameters.json": "27b63b1fee2f1e1d699566af51d5d2fcd64fc19a59e6beed91ce1d3f7ae649b6",
+    "case_map.csv": "cc8171d156ba5e186437dd43debb48c112a88b38b2868e3dbe7b55b03a73b37f",
+    "case_map.json": "318b43795785c017ffe3d5cb5acd0b0e70e86675b270d9e7802e875cfccb8c58",
+    "contacts.csv": "f966b1bd8e863542aa9c0a017ef18b4e7a1e81d8710c6bc8bb3d75847d533a7b",
+    "contacts.json": "fcabbf0a375486f9bd72fd0e6d808b9d616f7c8611225f4c5f04650847e9bc5f",
+    "artifacts.csv": "ae8ef56d3c5f8b2f77d7fab5c4a27f0b3515b5278f0e868c3d1b3fa7d8a5341d",
+    "placement_variants.json": "b14eac94d266d45e84f4e847e37cdf4af29212b986368adc6b63cffa449a8037",
+    "geometry_passport.json": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c",
+    "source_manifest.json": "922490d13b91de2bfcb16088367b29f7fb3a166e652a9fd0ed1bbe6ae04d505d",
+    "README.md": "7c4445ad7dcb466fddf24e65581a7e5793d931fc2cff8e809b4b06e4e787a91c",
+    "GEOMETRY.md": "c481d1ccb8492e6c8d3c29f61564138aa3593d124cfe3c5704859d2422a8446c"
+  },
+  "code_sha256": "ae17e883f863ac3a359b50a47931c358043bd0bcdba34999381b6b363970c8b7"
+}

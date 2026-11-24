@@ -1,0 +1,1575 @@
+{
+  "audit_file": "numeric_audit.json",
+  "audit_sha256": "8bf7bf48b9ee549984c9c2836c3c6ad89c753f4de32254ffec2e417b451567a1",
+  "check_count": 253,
+  "failed_count": 0,
+  "failures": [],
+  "checks": [
+    {
+      "name": "JSON schema",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Two participants",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior_baseline all 13 pairs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior_baseline У1 count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior_baseline У1 selected rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior_baseline У1 minimum normalised condition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior_baseline У2 count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior_baseline У2 selected rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "prior_baseline У2 minimum normalised condition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two_record_baseline all 13 pairs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two_record_baseline У1 count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two_record_baseline У1 selected rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two_record_baseline У1 minimum normalised condition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two_record_baseline У2 count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two_record_baseline У2 selected rank",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "two_record_baseline У2 minimum normalised condition",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 independent two-record objective",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 technical bounds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 driver hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 kernel hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 measured base 0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 J row 0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 raw hash 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 measured base 1",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 J row 1",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 raw hash 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 RMSE",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 base conductivity",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 V0 radius",
+      "passed": true,
+      "detail": {
+        "max_error": 1.1368683772161603e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 row scale",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 column norms",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 normalized matrix",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 raw condition",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 normalized condition",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 volume sensitivity",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-12,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.1 dlog rho",
+      "passed": true,
+      "detail": {
+        "max_error": 3.469446951953614e-18,
+        "atol": 1e-11,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.1 rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.1 sigma",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.1 delta rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.1 volume",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.1 delta V",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.1 radius",
+      "passed": true,
+      "detail": {
+        "max_error": 1.1368683772161603e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.4 dlog rho",
+      "passed": true,
+      "detail": {
+        "max_error": 5.551115123125783e-17,
+        "atol": 1e-11,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.4 rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.4 sigma",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.4 delta rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.4 volume",
+      "passed": true,
+      "detail": {
+        "max_error": 1.7053025658242404e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.4 delta V",
+      "passed": true,
+      "detail": {
+        "max_error": 1.7053025658242404e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 phase 0.4 radius",
+      "passed": true,
+      "detail": {
+        "max_error": 1.1368683772161603e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 DH",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 A0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 k",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 A1",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 time status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.4/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.4/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.4/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.4/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.4/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.4/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.6/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.6/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.6/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.6/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.6/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.6/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.8/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.8/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.8/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.8/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0.8/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0.8/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 1.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 1.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 1.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 1.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 1.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 1.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 1.4/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 1.4/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 1.4/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 1.4/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 1.4/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 1.4/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node CEM residual 0/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 node reciprocity 0/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 no extrapolation",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 interpolated volume",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 interpolated target",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-10,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 exact FEM root not claimed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 no root is not extrapolated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 no invented direct A0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 material identity D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v095_q4096\\parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 material identity D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v100_q4096\\parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 material identity D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\nik\\heart_pilot\\assemble_sphere_v105_q4096\\parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 CEM identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 independent two-record objective",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 technical bounds",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 driver hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 kernel hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 measured base 0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 J row 0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 raw hash 0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 measured base 1",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 J row 1",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 raw hash 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 RMSE",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 base conductivity",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 V0 radius",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 row scale",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 column norms",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 normalized matrix",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 raw condition",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 normalized condition",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 volume sensitivity",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-12,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.1 dlog rho",
+      "passed": true,
+      "detail": {
+        "max_error": 1.1102230246251565e-16,
+        "atol": 1e-11,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.1 rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.1 sigma",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.1 delta rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.1 volume",
+      "passed": true,
+      "detail": {
+        "max_error": 4.547473508864641e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.1 delta V",
+      "passed": true,
+      "detail": {
+        "max_error": 4.547473508864641e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.1 radius",
+      "passed": true,
+      "detail": {
+        "max_error": 4.547473508864641e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.4 dlog rho",
+      "passed": true,
+      "detail": {
+        "max_error": 1.1102230246251565e-16,
+        "atol": 1e-11,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.4 rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.4 sigma",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.4 delta rho",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.4 volume",
+      "passed": true,
+      "detail": {
+        "max_error": 4.547473508864641e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.4 delta V",
+      "passed": true,
+      "detail": {
+        "max_error": 4.547473508864641e-13,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 phase 0.4 nonpositive radius absent",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 DH",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 A0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 k",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 A1",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 time status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.4/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.4/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.4/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.4/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.4/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.4/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.6/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.6/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.6/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.6/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.6/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.6/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.8/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.8/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.8/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.8/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0.8/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0.8/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 1.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 1.2/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 1.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 1.2/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 1.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 1.2/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 1.6/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 1.6/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 1.6/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 1.6/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 1.6/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 1.6/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0/0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0/0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node CEM residual 0/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 node reciprocity 0/0.4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 no root is not extrapolated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 no root is not extrapolated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 no invented direct A0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 material identity D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v095_q4096\\parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 material identity D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v100_q4096\\parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 material identity D:\\Аспа\\Kalmykov_PhD\\Experiments\\scorpion_20261022\\derived\\exploratory\\fem_smart_20261026\\georg\\heart_pilot\\assemble_sphere_v105_q4096\\parts.mat",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 CEM identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 CT interval 0.14–0.43 A0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 CT interval 0.14–0.43 start/end",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 CT interval 0.14–0.43 interior minimum",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 CT interval 0.14–0.43 no A1 for partial interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 CT interval 0.14–0.43 rejection when interior nonpositive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 CT interval 0.14–0.43 CT not synchronous",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 CT interval 0.01–0.21 A0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 CT interval 0.01–0.21 start/end",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 CT interval 0.01–0.21 interior minimum",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У1 CT interval 0.01–0.21 no A1 for partial interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 CT interval 0.01–0.21 rejection when interior nonpositive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У1 CT interval 0.01–0.21 CT not synchronous",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 CT interval 0.23–0.63 A0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 CT interval 0.23–0.63 start/end",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 CT interval 0.23–0.63 interior minimum",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 CT interval 0.23–0.63 no A1 for partial interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 CT interval 0.23–0.63 rejection when interior nonpositive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 CT interval 0.23–0.63 CT not synchronous",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 CT interval 0.03–0.23 A0",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 CT interval 0.03–0.23 start/end",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 CT interval 0.03–0.23 interior minimum",
+      "passed": true,
+      "detail": {
+        "max_error": 0.0,
+        "atol": 1e-08,
+        "rtol": 1e-09
+      }
+    },
+    {
+      "name": "У2 CT interval 0.03–0.23 no A1 for partial interval",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 CT interval 0.03–0.23 rejection when interior nonpositive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "У2 CT interval 0.03–0.23 CT not synchronous",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/signals.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/methodology_sv_20261109/work/numeric_audit_frozen.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/geometry_passport.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_H1.35.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/heart_pilot/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/exploratory/extended_volume/nik/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/additional_geometry/nik/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/additional_geometry/nik/checked_sphere_v020_q4096/result.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/additional_geometry/nik/checked_sphere_v040_q4096/result.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/nik/sphere_v060_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/nik/sphere_v080_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/nik/sphere_v120_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/nik/sphere_v140_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/nik/zero_volume_limit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/bound_profile_nik.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/exploratory/fem/nik_F2_H1.35.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/nik_two_lateral_narrow_H1.35.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_H1.35.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/heart_pilot/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/exploratory/extended_volume/georg/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/additional_geometry/georg/plan.local.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/additional_geometry/georg/checked_sphere_v020_q4096/result.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/additional_geometry/georg/checked_sphere_v040_q4096/result.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/georg/sphere_v060_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/georg/sphere_v080_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/georg/sphere_v120_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/georg/sphere_v160_q4096.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/direct_nodes/georg/zero_volume_limit.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/bound_profile_georg.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/exploratory/fem/georg_F2_H1.35.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/fem/georg_two_lateral_narrow_H1.35.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/geometry_passport/contacts.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_fem_sv/ct_geometry_atrial_check.csv",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source unchanged Colab Notebooks/Отчёт_ГПХ_РНЦХ/calculation_20261109_two_lateral_fem/exploratory/pair_selection_prior.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original frozen audit unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "schema contract unchanged",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "scope": "Арифметика, происхождение и численный контроль; не клиническая валидация и не доказательство точности УО"
+}

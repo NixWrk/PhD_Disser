@@ -1,0 +1,217 @@
+{
+  "created": "2026-11-09T17:14:16+03:00",
+  "numeric_audit_sha256": "8bf7bf48b9ee549984c9c2836c3c6ad89c753f4de32254ffec2e417b451567a1",
+  "scope": "Окончательные таблицы, код, отчёт и графики; исходные массивы не публикуются",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 26,
+      "sha256": "583fb38ee901823f8be8597996347e84b0e468efa3aead27d9a81bed42b777e5"
+    },
+    {
+      "path": "additional_tail.py",
+      "bytes": 860,
+      "sha256": "6897d2739a0f9925386dc3fe68bc761b0db398c35813b941befd5402d70ddbb7"
+    },
+    {
+      "path": "analyze_saved_chain.py",
+      "bytes": 1130,
+      "sha256": "9f66553ed1db6f1e6c864a190a448c3976334f6db2c3984bd0a924d46dd11268"
+    },
+    {
+      "path": "build_numeric.py",
+      "bytes": 34328,
+      "sha256": "07a634821186346fbcc26da5b6c6a274f72dd820db862427b7de8af51667a56d"
+    },
+    {
+      "path": "build_report.py",
+      "bytes": 29585,
+      "sha256": "94a31b13f2059aaa789d8a048fa8574b6229dd8727524c1df1adaa917cd71803"
+    },
+    {
+      "path": "ct_partial_intervals.csv",
+      "bytes": 2662,
+      "sha256": "855d31721e04fd074a8927e01e214791da8da0feab140607f4c1fe6554eb3da9"
+    },
+    {
+      "path": "direct_nodes.csv",
+      "bytes": 4242,
+      "sha256": "a6d0d479732397c8cf3f4b0e3cc5dd8cbdb63a5a04202b1a86803eee7a879d7e"
+    },
+    {
+      "path": "extended_interval_results.csv",
+      "bytes": 247,
+      "sha256": "c04540f2b3f30ac59f7860011cb380eacc001ad29b680bf13290337735aa7fa9"
+    },
+    {
+      "path": "figures/U1_chain.png",
+      "bytes": 170355,
+      "sha256": "cb7877e02774694eb487b88828c8871922cf0408637935d865e3c2156701f9a9"
+    },
+    {
+      "path": "figures/U1_direct.png",
+      "bytes": 70215,
+      "sha256": "fff7575191bf5cfc0f81eada6a2dc548760a7577d13972ee547643b8b0a01f12"
+    },
+    {
+      "path": "figures/U2_chain.png",
+      "bytes": 196637,
+      "sha256": "4d51b142f048054c0fcf5d5f518cace4a3c79f421ae65bbcbf6cd2c8f166802c"
+    },
+    {
+      "path": "figures/U2_direct.png",
+      "bytes": 65991,
+      "sha256": "7452904d0659a291f328b972287b849b30c67b4f805ebe4607148f09cfb68fb1"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 5806,
+      "sha256": "d1ad086263f768e2b6c7b10211207bb8223c857b26fa798bab2ab3ce4c7d7428"
+    },
+    {
+      "path": "launch_additional.py",
+      "bytes": 1864,
+      "sha256": "3ee99135b42e82e7d098deb6c0a981e212ebf9cf6475640a45d0e32653bf0856"
+    },
+    {
+      "path": "launch_direct.py",
+      "bytes": 2003,
+      "sha256": "67cde5a99f221836ad99392f96623e4e4f8a886b8806d32657bc9182c5728180"
+    },
+    {
+      "path": "launch_narrow.py",
+      "bytes": 1945,
+      "sha256": "ae45099e58fd8b4603e460471d0156c8d0b12fc510508ce06e4ddeab4abf9afd"
+    },
+    {
+      "path": "launch_profile.py",
+      "bytes": 1591,
+      "sha256": "ba495abd01984bf3c89481d55e3cc1abb22ecafa4318202b6ee7a50533f846c0"
+    },
+    {
+      "path": "launch_two.py",
+      "bytes": 1499,
+      "sha256": "790c465411a0288acb5178f142d99545106776e0b6e0a19817671e8870806c11"
+    },
+    {
+      "path": "main_results.csv",
+      "bytes": 1631,
+      "sha256": "c9b524b2f2ac318531b5ef02c6c79893b28049ed1309629d02c50da64acfb973"
+    },
+    {
+      "path": "numeric_audit.json",
+      "bytes": 330336,
+      "sha256": "8bf7bf48b9ee549984c9c2836c3c6ad89c753f4de32254ffec2e417b451567a1"
+    },
+    {
+      "path": "numeric_audit.schema.json",
+      "bytes": 3447,
+      "sha256": "fc09e6ec749edf97d331cf193702972668f5f8dee8b352af97aced1a810c883c"
+    },
+    {
+      "path": "pair_selection_new_base.csv",
+      "bytes": 3622,
+      "sha256": "c5b09b624a30599ea1acc8a9ce6d4155d59a00b0ccd7136159ae04db6ceceb91"
+    },
+    {
+      "path": "pair_selection_prior.csv",
+      "bytes": 4079,
+      "sha256": "70ca060406d325ed4db3f63cb4fce9de4e6f4a99e5465a518b0a6f60edd6aa0b"
+    },
+    {
+      "path": "parameters.csv",
+      "bytes": 42229,
+      "sha256": "7e165b79659728a9e9e4a4340417fc2c2acd0b4de8e7b7cc59b92302081def1f"
+    },
+    {
+      "path": "parameters.json",
+      "bytes": 130015,
+      "sha256": "165bee12bb3502769ad3de5e8a4d302136d0a435b71547cadb8d6b96e4b2d335"
+    },
+    {
+      "path": "phase_trajectories.csv",
+      "bytes": 108508,
+      "sha256": "20cde89a6773e71c41f24a9c0c62f8aad747a47d1b36042cd403cd9cbaab7eda"
+    },
+    {
+      "path": "pipeline_tail.py",
+      "bytes": 1857,
+      "sha256": "a6e24c1ce577c412272ba038b3bacbd07ea999a205e3a798f9e979b83eaf2a5f"
+    },
+    {
+      "path": "prepare_additional.py",
+      "bytes": 869,
+      "sha256": "22a92f835af3a40b7a597d1dbbce9c44ef68baec4b952221cf0f3b11d0ae94d3"
+    },
+    {
+      "path": "prepare_two_lateral.py",
+      "bytes": 5879,
+      "sha256": "d525e19086989a9441a4ce891863421f025cc5cdd9532dde7e8771532a326861"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3133,
+      "sha256": "8bcf71ed514c7298f4f65ef24ff9c30bc6ecdc6354d4907d2e071cc11d948cbd"
+    },
+    {
+      "path": "refresh_status.py",
+      "bytes": 7701,
+      "sha256": "4f281e0b8f8ae82fdcba8826a192422ba6363acbd0f2523f485c943dbc03efed"
+    },
+    {
+      "path": "RESULTS.md",
+      "bytes": 28288,
+      "sha256": "5cdc2497073162452ae41fa5ea8fc9a38c2362a7cf664f579c4334f6bc1be8d0"
+    },
+    {
+      "path": "run_additional_geometry.m",
+      "bytes": 6065,
+      "sha256": "1809c8755ec5a9f86f522874ff92f0aeaced6e048ac9efa82a05df4e1d9f343c"
+    },
+    {
+      "path": "run_bound_profile.m",
+      "bytes": 3010,
+      "sha256": "9ad7bc1c957c428cbb162838c6ef7e6a463e1e3afe73ea59d41f42eaac31e84c"
+    },
+    {
+      "path": "run_saved_nodes.m",
+      "bytes": 2696,
+      "sha256": "31648b3e2db18f1ae14303ccec0ebbe69ba77c26367229c4e830d590fe156624"
+    },
+    {
+      "path": "run_two_lateral.m",
+      "bytes": 7047,
+      "sha256": "199fbc33830467fd1a2d242860a2890981d885403025c8cb9f192bb013b41fa6"
+    },
+    {
+      "path": "run_zero_limit.m",
+      "bytes": 2400,
+      "sha256": "e915bc6ad1e0fa4de6821a9a4fa89f411db670a2a5b504fc1d911830a70066cd"
+    },
+    {
+      "path": "scenario_comparison.csv",
+      "bytes": 1936,
+      "sha256": "8a4c492660daa26fe9c73eb6097b574a4f02f707a19ac1d82b3165073cd27d3b"
+    },
+    {
+      "path": "timing_parameter_perturbations.csv",
+      "bytes": 8798,
+      "sha256": "9ff092e955abff46fbe6e10cfea349e32f6f3d18ea51b06a3a1d4066881099b8"
+    },
+    {
+      "path": "timing_scenarios.csv",
+      "bytes": 8249,
+      "sha256": "78fba590aee15f999a4ecb8c1271da5882fe12b9185d5832292d89e0811fe091"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 38130,
+      "sha256": "e042fc6638aa5d11e7cfb6867cb9b500d0aaad89566db1946eeb7330c044a73e"
+    },
+    {
+      "path": "verify_two.py",
+      "bytes": 9025,
+      "sha256": "3361281f6a6310e7eda96ac0e9a6e191a6a933908a3494a6b79132b9ca4ded5e"
+    }
+  ]
+}

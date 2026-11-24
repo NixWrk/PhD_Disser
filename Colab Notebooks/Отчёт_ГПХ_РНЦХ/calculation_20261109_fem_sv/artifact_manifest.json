@@ -1,0 +1,292 @@
+[
+  {
+    "path": ".gitignore",
+    "size": 26,
+    "sha256": "583fb38ee901823f8be8597996347e84b0e468efa3aead27d9a81bed42b777e5"
+  },
+  {
+    "path": "analyze_extended.py",
+    "size": 5432,
+    "sha256": "a1e0bcfa910e538f7b3b12cf739792416a792d8948e22f58a8b2c610415d3e15"
+  },
+  {
+    "path": "analyze_fem.py",
+    "size": 14996,
+    "sha256": "3ebd4a453610fae9ba8daee5bc358ad07b61cd06bb49faccda5eb88503ad5b26"
+  },
+  {
+    "path": "baseline_and_sensitivities.csv",
+    "size": 11504,
+    "sha256": "b747a33bfa58077871f5b66042c86bb1cea09f9d2f9452f0b500fff768c9d3c9"
+  },
+  {
+    "path": "build_parameters.py",
+    "size": 9503,
+    "sha256": "5857d0e40683b036efb01828f2ab4195fd21b5cb69583c4e76aacc271d563cd9"
+  },
+  {
+    "path": "build_report.py",
+    "size": 35271,
+    "sha256": "0822806cde025bae3ee6b290f00c7ac080193d4fa17924f887b9770ae6506a92"
+  },
+  {
+    "path": "closure_and_record_sensitivity.csv",
+    "size": 13187,
+    "sha256": "1124ee0bd302fae05cdf89e95e601e1576c4df0dfda5c84c6648e56cbe83b978"
+  },
+  {
+    "path": "compare_two_layer.py",
+    "size": 4018,
+    "sha256": "56fbc98ecddb0941fc3a60fd1d0e3fe3dfd55b49922e6d79a6a27b08d13ea256"
+  },
+  {
+    "path": "ct_geometry_atrial_check.csv",
+    "size": 6169,
+    "sha256": "511ae85a91885995007bb226ed6bd19d985843a9f653f87886b7851ed17f60c4"
+  },
+  {
+    "path": "direct_property_checks.csv",
+    "size": 5546,
+    "sha256": "3ed0ecba57d91bad77c0ba75ee4cc190b9194124c980e3edfc8458439757a27a"
+  },
+  {
+    "path": "extended_interval_results.csv",
+    "size": 1087,
+    "sha256": "92a0ee54052cb388565f4622fdbf586a8b0d4b512c29a6da35c0d50eb2efc207"
+  },
+  {
+    "path": "extended_volume_checks.csv",
+    "size": 5547,
+    "sha256": "32ff76db809fd423fcf247aa601eb15cafbb04bda52d5ce85cd4fcf97dbfa01d"
+  },
+  {
+    "path": "figures/georg_absolute_baseline.png",
+    "size": 84355,
+    "sha256": "f495bd1f874df26cc63b9ac98a95d7ed3a18b760689ec406ba20fc859d0ff383"
+  },
+  {
+    "path": "figures/georg_extended_direct.png",
+    "size": 117163,
+    "sha256": "c7eb687af3fd6c30efd99b60630fcaa690d75040533b3a3795bc62b6644aa550"
+  },
+  {
+    "path": "figures/georg_FEM_chain.png",
+    "size": 236217,
+    "sha256": "7bab116b19ebf619c2db0a33049e45c85e3b5a417646d980c12254c9db4fc35f"
+  },
+  {
+    "path": "figures/nik_absolute_baseline.png",
+    "size": 85292,
+    "sha256": "b28332913ecf041a9b6f73d6cd651aca9fc4107ccd928dd679b9a36b21abb387"
+  },
+  {
+    "path": "figures/nik_extended_direct.png",
+    "size": 119800,
+    "sha256": "52b05363f9f5a4ba6b6d70d76dd7bea742e64c76bf46e4b445a604c4654eec57"
+  },
+  {
+    "path": "figures/nik_FEM_chain.png",
+    "size": 181187,
+    "sha256": "f473c22be72cab3b5c35eafc6b28a618096171ca3a12272271c957ee7849045e"
+  },
+  {
+    "path": "geometry_passport/artifacts.csv",
+    "size": 23245,
+    "sha256": "ae8ef56d3c5f8b2f77d7fab5c4a27f0b3515b5278f0e868c3d1b3fa7d8a5341d"
+  },
+  {
+    "path": "geometry_passport/build_passport.py",
+    "size": 42594,
+    "sha256": "ae17e883f863ac3a359b50a47931c358043bd0bcdba34999381b6b363970c8b7"
+  },
+  {
+    "path": "geometry_passport/case_map.csv",
+    "size": 5726,
+    "sha256": "cc8171d156ba5e186437dd43debb48c112a88b38b2868e3dbe7b55b03a73b37f"
+  },
+  {
+    "path": "geometry_passport/case_map.json",
+    "size": 12455,
+    "sha256": "318b43795785c017ffe3d5cb5acd0b0e70e86675b270d9e7802e875cfccb8c58"
+  },
+  {
+    "path": "geometry_passport/contacts.csv",
+    "size": 396833,
+    "sha256": "f966b1bd8e863542aa9c0a017ef18b4e7a1e81d8710c6bc8bb3d75847d533a7b"
+  },
+  {
+    "path": "geometry_passport/contacts.json",
+    "size": 779094,
+    "sha256": "fcabbf0a375486f9bd72fd0e6d808b9d616f7c8611225f4c5f04650847e9bc5f"
+  },
+  {
+    "path": "geometry_passport/GEOMETRY.md",
+    "size": 9778,
+    "sha256": "c481d1ccb8492e6c8d3c29f61564138aa3593d124cfe3c5704859d2422a8446c"
+  },
+  {
+    "path": "geometry_passport/geometry_passport.json",
+    "size": 270567,
+    "sha256": "b58a35b8e1a70224f4e1021d22145f04324f554a32648d4be8d1c690f4dbc67c"
+  },
+  {
+    "path": "geometry_passport/parameters.csv",
+    "size": 6696734,
+    "sha256": "971ba132c4c16cd3a3667cfd4a16a5b508e59b75012e0af41b776f2d47f16e61"
+  },
+  {
+    "path": "geometry_passport/parameters.json",
+    "size": 11156602,
+    "sha256": "27b63b1fee2f1e1d699566af51d5d2fcd64fc19a59e6beed91ce1d3f7ae649b6"
+  },
+  {
+    "path": "geometry_passport/placement_variants.json",
+    "size": 44241,
+    "sha256": "b14eac94d266d45e84f4e847e37cdf4af29212b986368adc6b63cffa449a8037"
+  },
+  {
+    "path": "geometry_passport/README.md",
+    "size": 3145,
+    "sha256": "7c4445ad7dcb466fddf24e65581a7e5793d931fc2cff8e809b4b06e4e787a91c"
+  },
+  {
+    "path": "geometry_passport/scope.json",
+    "size": 1071,
+    "sha256": "8367fd89a6e55bacd6ecd0b19cb018cf8428f164672d37a9473dac3be8904866"
+  },
+  {
+    "path": "geometry_passport/source_manifest.json",
+    "size": 28563,
+    "sha256": "922490d13b91de2bfcb16088367b29f7fb3a166e652a9fd0ed1bbe6ae04d505d"
+  },
+  {
+    "path": "geometry_passport/verification.json",
+    "size": 1912,
+    "sha256": "4268b09d6d6a6ce77d2ca357d7ce200db036d6a8cc119c710ba417a53a573c8c"
+  },
+  {
+    "path": "k_near_one_sensitivity.csv",
+    "size": 778,
+    "sha256": "0529024a937e27f4f9d8e199e0ed8390e8ef70cb99e1e3c687863f2e10ef49a9"
+  },
+  {
+    "path": "launch_extended.py",
+    "size": 1273,
+    "sha256": "e42197d53798c2f70cbdca7828d30caed08cac1a36808565ddf068870b96440c"
+  },
+  {
+    "path": "launch_fem.py",
+    "size": 1685,
+    "sha256": "5633ae0125f823be271d54e56bcf8720b1cbc52238068b63efb253eea33617bf"
+  },
+  {
+    "path": "main_results.csv",
+    "size": 263647,
+    "sha256": "967aa7661ab102b4469068ac73edd94dd45590603870d8a6fc4257f6296c1f4a"
+  },
+  {
+    "path": "parameters.csv",
+    "size": 166652,
+    "sha256": "903617e35f555fb1f6ae01d3d5661f371746d90e9d59016278718775e7f271ac"
+  },
+  {
+    "path": "parameters.json",
+    "size": 298936,
+    "sha256": "3c51cf84a3232488bffa777caa3ae5908be56ca8ee8f44e42b1e974caabaafe1"
+  },
+  {
+    "path": "phase_trajectories.csv",
+    "size": 1055519,
+    "sha256": "029cb18432a6e8734e786e634dcaf1d93efdebcd5e6aa90d6bd90bf294f61c85"
+  },
+  {
+    "path": "prepare_fem.py",
+    "size": 5562,
+    "sha256": "260711f3231a9a0998dc1999b36364485bf4e71831ef92419047774fa3552248"
+  },
+  {
+    "path": "pulse_inverse_diagnostics.csv",
+    "size": 611,
+    "sha256": "ca5b72479bbaf00402247061caaef687df37373e0e4c839e9f111c93a951971b"
+  },
+  {
+    "path": "README.md",
+    "size": 4819,
+    "sha256": "7f13a6b9e10a2f8fa208c14a211c892bcb9901c0b25a0710603e7c279862c194"
+  },
+  {
+    "path": "results.json",
+    "size": 672660,
+    "sha256": "a9c8dd827954924a2c1ec087e47edec0cef61513d7bce88822e0adb4291d9835"
+  },
+  {
+    "path": "RESULTS.md",
+    "size": 29710,
+    "sha256": "17083dd4f51a6fd4c295456076a82ac3cd826b45c0efe829ada16f67a511456a"
+  },
+  {
+    "path": "run_extended.m",
+    "size": 5969,
+    "sha256": "1075756ed6246f0e0848d6a70fe7b60547fc0e23bd786b8b6de2a7e2e9985915"
+  },
+  {
+    "path": "run_fem.m",
+    "size": 5714,
+    "sha256": "b8b9ff25228ba3e4fc8868f427cfaed94fe3f689f53140ceeab3c4d3d6135895"
+  },
+  {
+    "path": "saved_grid_comparison.csv",
+    "size": 7152,
+    "sha256": "9b1e07bea1e879a761f2a8bd72537ccc4d61262025778bdf865a827218d80b54"
+  },
+  {
+    "path": "sensitivity_checks.py",
+    "size": 2762,
+    "sha256": "b6e01ce08e5ac396f77ed3a812f96667eed91e5f9079aef18516ab2b52bc5908"
+  },
+  {
+    "path": "source_register.csv",
+    "size": 9954,
+    "sha256": "e8efade262e3870afbfccf7fe2504dd3f7694d86931831086ee97d8a5e8fa45f"
+  },
+  {
+    "path": "source_register.json",
+    "size": 13950,
+    "sha256": "9a36edf78173f401b64b566dd6d4185d428e603a23c8209ad43ca9d7179722c0"
+  },
+  {
+    "path": "STATUS.md",
+    "size": 7028,
+    "sha256": "55029847c8b3dbd8d655a72b4311986e3dcc4d9e82862c563a424b00fd3a1404"
+  },
+  {
+    "path": "timing_sensitivity.csv",
+    "size": 41617,
+    "sha256": "6483b427dc489a53596a79c019e5af4068aefdf2172c34803289fe5b1afc2767"
+  },
+  {
+    "path": "two_layer_comparison.csv",
+    "size": 17058,
+    "sha256": "7d29e76e535c15c9a1aafdbb97a64002fe14234868bcf345cc578239b4e532e7"
+  },
+  {
+    "path": "two_layer_pulses.csv",
+    "size": 123953,
+    "sha256": "b9963d66222a324afaac86a722bfed048fb2a944f562a254aa51ae67d187c409"
+  },
+  {
+    "path": "update_status.py",
+    "size": 6215,
+    "sha256": "c4c52a1bc74725ec89e19b092e05234d289f177da94dc685cd1883e3de39662e"
+  },
+  {
+    "path": "verification.json",
+    "size": 129888,
+    "sha256": "91da12832a1123cc6b7d6188ffd1016000f384cabd420c7a065d828e2ce34bbc"
+  },
+  {
+    "path": "verify.py",
+    "size": 7777,
+    "sha256": "ca1b8db73e4ffb36028ce210e66f40f553ad14ba55eb3e7f8b62bd996055c74e"
+  }
+]

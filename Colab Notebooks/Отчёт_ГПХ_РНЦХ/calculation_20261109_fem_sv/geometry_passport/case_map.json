@@ -1,0 +1,370 @@
+[
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "nik",
+    "session": "2026-10-22",
+    "model": "nik_ct_pipeline_v5",
+    "record_id": "SCV2-N-001",
+    "case_id": "L140_TT2x2",
+    "ttrkg_channel": 1,
+    "lateral_channel": 2,
+    "CEM_scenario_ids": [
+      "L140_TT2x2_ttrkg",
+      "L140_TT2x2_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 140,
+    "nominal_lateral_voltage_spacing_mm": 70.0,
+    "TT_grouping": "TT2x2",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": true,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/electrical_inputs.local.json",
+    "source_sha256": "ffa306b95a77a3321526691c294bb6c182bc4b8749526ee98d988828a532fc74",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "804e4417b5b9b1f284a162f2051b707d57a643cc007c9fa84695da8a7ca47b8a"
+  },
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "nik",
+    "session": "2026-10-22",
+    "model": "nik_ct_pipeline_v5",
+    "record_id": "SCV2-N-005",
+    "case_id": "L100_TT2x2",
+    "ttrkg_channel": 1,
+    "lateral_channel": 2,
+    "CEM_scenario_ids": [
+      "L100_TT2x2_ttrkg",
+      "L100_TT2x2_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 100,
+    "nominal_lateral_voltage_spacing_mm": 50.0,
+    "TT_grouping": "TT2x2",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": false,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/electrical_inputs.local.json",
+    "source_sha256": "ffa306b95a77a3321526691c294bb6c182bc4b8749526ee98d988828a532fc74",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "804e4417b5b9b1f284a162f2051b707d57a643cc007c9fa84695da8a7ca47b8a"
+  },
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "nik",
+    "session": "2026-10-22",
+    "model": "nik_ct_pipeline_v5",
+    "record_id": "SCV2-N-006",
+    "case_id": "L60_TT2x2",
+    "ttrkg_channel": 1,
+    "lateral_channel": 2,
+    "CEM_scenario_ids": [
+      "L60_TT2x2_ttrkg",
+      "L60_TT2x2_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 60,
+    "nominal_lateral_voltage_spacing_mm": 30.0,
+    "TT_grouping": "TT2x2",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": false,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/electrical_inputs.local.json",
+    "source_sha256": "ffa306b95a77a3321526691c294bb6c182bc4b8749526ee98d988828a532fc74",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/nik/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "804e4417b5b9b1f284a162f2051b707d57a643cc007c9fa84695da8a7ca47b8a"
+  },
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "georg",
+    "session": "2026-10-05",
+    "model": "georg_ct_pipeline_v2",
+    "record_id": "SCV2-G-003",
+    "case_id": "L140_TT2x2",
+    "ttrkg_channel": 1,
+    "lateral_channel": 2,
+    "CEM_scenario_ids": [
+      "L140_TT2x2_ttrkg",
+      "L140_TT2x2_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 140,
+    "nominal_lateral_voltage_spacing_mm": 70.0,
+    "TT_grouping": "TT2x2",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": true,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical_inputs.local.json",
+    "source_sha256": "3ffb6d9fc4c04920b26305e191057b0c4451b421a5e8e6f91f8bbb6c04fcb2e6",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562"
+  },
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "georg",
+    "session": "2026-10-05",
+    "model": "georg_ct_pipeline_v2",
+    "record_id": "SCV2-G-007",
+    "case_id": "L120_TT1x1",
+    "ttrkg_channel": 2,
+    "lateral_channel": 1,
+    "CEM_scenario_ids": [
+      "L120_TT1x1_ttrkg",
+      "L120_TT1x1_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 120,
+    "nominal_lateral_voltage_spacing_mm": 60.0,
+    "TT_grouping": "TT1x1",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": false,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical_inputs.local.json",
+    "source_sha256": "3ffb6d9fc4c04920b26305e191057b0c4451b421a5e8e6f91f8bbb6c04fcb2e6",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562"
+  },
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "georg",
+    "session": "2026-10-05",
+    "model": "georg_ct_pipeline_v2",
+    "record_id": "SCV2-G-008",
+    "case_id": "L100_TT1x1",
+    "ttrkg_channel": 2,
+    "lateral_channel": 1,
+    "CEM_scenario_ids": [
+      "L100_TT1x1_ttrkg",
+      "L100_TT1x1_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 100,
+    "nominal_lateral_voltage_spacing_mm": 50.0,
+    "TT_grouping": "TT1x1",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": false,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical_inputs.local.json",
+    "source_sha256": "3ffb6d9fc4c04920b26305e191057b0c4451b421a5e8e6f91f8bbb6c04fcb2e6",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562"
+  },
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "georg",
+    "session": "2026-10-05",
+    "model": "georg_ct_pipeline_v2",
+    "record_id": "SCV2-G-009",
+    "case_id": "L80_TT1x1",
+    "ttrkg_channel": 2,
+    "lateral_channel": 1,
+    "CEM_scenario_ids": [
+      "L80_TT1x1_ttrkg",
+      "L80_TT1x1_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 80,
+    "nominal_lateral_voltage_spacing_mm": 40.0,
+    "TT_grouping": "TT1x1",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": false,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical_inputs.local.json",
+    "source_sha256": "3ffb6d9fc4c04920b26305e191057b0c4451b421a5e8e6f91f8bbb6c04fcb2e6",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562"
+  },
+  {
+    "study": "Scorpion_v2_ownCT_FEM",
+    "subject": "georg",
+    "session": "2026-10-05",
+    "model": "georg_ct_pipeline_v2",
+    "record_id": "SCV2-G-010",
+    "case_id": "L60_TT1x1",
+    "ttrkg_channel": 2,
+    "lateral_channel": 1,
+    "CEM_scenario_ids": [
+      "L60_TT1x1_ttrkg",
+      "L60_TT1x1_lateral"
+    ],
+    "nominal_lateral_current_spacing_mm": 60,
+    "nominal_lateral_voltage_spacing_mm": 30.0,
+    "TT_grouping": "TT1x1",
+    "current_per_source_A": 0.007,
+    "current_amplitude_convention": "unknown",
+    "source_rule": "own_drive",
+    "source_relative_phase": "unknown",
+    "port_order": [
+      "TT_drive",
+      "TT_measure",
+      "lateral_drive",
+      "lateral_measure"
+    ],
+    "unit_port_current_A": 1.0,
+    "ttrkg_readout_MATLAB_one_based": [
+      2,
+      1
+    ],
+    "lateral_readout_MATLAB_one_based": [
+      4,
+      3
+    ],
+    "baseline_forward_available_rules": [
+      1024,
+      4096
+    ],
+    "heart_pilot_forward_already_available": false,
+    "target_geometry_coordinates_are_measured": false,
+    "source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/electrical_inputs.local.json",
+    "source_sha256": "3ffb6d9fc4c04920b26305e191057b0c4451b421a5e8e6f91f8bbb6c04fcb2e6",
+    "CEM_input_source": "Experiments/scorpion_20261022/derived/exploratory/fem_smart_20261026/georg/cem_contacts_input/cem_contacts_input.local.json",
+    "CEM_input_sha256": "a00da9355909e60a3733743e6dde9adebbb659707809fb0a36395b7ce986d562"
+  }
+]
