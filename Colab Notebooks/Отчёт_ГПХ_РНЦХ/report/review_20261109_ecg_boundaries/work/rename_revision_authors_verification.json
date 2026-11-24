@@ -1,0 +1,62 @@
+{
+  "parser": "xml.etree.ElementTree (independent of Expat byte patcher)",
+  "delivered_source_sha256": "016362357dca171d60dc4bc97ca6e72e343f997496715c2ccaaa6d259e76b563",
+  "service_input_sha256": "016362357dca171d60dc4bc97ca6e72e343f997496715c2ccaaa6d259e76b563",
+  "service_output_sha256": "5193f380e97e778ccb3f2409f8d6a637bee71a750aac3658364f30db934a2eed",
+  "delivered_source_unchanged": true,
+  "zip_entries": 43,
+  "byte_identical_zip_entries": 41,
+  "changed_xml_parts": {
+    "word/document.xml": 3639,
+    "word/footnotes.xml": 1
+  },
+  "every_xml_tag_text_tail_and_non_author_attribute_unchanged": true,
+  "zip_member_metadata_differences": [],
+  "revision_authors_before": {
+    "Nik K": 69,
+    "Codex": 3297,
+    "Alex Ti": 50,
+    "Арендатор": 274
+  },
+  "revision_authors_after": {
+    "nix": 3640,
+    "Alex Ti": 50
+  },
+  "comments_before": {
+    "Alex Ti": 14,
+    "Арендатор": 168,
+    "Nik K": 14,
+    "Codex": 27
+  },
+  "comments_after": {
+    "Alex Ti": 14,
+    "Арендатор": 168,
+    "Nik K": 14,
+    "Codex": 27
+  },
+  "comment_parts": {
+    "word/comments.xml": {
+      "byte_identical": true,
+      "sha256": "fc4fbe861d14f17785838955543b5e7692d6f63cd309bff7277254635dc3131b"
+    },
+    "word/commentsExtended.xml": {
+      "byte_identical": true,
+      "sha256": "e1ef7bf521c9bc4bb95117df4d9e5cca7dfcea2ea10daf2a673ffdeda4b0cb53"
+    },
+    "word/commentsIds.xml": {
+      "byte_identical": true,
+      "sha256": "7f6b6cd1b49ea16be50cdcc8e94ea4870f1c4e6405d1def58c52dc0d7e573ef2"
+    },
+    "word/commentsExtensible.xml": {
+      "byte_identical": true,
+      "sha256": "e14e3cccccf1f3f8ae826c12f09a1d848d9e8c0043d66d18b5dc7302a1db88c3"
+    }
+  },
+  "synthetic_regression_tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "utility_sha256": "3f4a3017a25becc3b98b0de9c56a981ddbe76ccbabedb3434a2631f9717fd4c4",
+  "test_utility_sha256": "9b0abd531527167a220e7941e1487b56b35df0c9036f06b8a916635a8f90bf88",
+  "cli_audit_sha256": "2c304a3a1ddc5a2cb44a6aff0c3d5074e5bbd7dfc76bbda0d68eaff2f8849ff6"
+}

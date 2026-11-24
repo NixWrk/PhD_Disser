@@ -1,0 +1,43 @@
+{
+  "clean": {
+    "pages": 133,
+    "all_page_texts_equal_to_inspected_render": true
+  },
+  "markup": {
+    "pages": 196,
+    "all_page_texts_equal_to_inspected_render": true
+  },
+  "checked_at_utc": "2026-11-09T16:18:25.598521+00:00",
+  "output_sha256": "d20b0524ba646b77d275de35ffc88c73a37f28343198d3f8b070311f62c722f6",
+  "source_unchanged": true,
+  "new_comment_ids": "K01–K15",
+  "original_comments": 223,
+  "new_comments": 15,
+  "tracked_text_replacements": 3,
+  "new_change_author": "nix",
+  "all_new_comments_detected_in_markup_pdf": true,
+  "all_page_overviews_inspected": true,
+  "detailed_clean_pages_inspected": [
+    1,
+    2,
+    3,
+    15,
+    73,
+    74,
+    83
+  ],
+  "detailed_markup_pages_inspected": [
+    22,
+    100,
+    123,
+    126
+  ],
+  "word_opened_final_copy": true,
+  "word_comments": 238,
+  "word_math_objects": 137,
+  "agent_sources": {
+    "findings.json": "4772bd4eb75b8ab0c879483e7456eb487c17047d994f5b971c0982fa56a74801",
+    "summary.md": "385d00980b4618efd08186070f0d7ce45f7b251f5487eddeda6e90b5cb4f4190",
+    "coverage.md": "2e5a499de23c1614b3c95b133c8b399f2ce59657197643a7f1f2fdcac94689dd"
+  }
+}

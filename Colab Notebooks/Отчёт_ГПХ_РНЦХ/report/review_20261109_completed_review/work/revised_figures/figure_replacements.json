@@ -1,0 +1,483 @@
+{
+  "215": {
+    "source_p": 215,
+    "figure": 1,
+    "action": "replace_image",
+    "imagefile": "figure_01_materials_sequence.png",
+    "oldsha": "c649fe6fbb09ddc3e5978de715883f2d4dde3ad0e3d817a962bcd664e210ef72",
+    "newsha": "8521b516d531ef4602dfa287786226e88645f92088e7e78389ad92123f630d59",
+    "imagefile_base": "mapping_directory",
+    "source_snapshot": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/author_review_snapshot.docx",
+    "source_snapshot_sha256": "fe6b9b4e2c39df3a0256b69274a983f5e567c35109619f6eea462f72cc7cc686",
+    "source_media": "word/media/image1.png",
+    "dimensions_px": [
+      2200,
+      1203
+    ],
+    "caption_p": 216,
+    "caption_action": "keep",
+    "svgfile": "figure_01_materials_sequence.svg",
+    "svg_sha256": "081899491a95d36380279feea0d74a312fd2c78055d39ef0232ac8d402f3f3ab",
+    "label_changes": [
+      {
+        "before": "Импеданс и ЭКГ",
+        "after": "ТТРКГ, боковые сигналы и ЭКГ"
+      },
+      {
+        "before": "Монтаж, протокол, номер записи",
+        "after": "Расположение электродов и протокол"
+      },
+      {
+        "before": null,
+        "after": "При динамической КТ — запись ЭКГ"
+      },
+      {
+        "before": null,
+        "after": "Номер записи; отдельный сеанс после КТ"
+      }
+    ],
+    "checks": {
+      "original_pixel_dimensions_preserved": true,
+      "nontext_svg_geometry_unchanged": true,
+      "baseline_svg_raster_matches_old_png": true,
+      "original_pixels_sha256": "25db9f2ecac2a220c091d36ac3f12b2dda5823d33c19ff7af6a24dbfb871b13b",
+      "visual_check": "Надписи читаются, обрезанных строк и наложений не обнаружено.",
+      "scientific_numbers_unchanged": true
+    },
+    "evidence": {
+      "path_base": "repository_root",
+      "source_svg": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/revision_20261029_local_edits/figures/V01_materials_sequence_ct_anatomy.svg",
+      "source_svg_sha256": "0300bfe07dfb6d23e7db251cd0cb7c1b07d2414f239e2a87b8bd36620ab2f9a0",
+      "nontext_svg_sha256": "8e7018c959280d302894b8c1815a3cf8b1c33402533a0e9c3c69a46f5840537a",
+      "generator": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/revision_20261029_author_review/tools/render_visuals.cjs",
+        "sha256": "0828a46bd4d81977f7294b0c58be2900eab99c86f7c1622be98bd292f455cc29"
+      },
+      "renderer": "sharp 0.35.5",
+      "resolves_comment": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/work/agent_remaining_language_apply.json",
+        "sha256": "1ba4f4135167fd752c3b1f397f660ad79b8d522176d74e7ef2ae8a3fe5e0a79c",
+        "p": 215
+      },
+      "note": "ЭКГ при динамической КТ подтверждена авторским комментарием 375 к P214; регистрация ТТРКГ и боковых сигналов относится к отдельному последующему сеансу. Формы блоков и связи сохранены."
+    },
+    "unresolved": []
+  },
+  "257": {
+    "source_p": 257,
+    "figure": 4,
+    "action": "replace_image",
+    "imagefile": "figure_04_electrode_arrangements.png",
+    "oldsha": "2ee8548e3c4b80158ccb18ff9d2b3799e9eed93a599cdc48eb79331009b20c2b",
+    "newsha": "3b4b7ce7e5390e3b49e7441dfb47cad9805ab4c8ee353268270f438b717a3fe9",
+    "imagefile_base": "mapping_directory",
+    "source_snapshot": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/author_review_snapshot.docx",
+    "source_snapshot_sha256": "fe6b9b4e2c39df3a0256b69274a983f5e567c35109619f6eea462f72cc7cc686",
+    "source_media": "word/media/image4.png",
+    "dimensions_px": [
+      2200,
+      1379
+    ],
+    "caption_p": 258,
+    "caption_action": "keep",
+    "svgfile": "figure_04_electrode_arrangements.svg",
+    "svg_sha256": "840d016bc72228592a3bb8a318a5fd5beda220f0d495f281f8402cd98a60d1ea",
+    "label_changes": [
+      {
+        "before": "Перекрёстная боковая установка",
+        "after": "Взаимно перпендикулярные боковые сборки"
+      },
+      {
+        "before": "Два канала — две боковые оси",
+        "after": "Два канала — две боковые сборки"
+      },
+      {
+        "before": "В кресте ТТРКГ отсутствует",
+        "after": "ТТРКГ в этой пробе не регистрировали"
+      }
+    ],
+    "checks": {
+      "original_pixel_dimensions_preserved": true,
+      "nontext_svg_geometry_unchanged": true,
+      "baseline_svg_raster_matches_old_png": true,
+      "original_pixels_sha256": "5945bb594f18d6b3b4376df3579aac8372e8f25c645518694929562af50cdc2b",
+      "visual_check": "Надписи читаются, обрезанных строк и наложений не обнаружено.",
+      "scientific_numbers_unchanged": true
+    },
+    "evidence": {
+      "path_base": "repository_root",
+      "source_svg": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/revision_20261029_author_review/figures/V02_measurement_setup.svg",
+      "source_svg_sha256": "7c9ae7329a2aa0276f7be468f2c79c3dc40d17ea89773b08cf55bdf13f9cbfab",
+      "nontext_svg_sha256": "e499c9bc837a6975db1b7f8ff9f2492d894e9cc41aa9ae1c4c357cd20bf320a8",
+      "generator": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/revision_20261029_author_review/tools/render_visuals.cjs",
+        "sha256": "0828a46bd4d81977f7294b0c58be2900eab99c86f7c1622be98bd292f455cc29"
+      },
+      "renderer": "sharp 0.35.5",
+      "resolves_comment": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/work/agent_remaining_language_apply.json",
+        "sha256": "1ba4f4135167fd752c3b1f397f660ad79b8d522176d74e7ef2ae8a3fe5e0a79c",
+        "p": 257
+      },
+      "note": "Две взаимно перпендикулярные боковые сборки относятся к исторической пробе без ТТРКГ. Уточнение не ограничивает новую постановку с двумя боковыми измерениями и ТТРКГ; положения контактов, обозначения и расстояния сохранены."
+    },
+    "unresolved": []
+  },
+  "538": {
+    "source_p": 538,
+    "figure": 17,
+    "action": "replace_image",
+    "imagefile": "figure_17_tissue_contributions.png",
+    "oldsha": "4659c59a8b03bc370c931fd473d2a63321608d99968d3f9087bd03453b5b3b8c",
+    "newsha": "945c6e9cd1b240fceab69e69f29fc86095757d1651c5a245f1caddaf49e44969",
+    "imagefile_base": "mapping_directory",
+    "source_snapshot": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/author_review_snapshot.docx",
+    "source_snapshot_sha256": "fe6b9b4e2c39df3a0256b69274a983f5e567c35109619f6eea462f72cc7cc686",
+    "source_media": "word/media/image17.png",
+    "dimensions_px": [
+      2150,
+      1495
+    ],
+    "caption_p": 539,
+    "caption_action": "apply_existing_replace",
+    "caption_source": {
+      "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/work/agent_eit_apply.json",
+      "sha256": "4561228465d0c3914a5f353bfed30769204446430cd8f2cd1d7986c47ff08cc3",
+      "json_pointer": "/REPLACE/539"
+    },
+    "label_changes": [
+      {
+        "before": "Мягкий фон",
+        "after": "Мягкотканный фон",
+        "locations": [
+          "Внутренняя легенда первой панели",
+          "Общая легенда"
+        ]
+      }
+    ],
+    "checks": {
+      "original_pixel_dimensions_preserved": true,
+      "scientific_numbers_unchanged": true,
+      "numeric_artist_sha256_before": "94e2dcf839d534a31b6610df41e261138b3118c62407c591c4e1a869fde1e008",
+      "numeric_artist_sha256_after": "94e2dcf839d534a31b6610df41e261138b3118c62407c591c4e1a869fde1e008",
+      "visual_check": "Надписи читаются, обрезанных строк и наложений не обнаружено.",
+      "physiology_recalculated": false,
+      "raw_inputs_rewritten": false,
+      "trace_count": 12,
+      "total_points": 1752,
+      "baseline_primary_plot_pixels_exact": true,
+      "outside_two_legend_pixels_exact": true,
+      "unchanged_pixels_sha256": "1e15538e3adb0bb1cdd4acb8f445666dc5210654e09ed9bb27b6b181112f5e72",
+      "legend_rectangles_xyxy": [
+        [
+          330,
+          0,
+          1000,
+          60
+        ],
+        [
+          1489,
+          57,
+          2105,
+          187
+        ]
+      ]
+    },
+    "reference_numbers": {
+      "windows": [
+        {
+          "label": "02-A",
+          "record": "02",
+          "interval_s": [
+            36,
+            44
+          ],
+          "first_frame_1based": 721,
+          "last_frame_1based": 881,
+          "points_per_curve": 161,
+          "curve_order": [
+            "Мягкотканный фон",
+            "Лёгкие",
+            "Сердечная область"
+          ],
+          "time_s_sha256": "d0edbce242f595b7e3b925a8e3716ee5d9a3b1cc9c1beec5dd5756dbe6d33ab5",
+          "values_mohm_sha256": "c96b25961bf6bf382ceb5dc5ec1d25a952fb29a23478540f40de803b96eae858"
+        },
+        {
+          "label": "02-B",
+          "record": "02",
+          "interval_s": [
+            51,
+            59
+          ],
+          "first_frame_1based": 1021,
+          "last_frame_1based": 1181,
+          "points_per_curve": 161,
+          "curve_order": [
+            "Мягкотканный фон",
+            "Лёгкие",
+            "Сердечная область"
+          ],
+          "time_s_sha256": "4c6f636ad364f1b8d886ff5745a21f2f3bbade1241e6be856486a458f57f9b8c",
+          "values_mohm_sha256": "63daf150e2816e1d8ed35979bcfaea7ad026cebcd04d4accb3dfc97e4881b04a"
+        },
+        {
+          "label": "04-A",
+          "record": "04",
+          "interval_s": [
+            19,
+            25
+          ],
+          "first_frame_1based": 381,
+          "last_frame_1based": 501,
+          "points_per_curve": 121,
+          "curve_order": [
+            "Мягкотканный фон",
+            "Лёгкие",
+            "Сердечная область"
+          ],
+          "time_s_sha256": "80f26eee286dc067eb143a6af8f96c39e3848216d0b6730cac3197298ae25460",
+          "values_mohm_sha256": "dfc5d496aa0f19cf98768f948b9bb3748b87089b726e6a6cbb98fae94077fa67"
+        },
+        {
+          "label": "04-B",
+          "record": "04",
+          "interval_s": [
+            30,
+            37
+          ],
+          "first_frame_1based": 601,
+          "last_frame_1based": 741,
+          "points_per_curve": 141,
+          "curve_order": [
+            "Мягкотканный фон",
+            "Лёгкие",
+            "Сердечная область"
+          ],
+          "time_s_sha256": "f298c4d1bdc2b02d16d46f5f3ece5755ed95913a5af87d396acd202745a93225",
+          "values_mohm_sha256": "b1e755d54e20c57707f6ef1f4517802e454113d0761ff77fb5065b196151af3f"
+        }
+      ]
+    },
+    "evidence": {
+      "path_base": "repository_root",
+      "inputs": [
+        {
+          "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/patient_v3/nix_july_02_conditional_band.mat",
+          "sha256": "438c18902acbacaab06b74aee947fbdaae85d6d7f26acef8561ae148a158d5dc"
+        },
+        {
+          "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/patient_v3/nix_july_04_conditional_band.mat",
+          "sha256": "68b0dd098d0da4b8c16d22c6dc3e152c648a4245f394545f88f053f851c25427"
+        }
+      ],
+      "source_completion": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/patient_v3/completion.local.json",
+        "sha256": "29a1cba88debf695702f4446800bd840931c9234124d08511cfbbce6ed9e065a"
+      },
+      "generator": {
+        "path": "MATLAB_TRKG4_real_subjects/tools/pulmovista_patient_figures.py",
+        "sha256": "ee1e5339e298519fc9622a3a43ed886b6955842af4b37400cd276919d1a25096",
+        "lines": "49–72",
+        "selected_plot_ast_sha256": "03814058c147b50382e048f8cc34c9e91d52e4225cf98937be195c6bf78431f3"
+      },
+      "layout_generator": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/revision_20261029_author_review/tools/enlarge_final_three.py",
+        "sha256": "4d0397e073fcc1b08e3d659e88325d4c87f260c9228c444185b0dd5396269d37",
+        "lines": "141–163",
+        "selected_layout_ast_sha256": "9f8d86b2eb7e6b550eb5a56375ed851fbe4f9f9e8d958f271414f82b60e1216a"
+      },
+      "primary_png": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/patient_v3/conditional_band_projection.png",
+        "sha256": "ee60fc3b2861f022960a34108c2ca1b666c0df786fa69080a3d2eb9c1cde0518"
+      },
+      "runtime": {
+        "python": "3.13.6",
+        "matplotlib": "3.10.8",
+        "numpy": "2.4.3"
+      },
+      "resolves_comment": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/work/agent_eit_apply.json",
+        "sha256": "4561228465d0c3914a5f353bfed30769204446430cd8f2cd1d7986c47ff08cc3",
+        "p": 538
+      },
+      "frame_indices": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/patient_v3/plateau_diagnostics.local.json",
+        "sha256": "d2cc7b2f1c372339f5c32af60a687711791ee664e0134d8d85b8d59f36874067"
+      },
+      "plotting": "Штатный выбор окон по arange(N)/20; X — сохранённый times_s; Y — строки 0, 1 и 3 contributions_ohm, умноженные на 1000 для перевода Ом в мОм. Обработка сигналов и решение обратной задачи не повторялись.",
+      "array_hash_encoding": "SHA-256 непрерывных массивов little-endian float64: time_s — N; values_mohm — 3×N, C-order, порядок кривых указан для каждого окна."
+    },
+    "unresolved": []
+  },
+  "548": {
+    "source_p": 548,
+    "figure": 18,
+    "action": "replace_image",
+    "imagefile": "figure_18_geometry_conductivity.png",
+    "oldsha": "4af36cf17afec3c917ed16c0e780e9ace0d255ea3a1d2b0bdebe4a17684d9230",
+    "newsha": "e064b732b2321805c028bdcc3b75aec13dbf9b0685721b7a376f04bfd92a0c50",
+    "imagefile_base": "mapping_directory",
+    "source_snapshot": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/author_review_snapshot.docx",
+    "source_snapshot_sha256": "fe6b9b4e2c39df3a0256b69274a983f5e567c35109619f6eea462f72cc7cc686",
+    "source_media": "word/media/image18.png",
+    "dimensions_px": [
+      2540,
+      1768
+    ],
+    "caption_p": 549,
+    "caption_action": "apply_existing_replace",
+    "caption_source": {
+      "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/work/agent_eit_apply.json",
+      "sha256": "4561228465d0c3914a5f353bfed30769204446430cd8f2cd1d7986c47ff08cc3",
+      "json_pointer": "/REPLACE/549"
+    },
+    "label_changes": [
+      {
+        "location": "Заголовок",
+        "after": "Влияние ошибочной оценки проводимостей\nна объёмный пересчёт ТТРКГ"
+      },
+      {
+        "location": "Легенда",
+        "after": [
+          "Исходный коэффициент",
+          "Остаток: фон и лёгкие (S2)",
+          "Остаток: фон, лёгкие и сердце (S3)"
+        ]
+      },
+      {
+        "location": "Пояснение под панелями",
+        "after": "S2: свободны ρ мягкотканного фона и лёгких; ρ сердца фиксировано.\nS3: свободны ρ мягкотканного фона, лёгких и сердечной области. Истинные Δρ = 0.\nОбщие относительные веса исходной STL; учёт численного расхождения объёмов.\nШум не задан; оценки не приняты как свойства тканей. Шкалы панелей различаются."
+      }
+    ],
+    "checks": {
+      "original_pixel_dimensions_preserved": true,
+      "scientific_numbers_unchanged": true,
+      "numeric_artist_sha256_before": "35bf59b250c3b975c7dea6e9876142bd73112d2f025ef92716fce3073f53b50e",
+      "numeric_artist_sha256_after": "35bf59b250c3b975c7dea6e9876142bd73112d2f025ef92716fce3073f53b50e",
+      "visual_check": "Надписи читаются, обрезанных строк и наложений не обнаружено.",
+      "physiology_recalculated": false,
+      "raw_inputs_rewritten": false,
+      "bars_count": 18,
+      "axes_ticks_unchanged": true,
+      "baseline_reproduction_pixels_exact": true,
+      "numeric_labels_unchanged": true
+    },
+    "reference_numbers": {
+      "unit": "мОм/мл",
+      "bar_order": "Для каждой панели: исходные STL, G1, L1; затем S2 для STL, G1, L1; затем S3 для STL, G1, L1.",
+      "panels": [
+        {
+          "scenario": "Д4",
+          "shape_order": [
+            "STL",
+            "G1",
+            "L1"
+          ],
+          "bars_in_source_order": [
+            0.17541621651437914,
+            -0.14163972000021072,
+            0.023566616727556344,
+            -1.1255555764897442,
+            0.7777804884065695,
+            -0.8265915483036758,
+            -0.12934798928945535,
+            -0.0639444913278217,
+            -0.2841745818067384
+          ]
+        },
+        {
+          "scenario": "О-STL",
+          "shape_order": [
+            "STL",
+            "G1",
+            "L1"
+          ],
+          "bars_in_source_order": [
+            1.294386887195358,
+            0.7765774204184072,
+            0.9067621543917668,
+            -13.459413508169874,
+            -9.252965978048184,
+            -10.934691113250295,
+            -1.00581574135944,
+            0.22757136269108852,
+            -1.083964964297899
+          ]
+        }
+      ],
+      "displayed_labels_in_source_order": [
+        "+0.1754",
+        "-0.1416",
+        "+0.02357",
+        "-1.126",
+        "+0.7778",
+        "-0.8266",
+        "-0.1293",
+        "-0.06394",
+        "-0.2842",
+        "+1.294",
+        "+0.7766",
+        "+0.9068",
+        "-13.46",
+        "-9.253",
+        "-10.93",
+        "-1.006",
+        "+0.2276",
+        "-1.084"
+      ]
+    },
+    "evidence": {
+      "path_base": "repository_root",
+      "inputs": [
+        {
+          "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/shape_electrical_comparison_v1/target_chain_effective_geometry.csv",
+          "sha256": "e4d6433603749115491f1f9dbfcfe9d2136f24091cbbe3c45dafa12307d7cd59"
+        },
+        {
+          "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/shape_electrical_comparison_v1/cross_inversion.csv",
+          "sha256": "7f5df01433e7f03333ea82cd3fc3888734ad1f8f581678baa52944e2acd48583"
+        },
+        {
+          "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/pulmovista_check_20261028/local/shape_electrical_comparison_v1/geometry_to_tissue_leakage.csv",
+          "sha256": "71a121d585861b4e7511490dba3bc56403739867a247dad67849ed7e5797530e"
+        }
+      ],
+      "generator": {
+        "path": "MATLAB_TRKG4_real_subjects/tools/heart_shape_electrical_comparison.py",
+        "sha256": "209ab0c2f42c10943b24794f58734a9f734cd03e96fc3c5873473591226fb0b2",
+        "function": "figures",
+        "lines": "917–930",
+        "selected_plot_ast_sha256": "192dfeaa7294a46d98203932c564cec3590c1c8b513d072761bc90771454902c",
+        "execution": "Выполнен только блок построения двух панелей; FEM и обратные расчёты не запускались."
+      },
+      "reader_label_generator": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/revision_20261028/tools/prepare_reader_motion_figures.py",
+        "sha256": "696803af9bc523d0c5b4d1c374aadba8812d135d788cc43adf59094702fd0d2a",
+        "function": "edit_chain"
+      },
+      "source_manifest": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/revision_20261028/reviews/motion_figure_edits.json",
+        "sha256": "a6c638059f712d9437c7e8d7516f7e3da7270471be3f5db094712d071166f3c8"
+      },
+      "runtime": {
+        "python": "3.13.6",
+        "matplotlib": "3.10.8",
+        "numpy": "2.4.3"
+      },
+      "resolves_comment": {
+        "path": "Colab Notebooks/Отчёт_ГПХ_РНЦХ/report/review_20261109_completed_review/work/agent_eit_apply.json",
+        "sha256": "4561228465d0c3914a5f353bfed30769204446430cd8f2cd1d7986c47ff08cc3",
+        "p": 548
+      },
+      "historical_generator_selection": {
+        "path": "MATLAB_TRKG4_real_subjects/tools/heart_shape_electrical_comparison.py",
+        "sha256": "209ab0c2f42c10943b24794f58734a9f734cd03e96fc3c5873473591226fb0b2",
+        "function": "figures",
+        "selected_block": "last_two",
+        "selected_ast_sha256": "7680333a8c21f3111400d8c886c5b0f980897be5fcb5becce25a4d3557160eb4"
+      }
+    },
+    "unresolved": []
+  }
+}

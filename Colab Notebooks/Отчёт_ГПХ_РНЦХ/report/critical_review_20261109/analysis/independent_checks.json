@@ -1,0 +1,706 @@
+{
+  "scope": "Independent arithmetic on saved inputs, not FEM rerun or physiological validation",
+  "checks": [
+    {
+      "name": "У1 eta",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 V",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 rho",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 interval",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 baseline RMSE",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 condition",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 target QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 roots QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 0.0",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 115.68763623046875",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 231.3752724609375",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 347.0629086914062",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 352.15267528189963",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 462.750544921875",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 549.5162720947266",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 578.4381811523438",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 578.7039347186582",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 607.360090209961",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 694.1258173828124",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash QRS_onset 809.8134536132812",
+      "passed": true
+    },
+    {
+      "name": "У1 target T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 no root T_end",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 0.0",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 115.68763623046875",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 231.3752724609375",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 347.0629086914062",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 352.15267528189963",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 462.750544921875",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 549.5162720947266",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 578.4381811523438",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 578.7039347186582",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 607.360090209961",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 694.1258173828124",
+      "passed": true
+    },
+    {
+      "name": "У1 direct node hash T_end 809.8134536132812",
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 001 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 001 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 001 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 001 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 001 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 001 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 006 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 006 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 006 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 006 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 006 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 endpoint aggregation 006 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У1 9 settings ranges",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 eta",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 V",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 rho",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 interval",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 baseline RMSE",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 condition",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 target QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 no root QRS_onset",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 0.0",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 130.09187316145776",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 260.1837463229155",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 390.2756194843732",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 520.367492645831",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 617.9363975169242",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 650.4593658072887",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 682.9823340976532",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 780.5512389687464",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash QRS_onset 1040.734985291662",
+      "passed": true
+    },
+    {
+      "name": "У2 target T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 no root T_end",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 0.0",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 130.09187316145776",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 260.1837463229155",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 390.2756194843732",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 520.367492645831",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 617.9363975169242",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 650.4593658072887",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 682.9823340976532",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 780.5512389687464",
+      "passed": true
+    },
+    {
+      "name": "У2 direct node hash T_end 1040.734985291662",
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 003 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 003 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 003 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 003 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 003 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 003 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 010 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 010 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 010 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 010 QRS_onset",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 010 T_end",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 endpoint aggregation 010 R_peak",
+      "max_abs_difference": 0.0,
+      "tolerance": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "У2 9 settings ranges",
+      "max_abs_difference": 1.1368683772161603e-13,
+      "tolerance": 1e-08,
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "subjects": [
+    {
+      "participant": "У1",
+      "V_ml": [
+        579.675730118203,
+        352.15267528189963
+      ],
+      "eta": [
+        [
+          0.0004824929794234589,
+          -0.02718104204479371
+        ],
+        [
+          -0.00032340464957983687,
+          -0.1675900384472803
+        ]
+      ],
+      "rho_ohm_m": [
+        [
+          2.1713922507404835,
+          97.31850376394463
+        ],
+        [
+          2.169643035812729,
+          84.57004678466092
+        ]
+      ],
+      "DH_ml": 227.52305483630334,
+      "SV0_ml": 113.76152741815167,
+      "SVk_ml": 199.07290872294683,
+      "joint_linear_dV_ml": [
+        6.169665573513872,
+        -1128.1217421443812
+      ],
+      "joint_linear_V_ml": [
+        584.6078467258576,
+        -549.6835609920374
+      ],
+      "joint_linear_SV0_ml": 567.1457038589475,
+      "joint_linear_SVk_ml": 992.4563031043565,
+      "original_KV_ohm_ml": -0.0004278422101894828,
+      "effective_KV_after_lateral_coupling_ohm_ml": -8.581918719288847e-05,
+      "omitted_lateral_volume_deltaZ_ohm": [
+        [
+          -0.00019214714892593643,
+          -3.6288097522479244e-05
+        ],
+        [
+          0.035134056102646395,
+          0.006635269174379065
+        ]
+      ],
+      "SV0_derivatives_ml_per_ohm_contrast_lateral140_lateral60_TT": [
+        2547.172011540965,
+        143.989411781886,
+        -1168.655144565002
+      ],
+      "SV0_change_for_1_milliohm_contrast_error_ml": [
+        2.547172011540965,
+        0.14398941178188598,
+        -1.168655144565002
+      ],
+      "TT_endpoint_contrasts_ohm": [
+        0.1376980134220117,
+        0.08941770103686367
+      ],
+      "TT_contrast_difference_ohm": -0.048280312385148044,
+      "alternate_TT_U1_only_SV0_ml": 170.18456286826031,
+      "alternate_TT_U1_only_SVk_ml": 297.8083779184743,
+      "direct_checks": [
+        {
+          "endpoint": "QRS_onset",
+          "roots_ml": [
+            578.7622754204643
+          ],
+          "min_model_ohm": 75.54296534513043,
+          "max_model_ohm": 75.77124887583983,
+          "target_ohm": 75.69147334752361
+        },
+        {
+          "endpoint": "T_end",
+          "roots_ml": [],
+          "min_model_ohm": 75.29472509309106,
+          "max_model_ohm": 75.52340728740897,
+          "target_ohm": 75.5537753341016
+        }
+      ],
+      "lateral_nonlinearity": [
+        {
+          "endpoint": "QRS_onset",
+          "V_ml": 578.4381811523438,
+          "measured_deltaZb_ohm": [
+            -0.0020178463353755505,
+            0.02083933981648703
+          ],
+          "direct_deltaZb_at_fixed_V0_ohm": [
+            -0.002203056664384917,
+            0.02076667455727943
+          ],
+          "residual_to_measured_deltaZb_ohm": [
+            -0.00018521032900936651,
+            -7.266525920759936e-05
+          ],
+          "direct_deltaZT_at_fixed_V0_ohm": -0.0022224674252981913,
+          "linear_TT_material_term_ohm": -0.0018304436829878895,
+          "direct_minus_linear_TT_material_ohm": -0.0003920237423103018
+        },
+        {
+          "endpoint": "T_end",
+          "V_ml": 578.4381811523438,
+          "measured_deltaZb_ohm": [
+            -0.10543040572714335,
+            -0.05745421063369865
+          ],
+          "direct_deltaZb_at_fixed_V0_ohm": [
+            -0.11222444483016858,
+            -0.06019578511232737
+          ],
+          "residual_to_measured_deltaZb_ohm": [
+            -0.006794039103025229,
+            -0.0027415744786287236
+          ],
+          "direct_deltaZT_at_fixed_V0_ohm": -0.25121510542396663,
+          "linear_TT_material_term_ohm": -0.23687242375522652,
+          "direct_minus_linear_TT_material_ohm": -0.014342681668740115
+        }
+      ]
+    },
+    {
+      "participant": "У2",
+      "V_ml": [
+        373.87462801209074,
+        -756.0823122670917
+      ],
+      "eta": [
+        [
+          0.00013336585795582434,
+          -0.06383582882419922
+        ],
+        [
+          -0.0003010307892224527,
+          -0.45253544430125836
+        ]
+      ],
+      "rho_ohm_m": [
+        [
+          1.2533718450676532,
+          93.81589590940037
+        ],
+        [
+          1.2528275027792806,
+          63.60134972184375
+        ]
+      ],
+      "DH_ml": 1129.9569402791824,
+      "SV0_ml": 564.9784701395912,
+      "SVk_ml": 940.487031228121,
+      "joint_linear_dV_ml": [
+        157.29230315295445,
+        799.8929434376829
+      ],
+      "joint_linear_V_ml": [
+        807.7516689602431,
+        1450.3523092449716
+      ],
+      "joint_linear_SV0_ml": -321.3003201423642,
+      "joint_linear_SVk_ml": -534.8500875594015,
+      "original_KV_ohm_ml": -0.00013616375212359663,
+      "effective_KV_after_lateral_coupling_ohm_ml": 0.00023943203146878153,
+      "omitted_lateral_volume_deltaZ_ohm": [
+        [
+          0.012725458004472579,
+          0.002431573953712286
+        ],
+        [
+          0.06471393612878763,
+          0.012365505546256553
+        ]
+      ],
+      "SV0_derivatives_ml_per_ohm_contrast_lateral140_lateral60_TT": [
+        31957.012791202054,
+        -10363.755405152395,
+        -3672.0492216323996
+      ],
+      "SV0_change_for_1_milliohm_contrast_error_ml": [
+        31.957012791202054,
+        -10.363755405152395,
+        -3.6720492216324
+      ],
+      "TT_endpoint_contrasts_ohm": [
+        0.12697661863281154,
+        0.12228755217990558
+      ],
+      "TT_contrast_difference_ohm": -0.0046890664529059545,
+      "alternate_TT_U1_only_SV0_ml": null,
+      "alternate_TT_U1_only_SVk_ml": null,
+      "direct_checks": [
+        {
+          "endpoint": "QRS_onset",
+          "roots_ml": [],
+          "min_model_ohm": 64.25426967000408,
+          "max_model_ohm": 64.33937425840627,
+          "target_ohm": 64.3662072929868
+        },
+        {
+          "endpoint": "T_end",
+          "roots_ml": [],
+          "min_model_ohm": 63.909194073369335,
+          "max_model_ohm": 64.00049184830445,
+          "target_ohm": 64.23923067435399
+        }
+      ],
+      "lateral_nonlinearity": [
+        {
+          "endpoint": "QRS_onset",
+          "V_ml": 650.4593658072887,
+          "measured_deltaZb_ohm": [
+            -0.0009924211982526021,
+            0.009712254135235774
+          ],
+          "direct_deltaZb_at_fixed_V0_ohm": [
+            -0.0011406999074381474,
+            0.00967673151184556
+          ],
+          "residual_to_measured_deltaZb_ohm": [
+            -0.0001482787091855453,
+            -3.5522623390214086e-05
+          ],
+          "direct_deltaZT_at_fixed_V0_ohm": -0.03716315548780358,
+          "linear_TT_material_term_ohm": -0.03604805797190187,
+          "direct_minus_linear_TT_material_ohm": -0.0011150975159017057
+        },
+        {
+          "endpoint": "T_end",
+          "V_ml": 650.4593658072887,
+          "measured_deltaZb_ohm": [
+            -0.04739329866683301,
+            -0.03386177413700539
+          ],
+          "direct_deltaZb_at_fixed_V0_ohm": [
+            -0.055509519684349584,
+            -0.03582184884581352
+          ],
+          "residual_to_measured_deltaZb_ohm": [
+            -0.008116221017516571,
+            -0.0019600747088081294
+          ],
+          "direct_deltaZT_at_fixed_V0_ohm": -0.37695741672518324,
+          "linear_TT_material_term_ohm": -0.3168838533312257,
+          "direct_minus_linear_TT_material_ohm": -0.06007356339395753
+        }
+      ]
+    }
+  ]
+}

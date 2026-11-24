@@ -1,0 +1,32 @@
+{
+  "schema_valid": true,
+  "anchors_and_quotes_valid": true,
+  "replacement_old_valid": true,
+  "source_paths_exist": true,
+  "source_snapshot_sha256": "5148aed478895c72e44793059c679d52a8226b664fe12f87d797631bb6e94777",
+  "findings": 15,
+  "priorities": {
+    "major": 4,
+    "minor": 7,
+    "editorial": 4
+  },
+  "replacements": 4,
+  "reader_text_privacy_errors": [],
+  "summary_words": 612,
+  "gost_amendment_coverage_updated": true,
+  "delivery_ready": true,
+  "deliverables": {
+    "findings.json": {
+      "bytes": 89056,
+      "sha256": "4772bd4eb75b8ab0c879483e7456eb487c17047d994f5b971c0982fa56a74801"
+    },
+    "summary.md": {
+      "bytes": 9067,
+      "sha256": "385d00980b4618efd08186070f0d7ce45f7b251f5487eddeda6e90b5cb4f4190"
+    },
+    "coverage.md": {
+      "bytes": 23240,
+      "sha256": "2e5a499de23c1614b3c95b133c8b399f2ce59657197643a7f1f2fdcac94689dd"
+    }
+  }
+}
