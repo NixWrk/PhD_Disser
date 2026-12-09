@@ -1,0 +1,5 @@
+set_id,posture,method,selection,n_requested,n_unique,rmse_ml,n_unique_primary_5pct,linear_rmse_ml,replay_delta_Z_ohm,replay_delta_volume_ml,plan_sha256
+seated_ref,seated,arm_only,post_hoc_range_after_primary_results,3,3,31.015396066621296,2,30.947560316402196,5.542233338928781e-13,0.0,63fbd54a08db5b6faa9498d565c3f07af99ed4afe1639e5e70f0bc2031239951
+seated_h1p5,seated,arm_only,post_hoc_range_after_primary_results,3,3,3.4800166143670737,1,4.839015349751841,7.958078640513122e-13,0.0,63fbd54a08db5b6faa9498d565c3f07af99ed4afe1639e5e70f0bc2031239951
+lying_ref,lying,arm_only,post_hoc_range_after_primary_results,3,2,,2,63.95771780544595,9.947598300641403e-14,0.0,63fbd54a08db5b6faa9498d565c3f07af99ed4afe1639e5e70f0bc2031239951
+lying_h1p5,lying,arm_only,post_hoc_range_after_primary_results,3,2,,1,243.8188192292753,1.4210854715202004e-13,0.0,63fbd54a08db5b6faa9498d565c3f07af99ed4afe1639e5e70f0bc2031239951
