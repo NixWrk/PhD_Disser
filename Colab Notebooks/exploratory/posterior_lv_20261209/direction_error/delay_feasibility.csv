@@ -1,0 +1,9 @@
+set_id,clock,scan_min_ms,scan_max_ms,max_abs_ecg_lead_difference_ms,dz21_min_within_lead_span_mohm,dz21_max_within_lead_span_mohm,n_shifts_all_roots_and_directions,phase21_in_range_nearest_shift_ms,phase21_in_range_crosses_rr_boundary,all_roots_and_directions_nearest_shift_ms,all_roots_and_directions_crosses_rr_boundary,same_rr_all_roots_and_directions_nearest_shift_ms,same_rr_all_roots_and_directions_crosses_rr_boundary
+lying_ref,percent_rr,-100,100,4.0,-75.28398804787176,-69.09167157646912,0,-42,True,,,,
+lying_h1p5,percent_rr,-100,100,4.0,-75.28398804787176,-69.09167157646912,11,-47,True,-54,True,,
+lying_ref,ms_from_qrs,-100,100,4.0,-36.5744998746729,-26.6774344369612,0,-11,True,,,,
+lying_h1p5,ms_from_qrs,-100,100,4.0,-36.5744998746729,-26.6774344369612,14,-16,True,-23,True,,
+seated_ref,percent_rr,-100,100,6.0,7.355036273896751,8.06073001347163,0,0,False,,,,
+seated_h1p5,percent_rr,-100,100,6.0,7.355036273896751,8.06073001347163,142,0,False,0,False,0,False
+seated_ref,ms_from_qrs,-100,100,6.0,4.060635273074567,7.018282411257552,0,0,False,,,,
+seated_h1p5,ms_from_qrs,-100,100,6.0,4.060635273074567,7.018282411257552,126,0,False,0,False,0,False
