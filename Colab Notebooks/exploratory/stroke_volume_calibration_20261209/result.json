@@ -1,0 +1,103 @@
+{
+  "status": "cross_session_partial_ranges_only",
+  "stroke_volume_error_ml": null,
+  "n_electrical_cycles": 11,
+  "input_sha256": {
+    "ct_dataset\\dataset.json": "e10c7c8378a2ec572f5a0d8b6652655f94fe6b1c40f285e5d61ea8b4b4b2c6e6",
+    "ecg_timing_audit\\exploratory\\SCV2-N-001_timing.local.npz": "9af25ca625e219c493d732da156e26ef52e4316d011b1403068d0bd6b64ebb5d",
+    "signals\\empirical_signal_manifest.json": "1f9fde561120a2b1abc2f595cce52a29be466e29c4a56e0c897445e0fa28b2c4"
+  },
+  "signal_record": "SCV2-N-001",
+  "probe_frequency_hz": 100000,
+  "band_hz": [
+    0.7,
+    12
+  ],
+  "amplitude_transfer": {
+    "whole_gain_ml_per_ohm": 696.4576320641986,
+    "lv_to_whole_range_ratio": 0.5989595130237829,
+    "lv_gain_ml_per_ohm": 417.1499241428694,
+    "windows": [
+      {
+        "cycle": 0,
+        "n_phases": 9,
+        "phases_percent": [
+          14.0,
+          23.0,
+          33.0,
+          43.0,
+          53.0,
+          62.0,
+          72.0,
+          82.0,
+          92.0
+        ],
+        "z_range_ohm": 0.1486374374670254,
+        "ct_whole_range_ml": 103.51967773437491,
+        "predicted_whole_range_ml": 103.51967773437491,
+        "ct_lv_range_ml": 62.00409576416014,
+        "predicted_lv_range_ml": 62.00409576416014,
+        "lv_range_error_ml": 0.0,
+        "ct_lv_extrema": {
+          "minimum_at_percent": 43.0,
+          "maximum_at_percent": 92.0
+        },
+        "predicted_lv_extrema": {
+          "minimum_at_percent": 33.0,
+          "maximum_at_percent": 14.0
+        }
+      },
+      {
+        "cycle": 1,
+        "n_phases": 3,
+        "phases_percent": [
+          1.0,
+          11.0,
+          21.0
+        ],
+        "z_range_ohm": 0.11514419307367048,
+        "ct_whole_range_ml": 63.1947772216796,
+        "predicted_whole_range_ml": 80.19305205403145,
+        "ct_lv_range_ml": 39.30054809570311,
+        "predicted_lv_range_ml": 48.03239140617356,
+        "lv_range_error_ml": 8.731843310470452,
+        "ct_lv_extrema": {
+          "minimum_at_percent": 21.0,
+          "maximum_at_percent": 1.0
+        },
+        "predicted_lv_extrema": {
+          "minimum_at_percent": 21.0,
+          "maximum_at_percent": 11.0
+        }
+      }
+    ]
+  },
+  "physical_volume_transfer": {
+    "scale_dimensionless": 0.20417489121414217,
+    "intervals": [
+      {
+        "cycle": 0,
+        "phase_percent": [
+          14.000000000000002,
+          43.0
+        ],
+        "original_ml": 194.57874616015573,
+        "ct_lv_decrease_ml": 39.72809432983398,
+        "scaled_ml": 39.72809432983398,
+        "error_ml": 0.0
+      },
+      {
+        "cycle": 1,
+        "phase_percent": [
+          1.0,
+          21.0
+        ],
+        "original_ml": -80.76725272705812,
+        "ct_lv_decrease_ml": 39.30054809570311,
+        "scaled_ml": -16.490645039212218,
+        "error_ml": -55.791193134915325
+      }
+    ],
+    "input_sha256": "855d31721e04fd074a8927e01e214791da8da0feab140607f4c1fe6554eb3da9"
+  }
+}
