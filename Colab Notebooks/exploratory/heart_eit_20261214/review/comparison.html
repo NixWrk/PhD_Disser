@@ -1,0 +1,164 @@
+<!doctype html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Перенос сигналов ЭИТ между записями</title><style>
+
+*{box-sizing:border-box}body{margin:0;background:#f4f4f0;color:#122d39;font:16px/1.48 'Segoe UI',sans-serif}
+main{max-width:1050px;margin:auto;padding:28px 5%}h1{font-size:clamp(23px,3vw,34px);line-height:1.15;margin:12px 0}
+header{color:#4b6067;font-size:14px}p{margin:12px 0}.lead{max-width:860px}
+input{position:absolute;opacity:0}label{cursor:pointer;display:inline-block;padding:8px 14px;border:1px solid #abb8b6;border-radius:6px;margin:6px 6px 6px 0}
+input:checked+label{background:#163c50;color:white}input:focus-visible+label{outline:3px solid #d48741}
+section{display:none}#full:checked~.full,#pairs:checked~.pairs,#trim:checked~.trim{display:block}
+.chart{padding:10px 22px 15px;background:white;border-radius:12px;margin:12px 0}
+.legend{display:flex;flex-wrap:wrap;column-gap:24px;margin-top:8px;font-size:14px}
+.legend span:before{content:'';display:inline-block;height:10px;width:18px;margin-right:6px;background:var(--c)}
+.p{--c:#04786b}.j{--c:#526f9f}.d{--c:#af6024}
+.line{display:grid;grid-template-columns:130px 1fr;align-items:center;padding:6px 0;border-bottom:1px solid #e6e9e9}
+.plot{background:linear-gradient(to right,#dfe6e5 1px,transparent 1px) left/25% 100%;border-right:1px solid #dde4de}
+.bar{background:var(--c);height:14px;width:var(--w);position:relative;margin:3px 0}
+.bar b{position:absolute;left:100%;margin-left:5px;font:600 13px/14px 'Segoe UI',sans-serif;color:var(--c)}
+.axis{margin-left:130px;display:flex;justify-content:space-between;font-size:12px;color:#51616b}
+h2{font-size:16px;margin:12px 0 0}.note{font-size:14px;color:#3a525c}a{color:#075f69}
+@media(max-width:620px){main{padding:18px 10px}.line{grid-template-columns:72px 1fr;font-size:13px}.axis{margin-left:72px}.bar b{font-size:11px;margin-left:2px}.chart{padding:10px 12px}.bar{height:13px}label{font-size:14px}}
+@media print{body{background:white}main{padding:0}input,label{display:none}.chart{padding:4px}*{print-color-adjust:exact}}
+
+</style>
+<main><header>ЭИТ · 14 декабря 2026 г. · Пять записей, два участника</header>
+<h1>Как точно можно предсказать напряжения другой записи?</h1>
+<p class="lead">Чем короче полоса, тем меньше ошибка на отложенных каналах. Стрелка ведёт от записи, где определяли пространственное распределение, к проверяемой записи. В каждой группе оценивали амплитуды по 182 каналам и проверяли на 13.</p>
+<input type="radio" name="view" id="full" checked><label for="full">Все кадры</label>
+<input type="radio" name="view" id="pairs"><label for="pairs">Между метками</label>
+<input type="radio" name="view" id="trim"><label for="trim">Без 1 с по краям</label>
+<div class="legend"><span class="j">Четыре параметра 3D-модели</span><span class="p">Пульсовая разность</span><span class="d">Пульсовая и дыхательная разности</span></div>
+<section class="full"><div class="chart"><div class="axis"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 %</span></div>
+<h2>Июль · пояс L · два высоких плато</h2>
+<div class="line"><strong>02 → 04</strong><div class="plot">
+<div class="bar j" style="--w:74.904%"><b>74,90</b></div>
+<div class="bar p" style="--w:45.622%"><b>45,62</b></div>
+<div class="bar d" style="--w:41.035%"><b>41,04</b></div>
+</div></div>
+<div class="line"><strong>04 → 02</strong><div class="plot">
+<div class="bar j" style="--w:76.298%"><b>76,30</b></div>
+<div class="bar p" style="--w:44.056%"><b>44,06</b></div>
+<div class="bar d" style="--w:38.989%"><b>38,99</b></div>
+</div></div>
+<h2>Сентябрь · пояс M · 02 исходная высота, 05 выше на 10 мм, 08 ниже на 10 мм</h2>
+<div class="line"><strong>02 → 05</strong><div class="plot">
+<div class="bar j" style="--w:72.396%"><b>72,40</b></div>
+<div class="bar p" style="--w:38.749%"><b>38,75</b></div>
+<div class="bar d" style="--w:39.421%"><b>39,42</b></div>
+</div></div>
+<div class="line"><strong>02 → 08</strong><div class="plot">
+<div class="bar j" style="--w:74.797%"><b>74,80</b></div>
+<div class="bar p" style="--w:54.806%"><b>54,81</b></div>
+<div class="bar d" style="--w:45.471%"><b>45,47</b></div>
+</div></div>
+<div class="line"><strong>05 → 02</strong><div class="plot">
+<div class="bar j" style="--w:71.576%"><b>71,58</b></div>
+<div class="bar p" style="--w:37.546%"><b>37,55</b></div>
+<div class="bar d" style="--w:37.368%"><b>37,37</b></div>
+</div></div>
+<div class="line"><strong>05 → 08</strong><div class="plot">
+<div class="bar j" style="--w:74.797%"><b>74,80</b></div>
+<div class="bar p" style="--w:57.674%"><b>57,67</b></div>
+<div class="bar d" style="--w:51.171%"><b>51,17</b></div>
+</div></div>
+<div class="line"><strong>08 → 02</strong><div class="plot">
+<div class="bar j" style="--w:71.576%"><b>71,58</b></div>
+<div class="bar p" style="--w:49.190%"><b>49,19</b></div>
+<div class="bar d" style="--w:42.933%"><b>42,93</b></div>
+</div></div>
+<div class="line"><strong>08 → 05</strong><div class="plot">
+<div class="bar j" style="--w:72.396%"><b>72,40</b></div>
+<div class="bar p" style="--w:57.661%"><b>57,66</b></div>
+<div class="bar d" style="--w:46.520%"><b>46,52</b></div>
+</div></div>
+</div></section>
+<section class="pairs"><div class="chart"><div class="axis"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 %</span></div>
+<h2>Июль · пояс L · два высоких плато</h2>
+<div class="line"><strong>02 → 04</strong><div class="plot">
+<div class="bar j" style="--w:70.773%"><b>70,77</b></div>
+<div class="bar p" style="--w:18.025%"><b>18,03</b></div>
+<div class="bar d" style="--w:15.717%"><b>15,72</b></div>
+</div></div>
+<div class="line"><strong>04 → 02</strong><div class="plot">
+<div class="bar j" style="--w:71.991%"><b>71,99</b></div>
+<div class="bar p" style="--w:15.067%"><b>15,07</b></div>
+<div class="bar d" style="--w:15.015%"><b>15,01</b></div>
+</div></div>
+<h2>Сентябрь · пояс M · 02 исходная высота, 05 выше на 10 мм, 08 ниже на 10 мм</h2>
+<div class="line"><strong>02 → 05</strong><div class="plot">
+<div class="bar j" style="--w:64.846%"><b>64,85</b></div>
+<div class="bar p" style="--w:23.777%"><b>23,78</b></div>
+<div class="bar d" style="--w:23.999%"><b>24,00</b></div>
+</div></div>
+<div class="line"><strong>02 → 08</strong><div class="plot">
+<div class="bar j" style="--w:63.714%"><b>63,71</b></div>
+<div class="bar p" style="--w:43.494%"><b>43,49</b></div>
+<div class="bar d" style="--w:31.627%"><b>31,63</b></div>
+</div></div>
+<div class="line"><strong>05 → 02</strong><div class="plot">
+<div class="bar j" style="--w:64.202%"><b>64,20</b></div>
+<div class="bar p" style="--w:23.782%"><b>23,78</b></div>
+<div class="bar d" style="--w:24.016%"><b>24,02</b></div>
+</div></div>
+<div class="line"><strong>05 → 08</strong><div class="plot">
+<div class="bar j" style="--w:63.714%"><b>63,71</b></div>
+<div class="bar p" style="--w:47.493%"><b>47,49</b></div>
+<div class="bar d" style="--w:38.628%"><b>38,63</b></div>
+</div></div>
+<div class="line"><strong>08 → 02</strong><div class="plot">
+<div class="bar j" style="--w:64.202%"><b>64,20</b></div>
+<div class="bar p" style="--w:43.548%"><b>43,55</b></div>
+<div class="bar d" style="--w:34.592%"><b>34,59</b></div>
+</div></div>
+<div class="line"><strong>08 → 05</strong><div class="plot">
+<div class="bar j" style="--w:64.846%"><b>64,85</b></div>
+<div class="bar p" style="--w:51.358%"><b>51,36</b></div>
+<div class="bar d" style="--w:35.913%"><b>35,91</b></div>
+</div></div>
+</div></section>
+<section class="trim"><div class="chart"><div class="axis"><span>0</span><span>25</span><span>50</span><span>75</span><span>100 %</span></div>
+<h2>Июль · пояс L · два высоких плато</h2>
+<div class="line"><strong>02 → 04</strong><div class="plot">
+<div class="bar j" style="--w:74.667%"><b>74,67</b></div>
+<div class="bar p" style="--w:39.076%"><b>39,08</b></div>
+<div class="bar d" style="--w:38.402%"><b>38,40</b></div>
+</div></div>
+<div class="line"><strong>04 → 02</strong><div class="plot">
+<div class="bar j" style="--w:74.649%"><b>74,65</b></div>
+<div class="bar p" style="--w:41.580%"><b>41,58</b></div>
+<div class="bar d" style="--w:35.967%"><b>35,97</b></div>
+</div></div>
+<h2>Сентябрь · пояс M · 02 исходная высота, 05 выше на 10 мм, 08 ниже на 10 мм</h2>
+<div class="line"><strong>02 → 05</strong><div class="plot">
+<div class="bar j" style="--w:71.984%"><b>71,98</b></div>
+<div class="bar p" style="--w:37.140%"><b>37,14</b></div>
+<div class="bar d" style="--w:38.481%"><b>38,48</b></div>
+</div></div>
+<div class="line"><strong>02 → 08</strong><div class="plot">
+<div class="bar j" style="--w:75.332%"><b>75,33</b></div>
+<div class="bar p" style="--w:54.441%"><b>54,44</b></div>
+<div class="bar d" style="--w:43.563%"><b>43,56</b></div>
+</div></div>
+<div class="line"><strong>05 → 02</strong><div class="plot">
+<div class="bar j" style="--w:71.423%"><b>71,42</b></div>
+<div class="bar p" style="--w:37.257%"><b>37,26</b></div>
+<div class="bar d" style="--w:37.260%"><b>37,26</b></div>
+</div></div>
+<div class="line"><strong>05 → 08</strong><div class="plot">
+<div class="bar j" style="--w:75.332%"><b>75,33</b></div>
+<div class="bar p" style="--w:57.259%"><b>57,26</b></div>
+<div class="bar d" style="--w:49.426%"><b>49,43</b></div>
+</div></div>
+<div class="line"><strong>08 → 02</strong><div class="plot">
+<div class="bar j" style="--w:71.423%"><b>71,42</b></div>
+<div class="bar p" style="--w:49.644%"><b>49,64</b></div>
+<div class="bar d" style="--w:43.016%"><b>43,02</b></div>
+</div></div>
+<div class="line"><strong>08 → 05</strong><div class="plot">
+<div class="bar j" style="--w:71.984%"><b>71,98</b></div>
+<div class="bar p" style="--w:55.531%"><b>55,53</b></div>
+<div class="bar d" style="--w:46.546%"><b>46,55</b></div>
+</div></div>
+</div></section>
+<p class="note">Шкала показывает отношение норм ошибки и измеренных изменений напряжения. Нулевой прогноз соответствует 100 %. Все три способа используют равные веса. Пульсовый сигнал выделен в полосе 0,7–3 Гц. Повторяемость распределения не устанавливает его анатомический источник. По этим процентам нельзя оценить ошибку ударного объёма.</p><p><a href="README.md">Разбор и ограничения</a> · <a href="modes.csv">Таблица расчётов</a></p></main></html>
