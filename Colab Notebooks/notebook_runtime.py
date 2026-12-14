@@ -1,8 +1,8 @@
 """Local data setup for interactive notebook execution.
 
-Machine paths live only in ignored config/*.local.json. Existing environment
-variables take precedence. Derived records are copied, never rewritten in the
-source store. Missing scientific approvals are not supplied by this module.
+Only CT configuration is shared. Each active Scorpion study verifies its own
+electrical inputs. Historical electrical configurations stay in the archive.
+Derived records are copied without changing source files.
 """
 from __future__ import annotations
 
@@ -17,11 +17,9 @@ from uuid import uuid4
 
 
 CONFIG_NAMES = {
-    "KALMYKOV_EXP01_CONFIG": "exp01_paths.local.json",
-    "KALMYKOV_EXP02_CONFIG": "exp02_paths.local.json",
-    "KALMYKOV_EXP03_CONFIG": "exp03_paths.local.json",
     "KALMYKOV_CT_CONFIG": "ct_paths.local.json",
 }
+HISTORICAL = ("exp01", "exp02", "exp03")
 
 
 def _path_is_within(path, parent):
@@ -246,6 +244,15 @@ def _write_runtime_event(work, branch, records):
 
 
 def configure_local_data(notebook_dir=None, work_dir=None):
+    """Prevent stale electrical data from entering a new notebook session."""
+    target = os.environ.get("KALMYKOV_TARGET_EXPERIMENT", "").strip().lower()
+    if target in HISTORICAL or any(
+        os.environ.get(f"KALMYKOV_{key.upper()}_CONFIG") for key in HISTORICAL
+    ):
+        raise RuntimeError(
+            "Historical electrical configuration detected. Start a clean kernel "
+            "without exp01/exp02/exp03. Verify Scorpion inputs in the study."
+        )
     root = Path(notebook_dir or Path(__file__).parent).resolve()
     work = Path(
         work_dir
@@ -281,7 +288,6 @@ def configure_local_data(notebook_dir=None, work_dir=None):
     if selected:
         os.environ.setdefault("KALMYKOV_RUN_REAL", "1")
         os.environ.setdefault("KALMYKOV_RUN_EXPLORATORY", "1")
-    os.environ.setdefault("KALMYKOV_TARGET_EXPERIMENT", "exp02")
     if copied and existing:
         branch = "mixed_local_and_existing_configs"
     elif copied:
