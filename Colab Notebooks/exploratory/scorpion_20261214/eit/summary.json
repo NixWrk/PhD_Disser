@@ -1,0 +1,263 @@
+{
+  "geometry": [
+    {
+      "dz_mm": 0,
+      "z_mm": -134.49,
+      "segments": 1839,
+      "close_pairs_under_1um": 0,
+      "legacy_status": "closed",
+      "legacy_failure_step": null,
+      "wrong_matches": 0,
+      "first_wrong_step": null,
+      "first_wrong_gap_um": null,
+      "visited_edges": 1839,
+      "perimeter_mm": 1076.458854,
+      "max_reference_error_mm": 1e-12,
+      "narrow_tol_same": true,
+      "reversed_order_same": true,
+      "actual_gap_rejected": true,
+      "rotations_checked": 25
+    },
+    {
+      "dz_mm": -20,
+      "z_mm": -154.49,
+      "segments": 1756,
+      "close_pairs_under_1um": 1,
+      "legacy_status": "closed",
+      "legacy_failure_step": null,
+      "wrong_matches": 0,
+      "first_wrong_step": null,
+      "first_wrong_gap_um": null,
+      "visited_edges": 1756,
+      "perimeter_mm": 1060.23132,
+      "max_reference_error_mm": null,
+      "narrow_tol_same": true,
+      "reversed_order_same": true,
+      "actual_gap_rejected": true,
+      "rotations_checked": 25
+    },
+    {
+      "dz_mm": -10,
+      "z_mm": -144.49,
+      "segments": 1834,
+      "close_pairs_under_1um": 5,
+      "legacy_status": "broken",
+      "legacy_failure_step": 1834,
+      "wrong_matches": 2,
+      "first_wrong_step": 570,
+      "first_wrong_gap_um": 0.690393,
+      "visited_edges": 1834,
+      "perimeter_mm": 1077.795714,
+      "max_reference_error_mm": null,
+      "narrow_tol_same": true,
+      "reversed_order_same": true,
+      "actual_gap_rejected": true,
+      "rotations_checked": 25
+    },
+    {
+      "dz_mm": 10,
+      "z_mm": -124.49,
+      "segments": 1802,
+      "close_pairs_under_1um": 5,
+      "legacy_status": "broken",
+      "legacy_failure_step": 1801,
+      "wrong_matches": 3,
+      "first_wrong_step": 853,
+      "first_wrong_gap_um": 0.977516,
+      "visited_edges": 1802,
+      "perimeter_mm": 1076.007909,
+      "max_reference_error_mm": null,
+      "narrow_tol_same": true,
+      "reversed_order_same": true,
+      "actual_gap_rejected": true,
+      "rotations_checked": 25
+    },
+    {
+      "dz_mm": 20,
+      "z_mm": -114.49,
+      "segments": 1876,
+      "close_pairs_under_1um": 0,
+      "legacy_status": "closed",
+      "legacy_failure_step": null,
+      "wrong_matches": 0,
+      "first_wrong_step": null,
+      "first_wrong_gap_um": null,
+      "visited_edges": 1876,
+      "perimeter_mm": 1089.057838,
+      "max_reference_error_mm": null,
+      "narrow_tol_same": true,
+      "reversed_order_same": true,
+      "actual_gap_rejected": true,
+      "rotations_checked": 25
+    }
+  ],
+  "replay": {
+    "candidates": 66,
+    "one_step_initial_pct": 27.388994,
+    "rotations": [
+      {
+        "dz_mm": 0,
+        "shift_mm": 34,
+        "residual_pct": 22.69966
+      },
+      {
+        "dz_mm": -20,
+        "shift_mm": 17,
+        "residual_pct": 23.10274
+      }
+    ],
+    "completed": false
+  },
+  "external": {
+    "models": {
+      "base": {
+        "converged_fixed": 6,
+        "converged_free": 7,
+        "free_converged_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "residual_free_pct": [
+          12.3847,
+          13.2648
+        ],
+        "residual_frc_pct": [
+          13.5743,
+          17.2229
+        ],
+        "weighted_pulse_residual_pct": [
+          56.1776,
+          63.7361
+        ],
+        "estimated_noise_pct": [
+          7.8578,
+          9.0131
+        ],
+        "max_abs_fixed_free_pp": 0.05637,
+        "ventral_step7_fixed": 44.4521,
+        "ventral_step7_free": 54.7177,
+        "ventral_step7_change_pct": 23.094,
+        "step7_residual_reduction_pp": 0.03876
+      },
+      "sternum": {
+        "converged_fixed": 5,
+        "converged_free": 1,
+        "free_converged_steps": [
+          7
+        ],
+        "residual_free_pct": [
+          13.4251,
+          14.3497
+        ],
+        "residual_frc_pct": [
+          14.3138,
+          17.8211
+        ],
+        "weighted_pulse_residual_pct": [
+          54.5718,
+          64.2338
+        ],
+        "estimated_noise_pct": [
+          7.8188,
+          8.8196
+        ],
+        "max_abs_fixed_free_pp": 0.11035
+      },
+      "sternum-lr": {
+        "converged_fixed": 6,
+        "converged_free": 0,
+        "free_converged_steps": [],
+        "residual_free_pct": [
+          13.3692,
+          14.6874
+        ],
+        "residual_frc_pct": [
+          14.1623,
+          17.3884
+        ],
+        "weighted_pulse_residual_pct": [
+          53.3096,
+          61.2196
+        ],
+        "estimated_noise_pct": [
+          7.8345,
+          8.8058
+        ],
+        "max_abs_fixed_free_pp": 0.03643
+      },
+      "shell-lr": {
+        "converged_fixed": 5,
+        "converged_free": 5,
+        "free_converged_steps": [
+          2,
+          4,
+          5,
+          6,
+          7
+        ],
+        "residual_free_pct": [
+          13.4926,
+          15.4869
+        ],
+        "residual_frc_pct": [
+          14.5487,
+          17.4764
+        ],
+        "weighted_pulse_residual_pct": [
+          51.1412,
+          58.8586
+        ],
+        "estimated_noise_pct": [
+          7.8036,
+          8.8107
+        ],
+        "max_abs_fixed_free_pp": 0.42408
+      },
+      "shellfree-lr": {
+        "converged_fixed": 6,
+        "converged_free": 1,
+        "free_converged_steps": [
+          4
+        ],
+        "residual_free_pct": [
+          11.6317,
+          13.1899
+        ],
+        "residual_frc_pct": [
+          11.8697,
+          14.726
+        ],
+        "weighted_pulse_residual_pct": [
+          39.5927,
+          52.3373
+        ],
+        "estimated_noise_pct": [
+          7.8322,
+          8.8033
+        ],
+        "max_abs_fixed_free_pp": 0.01261
+      }
+    },
+    "pulse_heart_matches": 35,
+    "pulse_inputs_without_gn_convergence": 21,
+    "sources_sha256": {
+      "pulse-compartments.csv": "dd641ca23729748137745313ceb0ee1d02cf0a267753ebe39485bc7663d07417",
+      "step5-plateaus.csv": "0a8e93e2e975e05a16322a099a48241d9e2c0f24cb14a09d18dd3b93c3c61b50",
+      "pulse-residual.csv": "ad915e9e851af98a5ff5f495614aca276d1274d5d156fbc4a56425a1a2d9d5d4",
+      "base": "ada148236407e71b53d1663cd923849b8f649e287eec8792f2c1cb15c363174f",
+      "sternum": "c9b00b2c1395b236a46e71eda34d68b3933fa220526dda4b0bd0d946f4b0959b",
+      "sternum-lr": "87c1462d7ef41a11be1f6cbb7b3715854fe5f4ab47662849cc1fd3271024b004",
+      "shell-lr": "732579e33d73cfd7fc22d8486ecfd294ef25b604e4ebe2084ea5f4bed64bdefc",
+      "shellfree-lr": "8647c72bb089365b31ba482ca89f8669927dd02d1634d53634a329f608d787f1",
+      "BeltLine.m": "33bb03f6f4cb0d26f69be05878e5ca05056ed46477987cc6dc6cadac83855872",
+      "pstl_belt_contour.m": "3bde19505cc81869f888350a81961af64b20c0672f8004f3e6790749e7f84254",
+      "sep2026_photo_step5_lvfix.m": "4f2dd97b8138305c94cc9c50a25de482d03988a2fe1d738ca570a93b6d66589f",
+      "sep2026_pulse_compare.m": "ff8fa7daa10d1f972f53ef6406be2576643998ea5ed900afd310e4a69dce45d4"
+    }
+  }
+}
