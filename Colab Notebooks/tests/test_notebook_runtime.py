@@ -13,7 +13,11 @@ class NotebookRuntimeTests(unittest.TestCase):
         self._saved = {
             name: os.environ.get(name)
             for name in (
+                "KALMYKOV_CT_CONFIG",
+                "KALMYKOV_TARGET_EXPERIMENT",
+                "KALMYKOV_EXP01_CONFIG",
                 "KALMYKOV_EXP02_CONFIG",
+                "KALMYKOV_EXP03_CONFIG",
                 "KALMYKOV_NOTEBOOK_WORK",
                 "KALMYKOV_RUN_REAL",
                 "KALMYKOV_RUN_EXPLORATORY",
@@ -57,13 +61,37 @@ class NotebookRuntimeTests(unittest.TestCase):
         )
         return notebook_root, source, data_root, derived_root
 
+    def test_old_local_files_are_not_selected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notebook_root, source, _, _ = self._make_source(root)
+            for name in ("exp01", "exp03"):
+                (source.parent / f"{name}_paths.local.json").write_text("invalid", encoding="utf-8")
+            work = root / "work"
+            self.assertEqual(configure_local_data(notebook_root, work), {})
+            self.assertFalse((work / "configs").exists())
+            self.assertNotIn("KALMYKOV_TARGET_EXPERIMENT", os.environ)
+            self.assertNotIn("KALMYKOV_RUN_REAL", os.environ)
+
+    def test_stale_electrical_kernel_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            for key, value in (("KALMYKOV_EXP02_CONFIG", "stale.json"),
+                               ("KALMYKOV_TARGET_EXPERIMENT", "EXP03")):
+                os.environ[key] = value
+                with self.assertRaisesRegex(RuntimeError, "Historical electrical"):
+                    configure_local_data(temporary, Path(temporary) / "work")
+                os.environ.pop(key)
+
     def test_local_config_is_prepared_without_mutating_source(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             notebook_root, source, data_root, derived_root = self._make_source(root)
+            (source.parent / "ct_paths.local.json").write_bytes(source.read_bytes())
             work = root / "work"
             selected = configure_local_data(notebook_root, work)
-            prepared = Path(selected["KALMYKOV_EXP02_CONFIG"])
+            self.assertEqual(set(selected), {"KALMYKOV_CT_CONFIG"})
+            self.assertNotIn("KALMYKOV_TARGET_EXPERIMENT", os.environ)
+            prepared = Path(selected["KALMYKOV_CT_CONFIG"])
             config = json.loads(prepared.read_text(encoding="utf-8"))
             self.assertNotEqual(Path(config["derived_root"]).resolve(), derived_root.resolve())
             self.assertTrue(Path(config["derived_root"]).joinpath("existing.json").is_file())
