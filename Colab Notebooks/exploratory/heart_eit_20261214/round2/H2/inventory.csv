@@ -1,0 +1,11 @@
+method,series,record,h2,belt,freq_kHz,fs_Hz,current_uA,gain,channels,first_frame,last_frame,start_s,last_sample_s,end_s,n_frames,grid_max_error_us,dt_max_error_us,full_matrix,H5_frames,source_key,status
+EIT,EIT_SEP1_M,01,A01,M,79.505,20,7234,225,208,1,560,0.0,27.95,28.0,560,9e-06,7e-06,raw_only,201,A01,eligible
+EIT,EIT_SEP1_M,02,A02,M,79.505,20,7234,225,208,1,1180,0.0,58.95,59.0,1180,9e-06,7e-06,raw_only,121,A02,eligible
+EIT,EIT_SEP1_M,04,A04,M,79.505,20,7234,213,208,1,640,0.0,31.95,32.0,640,6e-06,7e-06,raw_only,201,A04,eligible
+EIT,EIT_SEP1_M,05,A05,M,79.505,20,7234,213,208,1,1560,0.0,77.95,78.0,1560,6e-06,7e-06,raw_only,121,A05,eligible
+EIT,EIT_SEP1_M,06,A06,M,79.505,20,7234,168,208,1,600,0.0,29.95,30.0,600,9e-06,7e-06,frames06,201,A06,eligible
+EIT,EIT_SEP1_M,08,A08,M,79.505,20,7234,168,208,1,1360,0.0,67.95,68.0,1360,7e-06,7e-06,frames08+solo08,101,A08,eligible
+EIT,EIT_JUL_L,01,B01,L,79.505,20,7234,112,208,1,300,0.0,14.95,15.0,300,8e-06,7e-06,reader,0,B01,breathing_only
+EIT,EIT_JUL_L,02,B02,L,79.505,20,7234,120,208,1,1420,0.0,70.95,71.0,1420,8e-06,7e-06,reader,161,B02,eligible
+EIT,EIT_JUL_L,03,B03,L,79.505,20,7234,120,208,1,100,0.0,4.95,5.0,100,9e-06,7e-06,reader,0,B03,no_plateau
+EIT,EIT_JUL_L,04,B04,L,79.505,20,7234,120,208,1,1020,0.0,50.95,51.0,1020,8e-06,7e-06,reader,141,B04,eligible
