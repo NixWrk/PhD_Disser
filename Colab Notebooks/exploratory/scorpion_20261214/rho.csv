@@ -1,0 +1,9 @@
+person,pose,mode,status,active,linear_max_abs_error_pct,rho_soft_background_ohm_m,rho_lung_ohm_m,rho_bone_ohm_m,rho_heart_ohm_m,rho_fat_ohm_m
+U1,seated,primary,bound_active,soft_background|heart,37.352746582,2,3.7322500666,48.097673526,1.35,9.8304594717
+U1,seated,trend,trend_only,soft_background|heart,37.352746582,2,3.7322500666,48.097673526,1.35,9.8304594717
+U1,lying,primary,bound_active,soft_background|heart,29.590738377,2,4.362214028,48.097673526,1.35,8.6890035726
+U1,lying,trend,trend_only,soft_background|heart,29.590738377,2,4.362214028,48.097673526,1.35,8.6890035726
+U2,seated,primary,bound_active,soft_background|lung|heart,42.009000228,2,3.6816940807,48.097673526,1.35,14.581272741
+U2,seated,trend,trend_only,soft_background|lung|heart,42.009000228,2,3.6816940807,48.097673526,1.35,14.581272741
+U2,lying,primary,bound_active,soft_background|lung|heart,39.008946767,2,3.6816940807,48.097673526,1.35,15.108148862
+U2,lying,trend,trend_only,soft_background|lung|heart,39.008946767,2,3.6816940807,48.097673526,1.35,15.108148862
