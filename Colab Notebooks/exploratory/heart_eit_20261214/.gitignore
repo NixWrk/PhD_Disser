@@ -1,0 +1,8 @@
+# Private per-phase data and device-specific runners are archived on Z.
+/H3/h3.py
+/H3/ct_changes.csv
+/H3/ct_static.csv
+/H5/run.ps1
+# Intermediate receipts belong to the coordinating device.
+/round2/*/CRITICAL.md
+/round2/*/BLOCKER.md
