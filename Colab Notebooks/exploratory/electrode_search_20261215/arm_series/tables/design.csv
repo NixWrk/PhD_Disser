@@ -1,0 +1,701 @@
+id,subject,leads,shape,material,side,after,exclusion,caution,disputed_U2,matched_trials,preparation,electrical
+U2_A_T4_reference_soft,U2,A+T4,reference,soft,LR,,,,0,1,ok,not_run
+U2_A_T3_reference_soft,U2,A+T3,reference,soft,LR,,,,0,1,ok,not_run
+U1_A_T4_reference_soft,U1,A+T4,reference,soft,LR,,,,0,0,ok,not_run
+U1_A_T3_reference_soft,U1,A+T3,reference,soft,LR,,CT_cut,,0,0,excluded,not_run
+U2_A_reference_soft,U2,A,reference,soft,LR,,,,0,0,ok,not_run
+U2_A_R100_reference_soft,U2,A+R100,reference,soft,LR,,,posterior_contour,1,2,ok,not_run
+U2_A_R200_reference_soft,U2,A+R200,reference,soft,LR,,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_reference_soft,U2,T3+T4,reference,soft,LR,,,,0,0,ok,not_run
+U2_T3_R100_reference_soft,U2,T3+R100,reference,soft,LR,,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_reference_soft,U2,T3+R200,reference,soft,LR,,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_reference_soft,U2,T4+R100,reference,soft,LR,,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_reference_soft,U2,T4+R200,reference,soft,LR,,,posterior_contour,1,0,ok,not_run
+U1_A_reference_soft,U1,A,reference,soft,LR,,,,0,0,ok,not_run
+U1_A_R100_reference_soft,U1,A+R100,reference,soft,LR,,,posterior_contour,0,2,ok,not_run
+U1_A_R200_reference_soft,U1,A+R200,reference,soft,LR,,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_reference_soft,U1,T3+T4,reference,soft,LR,,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_reference_soft,U1,T3+R100,reference,soft,LR,,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_reference_soft,U1,T3+R200,reference,soft,LR,,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_reference_soft,U1,T4+R100,reference,soft,LR,,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_reference_soft,U1,T4+R200,reference,soft,LR,,,posterior_contour,0,0,ok,not_run
+U2_A_T4_reference_mixed10,U2,A+T4,reference,mixed10,LR,U2_A_T4_reference_soft,,,0,1,ok,not_run
+U2_A_T3_reference_mixed10,U2,A+T3,reference,mixed10,LR,U2_A_T3_reference_soft,,,0,1,ok,not_run
+U1_A_T4_reference_mixed10,U1,A+T4,reference,mixed10,LR,U1_A_T4_reference_soft,,,0,0,ok,not_run
+U1_A_T3_reference_mixed10,U1,A+T3,reference,mixed10,LR,U1_A_T3_reference_soft,CT_cut,,0,0,excluded,not_run
+U2_A_reference_mixed10,U2,A,reference,mixed10,LR,U2_A_reference_soft,,,0,0,ok,not_run
+U2_A_R100_reference_mixed10,U2,A+R100,reference,mixed10,LR,U2_A_R100_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_reference_mixed10,U2,A+R200,reference,mixed10,LR,U2_A_R200_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_reference_mixed10,U2,T3+T4,reference,mixed10,LR,U2_T3_T4_reference_soft,,,0,0,ok,not_run
+U2_T3_R100_reference_mixed10,U2,T3+R100,reference,mixed10,LR,U2_T3_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_reference_mixed10,U2,T3+R200,reference,mixed10,LR,U2_T3_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_reference_mixed10,U2,T4+R100,reference,mixed10,LR,U2_T4_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_reference_mixed10,U2,T4+R200,reference,mixed10,LR,U2_T4_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U1_A_reference_mixed10,U1,A,reference,mixed10,LR,U1_A_reference_soft,,,0,0,ok,not_run
+U1_A_R100_reference_mixed10,U1,A+R100,reference,mixed10,LR,U1_A_R100_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_reference_mixed10,U1,A+R200,reference,mixed10,LR,U1_A_R200_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_reference_mixed10,U1,T3+T4,reference,mixed10,LR,U1_T3_T4_reference_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_reference_mixed10,U1,T3+R100,reference,mixed10,LR,U1_T3_R100_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_reference_mixed10,U1,T3+R200,reference,mixed10,LR,U1_T3_R200_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_reference_mixed10,U1,T4+R100,reference,mixed10,LR,U1_T4_R100_reference_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_reference_mixed10,U1,T4+R200,reference,mixed10,LR,U1_T4_R200_reference_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_reference_layer10,U2,A+T4,reference,layer10,LR,U2_A_T4_reference_soft U2_A_T4_reference_mixed10,,,0,1,ok,not_run
+U2_A_T3_reference_layer10,U2,A+T3,reference,layer10,LR,U2_A_T3_reference_soft U2_A_T3_reference_mixed10,,,0,1,ok,not_run
+U1_A_T4_reference_layer10,U1,A+T4,reference,layer10,LR,U1_A_T4_reference_soft U1_A_T4_reference_mixed10,,,0,0,ok,not_run
+U1_A_T3_reference_layer10,U1,A+T3,reference,layer10,LR,U1_A_T3_reference_soft U1_A_T3_reference_mixed10,CT_cut,,0,0,excluded,not_run
+U2_A_reference_layer10,U2,A,reference,layer10,LR,U2_A_reference_soft U2_A_reference_mixed10,,,0,0,ok,not_run
+U2_A_R100_reference_layer10,U2,A+R100,reference,layer10,LR,U2_A_R100_reference_soft U2_A_R100_reference_mixed10,,posterior_contour,1,2,ok,not_run
+U2_A_R200_reference_layer10,U2,A+R200,reference,layer10,LR,U2_A_R200_reference_soft U2_A_R200_reference_mixed10,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_reference_layer10,U2,T3+T4,reference,layer10,LR,U2_T3_T4_reference_soft U2_T3_T4_reference_mixed10,,,0,0,ok,not_run
+U2_T3_R100_reference_layer10,U2,T3+R100,reference,layer10,LR,U2_T3_R100_reference_soft U2_T3_R100_reference_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_reference_layer10,U2,T3+R200,reference,layer10,LR,U2_T3_R200_reference_soft U2_T3_R200_reference_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_reference_layer10,U2,T4+R100,reference,layer10,LR,U2_T4_R100_reference_soft U2_T4_R100_reference_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_reference_layer10,U2,T4+R200,reference,layer10,LR,U2_T4_R200_reference_soft U2_T4_R200_reference_mixed10,,posterior_contour,1,0,ok,not_run
+U1_A_reference_layer10,U1,A,reference,layer10,LR,U1_A_reference_soft U1_A_reference_mixed10,,,0,0,ok,not_run
+U1_A_R100_reference_layer10,U1,A+R100,reference,layer10,LR,U1_A_R100_reference_soft U1_A_R100_reference_mixed10,,posterior_contour,0,2,ok,not_run
+U1_A_R200_reference_layer10,U1,A+R200,reference,layer10,LR,U1_A_R200_reference_soft U1_A_R200_reference_mixed10,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_reference_layer10,U1,T3+T4,reference,layer10,LR,U1_T3_T4_reference_soft U1_T3_T4_reference_mixed10,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_reference_layer10,U1,T3+R100,reference,layer10,LR,U1_T3_R100_reference_soft U1_T3_R100_reference_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_reference_layer10,U1,T3+R200,reference,layer10,LR,U1_T3_R200_reference_soft U1_T3_R200_reference_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_reference_layer10,U1,T4+R100,reference,layer10,LR,U1_T4_R100_reference_soft U1_T4_R100_reference_mixed10,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_reference_layer10,U1,T4+R200,reference,layer10,LR,U1_T4_R200_reference_soft U1_T4_R200_reference_mixed10,,posterior_contour,0,0,ok,not_run
+U2_A_T4_reference_core,U2,A+T4,reference,core,LR,U2_A_T4_reference_soft,,,0,1,ok,not_run
+U2_A_T3_reference_core,U2,A+T3,reference,core,LR,U2_A_T3_reference_soft,,,0,1,ok,not_run
+U1_A_T4_reference_core,U1,A+T4,reference,core,LR,U1_A_T4_reference_soft,,,0,0,ok,not_run
+U1_A_T3_reference_core,U1,A+T3,reference,core,LR,U1_A_T3_reference_soft,CT_cut,,0,0,excluded,not_run
+U2_A_reference_core,U2,A,reference,core,LR,U2_A_reference_soft,,,0,0,ok,not_run
+U2_A_R100_reference_core,U2,A+R100,reference,core,LR,U2_A_R100_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_reference_core,U2,A+R200,reference,core,LR,U2_A_R200_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_reference_core,U2,T3+T4,reference,core,LR,U2_T3_T4_reference_soft,,,0,0,ok,not_run
+U2_T3_R100_reference_core,U2,T3+R100,reference,core,LR,U2_T3_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_reference_core,U2,T3+R200,reference,core,LR,U2_T3_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_reference_core,U2,T4+R100,reference,core,LR,U2_T4_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_reference_core,U2,T4+R200,reference,core,LR,U2_T4_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U1_A_reference_core,U1,A,reference,core,LR,U1_A_reference_soft,,,0,0,ok,not_run
+U1_A_R100_reference_core,U1,A+R100,reference,core,LR,U1_A_R100_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_reference_core,U1,A+R200,reference,core,LR,U1_A_R200_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_reference_core,U1,T3+T4,reference,core,LR,U1_T3_T4_reference_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_reference_core,U1,T3+R100,reference,core,LR,U1_T3_R100_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_reference_core,U1,T3+R200,reference,core,LR,U1_T3_R200_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_reference_core,U1,T4+R100,reference,core,LR,U1_T4_R100_reference_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_reference_core,U1,T4+R200,reference,core,LR,U1_T4_R200_reference_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_reference_both,U2,A+T4,reference,both,LR,U2_A_T4_reference_soft U2_A_T4_reference_layer10 U2_A_T4_reference_core,,,0,1,ok,not_run
+U2_A_T3_reference_both,U2,A+T3,reference,both,LR,U2_A_T3_reference_soft U2_A_T3_reference_layer10 U2_A_T3_reference_core,,,0,1,ok,not_run
+U1_A_T4_reference_both,U1,A+T4,reference,both,LR,U1_A_T4_reference_soft U1_A_T4_reference_layer10 U1_A_T4_reference_core,,,0,0,ok,not_run
+U1_A_T3_reference_both,U1,A+T3,reference,both,LR,U1_A_T3_reference_soft U1_A_T3_reference_layer10 U1_A_T3_reference_core,CT_cut,,0,0,excluded,not_run
+U2_A_reference_both,U2,A,reference,both,LR,U2_A_reference_soft U2_A_reference_layer10 U2_A_reference_core,,,0,0,ok,not_run
+U2_A_R100_reference_both,U2,A+R100,reference,both,LR,U2_A_R100_reference_soft U2_A_R100_reference_layer10 U2_A_R100_reference_core,,posterior_contour,1,2,ok,not_run
+U2_A_R200_reference_both,U2,A+R200,reference,both,LR,U2_A_R200_reference_soft U2_A_R200_reference_layer10 U2_A_R200_reference_core,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_reference_both,U2,T3+T4,reference,both,LR,U2_T3_T4_reference_soft U2_T3_T4_reference_layer10 U2_T3_T4_reference_core,,,0,0,ok,not_run
+U2_T3_R100_reference_both,U2,T3+R100,reference,both,LR,U2_T3_R100_reference_soft U2_T3_R100_reference_layer10 U2_T3_R100_reference_core,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_reference_both,U2,T3+R200,reference,both,LR,U2_T3_R200_reference_soft U2_T3_R200_reference_layer10 U2_T3_R200_reference_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_reference_both,U2,T4+R100,reference,both,LR,U2_T4_R100_reference_soft U2_T4_R100_reference_layer10 U2_T4_R100_reference_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_reference_both,U2,T4+R200,reference,both,LR,U2_T4_R200_reference_soft U2_T4_R200_reference_layer10 U2_T4_R200_reference_core,,posterior_contour,1,0,ok,not_run
+U1_A_reference_both,U1,A,reference,both,LR,U1_A_reference_soft U1_A_reference_layer10 U1_A_reference_core,,,0,0,ok,not_run
+U1_A_R100_reference_both,U1,A+R100,reference,both,LR,U1_A_R100_reference_soft U1_A_R100_reference_layer10 U1_A_R100_reference_core,,posterior_contour,0,2,ok,not_run
+U1_A_R200_reference_both,U1,A+R200,reference,both,LR,U1_A_R200_reference_soft U1_A_R200_reference_layer10 U1_A_R200_reference_core,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_reference_both,U1,T3+T4,reference,both,LR,U1_T3_T4_reference_soft U1_T3_T4_reference_layer10 U1_T3_T4_reference_core,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_reference_both,U1,T3+R100,reference,both,LR,U1_T3_R100_reference_soft U1_T3_R100_reference_layer10 U1_T3_R100_reference_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_reference_both,U1,T3+R200,reference,both,LR,U1_T3_R200_reference_soft U1_T3_R200_reference_layer10 U1_T3_R200_reference_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_reference_both,U1,T4+R100,reference,both,LR,U1_T4_R100_reference_soft U1_T4_R100_reference_layer10 U1_T4_R100_reference_core,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_reference_both,U1,T4+R200,reference,both,LR,U1_T4_R200_reference_soft U1_T4_R200_reference_layer10 U1_T4_R200_reference_core,,posterior_contour,0,0,ok,not_run
+U2_A_T4_oval_soft,U2,A+T4,oval,soft,LR,U2_A_T4_reference_soft,,,0,1,ok,not_run
+U2_A_T3_oval_soft,U2,A+T3,oval,soft,LR,U2_A_T3_reference_soft,,,0,1,ok,not_run
+U1_A_T4_oval_soft,U1,A+T4,oval,soft,LR,U1_A_T4_reference_soft,,,0,0,ok,not_run
+U1_A_T3_oval_soft,U1,A+T3,oval,soft,LR,U1_A_T3_reference_soft,CT_cut,,0,0,excluded,not_run
+U2_A_oval_soft,U2,A,oval,soft,LR,U2_A_reference_soft,,,0,0,ok,not_run
+U2_A_R100_oval_soft,U2,A+R100,oval,soft,LR,U2_A_R100_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_oval_soft,U2,A+R200,oval,soft,LR,U2_A_R200_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_oval_soft,U2,T3+T4,oval,soft,LR,U2_T3_T4_reference_soft,,,0,0,ok,not_run
+U2_T3_R100_oval_soft,U2,T3+R100,oval,soft,LR,U2_T3_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_oval_soft,U2,T3+R200,oval,soft,LR,U2_T3_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_oval_soft,U2,T4+R100,oval,soft,LR,U2_T4_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_oval_soft,U2,T4+R200,oval,soft,LR,U2_T4_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U1_A_oval_soft,U1,A,oval,soft,LR,U1_A_reference_soft,,,0,0,ok,not_run
+U1_A_R100_oval_soft,U1,A+R100,oval,soft,LR,U1_A_R100_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_oval_soft,U1,A+R200,oval,soft,LR,U1_A_R200_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_oval_soft,U1,T3+T4,oval,soft,LR,U1_T3_T4_reference_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_oval_soft,U1,T3+R100,oval,soft,LR,U1_T3_R100_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_oval_soft,U1,T3+R200,oval,soft,LR,U1_T3_R200_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_oval_soft,U1,T4+R100,oval,soft,LR,U1_T4_R100_reference_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_oval_soft,U1,T4+R200,oval,soft,LR,U1_T4_R200_reference_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_oval_mixed10,U2,A+T4,oval,mixed10,LR,U2_A_T4_reference_mixed10 U2_A_T4_oval_soft,,,0,1,ok,not_run
+U2_A_T3_oval_mixed10,U2,A+T3,oval,mixed10,LR,U2_A_T3_reference_mixed10 U2_A_T3_oval_soft,,,0,1,ok,not_run
+U1_A_T4_oval_mixed10,U1,A+T4,oval,mixed10,LR,U1_A_T4_reference_mixed10 U1_A_T4_oval_soft,,,0,0,ok,not_run
+U1_A_T3_oval_mixed10,U1,A+T3,oval,mixed10,LR,U1_A_T3_reference_mixed10 U1_A_T3_oval_soft,CT_cut,,0,0,excluded,not_run
+U2_A_oval_mixed10,U2,A,oval,mixed10,LR,U2_A_reference_mixed10 U2_A_oval_soft,,,0,0,ok,not_run
+U2_A_R100_oval_mixed10,U2,A+R100,oval,mixed10,LR,U2_A_R100_reference_mixed10 U2_A_R100_oval_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_oval_mixed10,U2,A+R200,oval,mixed10,LR,U2_A_R200_reference_mixed10 U2_A_R200_oval_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_oval_mixed10,U2,T3+T4,oval,mixed10,LR,U2_T3_T4_reference_mixed10 U2_T3_T4_oval_soft,,,0,0,ok,not_run
+U2_T3_R100_oval_mixed10,U2,T3+R100,oval,mixed10,LR,U2_T3_R100_reference_mixed10 U2_T3_R100_oval_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_oval_mixed10,U2,T3+R200,oval,mixed10,LR,U2_T3_R200_reference_mixed10 U2_T3_R200_oval_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_oval_mixed10,U2,T4+R100,oval,mixed10,LR,U2_T4_R100_reference_mixed10 U2_T4_R100_oval_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_oval_mixed10,U2,T4+R200,oval,mixed10,LR,U2_T4_R200_reference_mixed10 U2_T4_R200_oval_soft,,posterior_contour,1,0,ok,not_run
+U1_A_oval_mixed10,U1,A,oval,mixed10,LR,U1_A_reference_mixed10 U1_A_oval_soft,,,0,0,ok,not_run
+U1_A_R100_oval_mixed10,U1,A+R100,oval,mixed10,LR,U1_A_R100_reference_mixed10 U1_A_R100_oval_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_oval_mixed10,U1,A+R200,oval,mixed10,LR,U1_A_R200_reference_mixed10 U1_A_R200_oval_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_oval_mixed10,U1,T3+T4,oval,mixed10,LR,U1_T3_T4_reference_mixed10 U1_T3_T4_oval_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_oval_mixed10,U1,T3+R100,oval,mixed10,LR,U1_T3_R100_reference_mixed10 U1_T3_R100_oval_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_oval_mixed10,U1,T3+R200,oval,mixed10,LR,U1_T3_R200_reference_mixed10 U1_T3_R200_oval_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_oval_mixed10,U1,T4+R100,oval,mixed10,LR,U1_T4_R100_reference_mixed10 U1_T4_R100_oval_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_oval_mixed10,U1,T4+R200,oval,mixed10,LR,U1_T4_R200_reference_mixed10 U1_T4_R200_oval_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_oval_layer10,U2,A+T4,oval,layer10,LR,U2_A_T4_reference_layer10 U2_A_T4_oval_soft U2_A_T4_oval_mixed10,,,0,1,ok,not_run
+U2_A_T3_oval_layer10,U2,A+T3,oval,layer10,LR,U2_A_T3_reference_layer10 U2_A_T3_oval_soft U2_A_T3_oval_mixed10,,,0,1,ok,not_run
+U1_A_T4_oval_layer10,U1,A+T4,oval,layer10,LR,U1_A_T4_reference_layer10 U1_A_T4_oval_soft U1_A_T4_oval_mixed10,,,0,0,ok,not_run
+U1_A_T3_oval_layer10,U1,A+T3,oval,layer10,LR,U1_A_T3_reference_layer10 U1_A_T3_oval_soft U1_A_T3_oval_mixed10,CT_cut,,0,0,excluded,not_run
+U2_A_oval_layer10,U2,A,oval,layer10,LR,U2_A_reference_layer10 U2_A_oval_soft U2_A_oval_mixed10,,,0,0,ok,not_run
+U2_A_R100_oval_layer10,U2,A+R100,oval,layer10,LR,U2_A_R100_reference_layer10 U2_A_R100_oval_soft U2_A_R100_oval_mixed10,,posterior_contour,1,2,ok,not_run
+U2_A_R200_oval_layer10,U2,A+R200,oval,layer10,LR,U2_A_R200_reference_layer10 U2_A_R200_oval_soft U2_A_R200_oval_mixed10,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_oval_layer10,U2,T3+T4,oval,layer10,LR,U2_T3_T4_reference_layer10 U2_T3_T4_oval_soft U2_T3_T4_oval_mixed10,,,0,0,ok,not_run
+U2_T3_R100_oval_layer10,U2,T3+R100,oval,layer10,LR,U2_T3_R100_reference_layer10 U2_T3_R100_oval_soft U2_T3_R100_oval_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_oval_layer10,U2,T3+R200,oval,layer10,LR,U2_T3_R200_reference_layer10 U2_T3_R200_oval_soft U2_T3_R200_oval_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_oval_layer10,U2,T4+R100,oval,layer10,LR,U2_T4_R100_reference_layer10 U2_T4_R100_oval_soft U2_T4_R100_oval_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_oval_layer10,U2,T4+R200,oval,layer10,LR,U2_T4_R200_reference_layer10 U2_T4_R200_oval_soft U2_T4_R200_oval_mixed10,,posterior_contour,1,0,ok,not_run
+U1_A_oval_layer10,U1,A,oval,layer10,LR,U1_A_reference_layer10 U1_A_oval_soft U1_A_oval_mixed10,,,0,0,ok,not_run
+U1_A_R100_oval_layer10,U1,A+R100,oval,layer10,LR,U1_A_R100_reference_layer10 U1_A_R100_oval_soft U1_A_R100_oval_mixed10,,posterior_contour,0,2,ok,not_run
+U1_A_R200_oval_layer10,U1,A+R200,oval,layer10,LR,U1_A_R200_reference_layer10 U1_A_R200_oval_soft U1_A_R200_oval_mixed10,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_oval_layer10,U1,T3+T4,oval,layer10,LR,U1_T3_T4_reference_layer10 U1_T3_T4_oval_soft U1_T3_T4_oval_mixed10,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_oval_layer10,U1,T3+R100,oval,layer10,LR,U1_T3_R100_reference_layer10 U1_T3_R100_oval_soft U1_T3_R100_oval_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_oval_layer10,U1,T3+R200,oval,layer10,LR,U1_T3_R200_reference_layer10 U1_T3_R200_oval_soft U1_T3_R200_oval_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_oval_layer10,U1,T4+R100,oval,layer10,LR,U1_T4_R100_reference_layer10 U1_T4_R100_oval_soft U1_T4_R100_oval_mixed10,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_oval_layer10,U1,T4+R200,oval,layer10,LR,U1_T4_R200_reference_layer10 U1_T4_R200_oval_soft U1_T4_R200_oval_mixed10,,posterior_contour,0,0,ok,not_run
+U2_A_T4_oval_core,U2,A+T4,oval,core,LR,U2_A_T4_reference_core U2_A_T4_oval_soft,,,0,1,ok,not_run
+U2_A_T3_oval_core,U2,A+T3,oval,core,LR,U2_A_T3_reference_core U2_A_T3_oval_soft,,,0,1,ok,not_run
+U1_A_T4_oval_core,U1,A+T4,oval,core,LR,U1_A_T4_reference_core U1_A_T4_oval_soft,,,0,0,ok,not_run
+U1_A_T3_oval_core,U1,A+T3,oval,core,LR,U1_A_T3_reference_core U1_A_T3_oval_soft,CT_cut,,0,0,excluded,not_run
+U2_A_oval_core,U2,A,oval,core,LR,U2_A_reference_core U2_A_oval_soft,,,0,0,ok,not_run
+U2_A_R100_oval_core,U2,A+R100,oval,core,LR,U2_A_R100_reference_core U2_A_R100_oval_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_oval_core,U2,A+R200,oval,core,LR,U2_A_R200_reference_core U2_A_R200_oval_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_oval_core,U2,T3+T4,oval,core,LR,U2_T3_T4_reference_core U2_T3_T4_oval_soft,,,0,0,ok,not_run
+U2_T3_R100_oval_core,U2,T3+R100,oval,core,LR,U2_T3_R100_reference_core U2_T3_R100_oval_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_oval_core,U2,T3+R200,oval,core,LR,U2_T3_R200_reference_core U2_T3_R200_oval_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_oval_core,U2,T4+R100,oval,core,LR,U2_T4_R100_reference_core U2_T4_R100_oval_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_oval_core,U2,T4+R200,oval,core,LR,U2_T4_R200_reference_core U2_T4_R200_oval_soft,,posterior_contour,1,0,ok,not_run
+U1_A_oval_core,U1,A,oval,core,LR,U1_A_reference_core U1_A_oval_soft,,,0,0,ok,not_run
+U1_A_R100_oval_core,U1,A+R100,oval,core,LR,U1_A_R100_reference_core U1_A_R100_oval_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_oval_core,U1,A+R200,oval,core,LR,U1_A_R200_reference_core U1_A_R200_oval_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_oval_core,U1,T3+T4,oval,core,LR,U1_T3_T4_reference_core U1_T3_T4_oval_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_oval_core,U1,T3+R100,oval,core,LR,U1_T3_R100_reference_core U1_T3_R100_oval_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_oval_core,U1,T3+R200,oval,core,LR,U1_T3_R200_reference_core U1_T3_R200_oval_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_oval_core,U1,T4+R100,oval,core,LR,U1_T4_R100_reference_core U1_T4_R100_oval_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_oval_core,U1,T4+R200,oval,core,LR,U1_T4_R200_reference_core U1_T4_R200_oval_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_oval_both,U2,A+T4,oval,both,LR,U2_A_T4_reference_both U2_A_T4_oval_soft U2_A_T4_oval_layer10 U2_A_T4_oval_core,,,0,1,ok,not_run
+U2_A_T3_oval_both,U2,A+T3,oval,both,LR,U2_A_T3_reference_both U2_A_T3_oval_soft U2_A_T3_oval_layer10 U2_A_T3_oval_core,,,0,1,ok,not_run
+U1_A_T4_oval_both,U1,A+T4,oval,both,LR,U1_A_T4_reference_both U1_A_T4_oval_soft U1_A_T4_oval_layer10 U1_A_T4_oval_core,,,0,0,ok,not_run
+U1_A_T3_oval_both,U1,A+T3,oval,both,LR,U1_A_T3_reference_both U1_A_T3_oval_soft U1_A_T3_oval_layer10 U1_A_T3_oval_core,CT_cut,,0,0,excluded,not_run
+U2_A_oval_both,U2,A,oval,both,LR,U2_A_reference_both U2_A_oval_soft U2_A_oval_layer10 U2_A_oval_core,,,0,0,ok,not_run
+U2_A_R100_oval_both,U2,A+R100,oval,both,LR,U2_A_R100_reference_both U2_A_R100_oval_soft U2_A_R100_oval_layer10 U2_A_R100_oval_core,,posterior_contour,1,2,ok,not_run
+U2_A_R200_oval_both,U2,A+R200,oval,both,LR,U2_A_R200_reference_both U2_A_R200_oval_soft U2_A_R200_oval_layer10 U2_A_R200_oval_core,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_oval_both,U2,T3+T4,oval,both,LR,U2_T3_T4_reference_both U2_T3_T4_oval_soft U2_T3_T4_oval_layer10 U2_T3_T4_oval_core,,,0,0,ok,not_run
+U2_T3_R100_oval_both,U2,T3+R100,oval,both,LR,U2_T3_R100_reference_both U2_T3_R100_oval_soft U2_T3_R100_oval_layer10 U2_T3_R100_oval_core,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_oval_both,U2,T3+R200,oval,both,LR,U2_T3_R200_reference_both U2_T3_R200_oval_soft U2_T3_R200_oval_layer10 U2_T3_R200_oval_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_oval_both,U2,T4+R100,oval,both,LR,U2_T4_R100_reference_both U2_T4_R100_oval_soft U2_T4_R100_oval_layer10 U2_T4_R100_oval_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_oval_both,U2,T4+R200,oval,both,LR,U2_T4_R200_reference_both U2_T4_R200_oval_soft U2_T4_R200_oval_layer10 U2_T4_R200_oval_core,,posterior_contour,1,0,ok,not_run
+U1_A_oval_both,U1,A,oval,both,LR,U1_A_reference_both U1_A_oval_soft U1_A_oval_layer10 U1_A_oval_core,,,0,0,ok,not_run
+U1_A_R100_oval_both,U1,A+R100,oval,both,LR,U1_A_R100_reference_both U1_A_R100_oval_soft U1_A_R100_oval_layer10 U1_A_R100_oval_core,,posterior_contour,0,2,ok,not_run
+U1_A_R200_oval_both,U1,A+R200,oval,both,LR,U1_A_R200_reference_both U1_A_R200_oval_soft U1_A_R200_oval_layer10 U1_A_R200_oval_core,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_oval_both,U1,T3+T4,oval,both,LR,U1_T3_T4_reference_both U1_T3_T4_oval_soft U1_T3_T4_oval_layer10 U1_T3_T4_oval_core,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_oval_both,U1,T3+R100,oval,both,LR,U1_T3_R100_reference_both U1_T3_R100_oval_soft U1_T3_R100_oval_layer10 U1_T3_R100_oval_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_oval_both,U1,T3+R200,oval,both,LR,U1_T3_R200_reference_both U1_T3_R200_oval_soft U1_T3_R200_oval_layer10 U1_T3_R200_oval_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_oval_both,U1,T4+R100,oval,both,LR,U1_T4_R100_reference_both U1_T4_R100_oval_soft U1_T4_R100_oval_layer10 U1_T4_R100_oval_core,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_oval_both,U1,T4+R200,oval,both,LR,U1_T4_R200_reference_both U1_T4_R200_oval_soft U1_T4_R200_oval_layer10 U1_T4_R200_oval_core,,posterior_contour,0,0,ok,not_run
+U2_A_T4_radius_soft,U2,A+T4,radius,soft,LR,U2_A_T4_reference_soft,,,0,1,ok,not_run
+U2_A_T3_radius_soft,U2,A+T3,radius,soft,LR,U2_A_T3_reference_soft,,,0,1,ok,not_run
+U1_A_T4_radius_soft,U1,A+T4,radius,soft,LR,U1_A_T4_reference_soft,,,0,0,ok,not_run
+U1_A_T3_radius_soft,U1,A+T3,radius,soft,LR,U1_A_T3_reference_soft,CT_cut,,0,0,excluded,not_run
+U2_A_radius_soft,U2,A,radius,soft,LR,U2_A_reference_soft,,,0,0,ok,not_run
+U2_A_R100_radius_soft,U2,A+R100,radius,soft,LR,U2_A_R100_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_radius_soft,U2,A+R200,radius,soft,LR,U2_A_R200_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_radius_soft,U2,T3+T4,radius,soft,LR,U2_T3_T4_reference_soft,,,0,0,ok,not_run
+U2_T3_R100_radius_soft,U2,T3+R100,radius,soft,LR,U2_T3_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_radius_soft,U2,T3+R200,radius,soft,LR,U2_T3_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_radius_soft,U2,T4+R100,radius,soft,LR,U2_T4_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_radius_soft,U2,T4+R200,radius,soft,LR,U2_T4_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U1_A_radius_soft,U1,A,radius,soft,LR,U1_A_reference_soft,,,0,0,ok,not_run
+U1_A_R100_radius_soft,U1,A+R100,radius,soft,LR,U1_A_R100_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_radius_soft,U1,A+R200,radius,soft,LR,U1_A_R200_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_radius_soft,U1,T3+T4,radius,soft,LR,U1_T3_T4_reference_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_radius_soft,U1,T3+R100,radius,soft,LR,U1_T3_R100_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_radius_soft,U1,T3+R200,radius,soft,LR,U1_T3_R200_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_radius_soft,U1,T4+R100,radius,soft,LR,U1_T4_R100_reference_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_radius_soft,U1,T4+R200,radius,soft,LR,U1_T4_R200_reference_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_radius_mixed10,U2,A+T4,radius,mixed10,LR,U2_A_T4_reference_mixed10 U2_A_T4_radius_soft,,,0,1,ok,not_run
+U2_A_T3_radius_mixed10,U2,A+T3,radius,mixed10,LR,U2_A_T3_reference_mixed10 U2_A_T3_radius_soft,,,0,1,ok,not_run
+U1_A_T4_radius_mixed10,U1,A+T4,radius,mixed10,LR,U1_A_T4_reference_mixed10 U1_A_T4_radius_soft,,,0,0,ok,not_run
+U1_A_T3_radius_mixed10,U1,A+T3,radius,mixed10,LR,U1_A_T3_reference_mixed10 U1_A_T3_radius_soft,CT_cut,,0,0,excluded,not_run
+U2_A_radius_mixed10,U2,A,radius,mixed10,LR,U2_A_reference_mixed10 U2_A_radius_soft,,,0,0,ok,not_run
+U2_A_R100_radius_mixed10,U2,A+R100,radius,mixed10,LR,U2_A_R100_reference_mixed10 U2_A_R100_radius_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_radius_mixed10,U2,A+R200,radius,mixed10,LR,U2_A_R200_reference_mixed10 U2_A_R200_radius_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_radius_mixed10,U2,T3+T4,radius,mixed10,LR,U2_T3_T4_reference_mixed10 U2_T3_T4_radius_soft,,,0,0,ok,not_run
+U2_T3_R100_radius_mixed10,U2,T3+R100,radius,mixed10,LR,U2_T3_R100_reference_mixed10 U2_T3_R100_radius_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_radius_mixed10,U2,T3+R200,radius,mixed10,LR,U2_T3_R200_reference_mixed10 U2_T3_R200_radius_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_radius_mixed10,U2,T4+R100,radius,mixed10,LR,U2_T4_R100_reference_mixed10 U2_T4_R100_radius_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_radius_mixed10,U2,T4+R200,radius,mixed10,LR,U2_T4_R200_reference_mixed10 U2_T4_R200_radius_soft,,posterior_contour,1,0,ok,not_run
+U1_A_radius_mixed10,U1,A,radius,mixed10,LR,U1_A_reference_mixed10 U1_A_radius_soft,,,0,0,ok,not_run
+U1_A_R100_radius_mixed10,U1,A+R100,radius,mixed10,LR,U1_A_R100_reference_mixed10 U1_A_R100_radius_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_radius_mixed10,U1,A+R200,radius,mixed10,LR,U1_A_R200_reference_mixed10 U1_A_R200_radius_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_radius_mixed10,U1,T3+T4,radius,mixed10,LR,U1_T3_T4_reference_mixed10 U1_T3_T4_radius_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_radius_mixed10,U1,T3+R100,radius,mixed10,LR,U1_T3_R100_reference_mixed10 U1_T3_R100_radius_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_radius_mixed10,U1,T3+R200,radius,mixed10,LR,U1_T3_R200_reference_mixed10 U1_T3_R200_radius_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_radius_mixed10,U1,T4+R100,radius,mixed10,LR,U1_T4_R100_reference_mixed10 U1_T4_R100_radius_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_radius_mixed10,U1,T4+R200,radius,mixed10,LR,U1_T4_R200_reference_mixed10 U1_T4_R200_radius_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_radius_layer10,U2,A+T4,radius,layer10,LR,U2_A_T4_reference_layer10 U2_A_T4_radius_soft U2_A_T4_radius_mixed10,,,0,1,ok,not_run
+U2_A_T3_radius_layer10,U2,A+T3,radius,layer10,LR,U2_A_T3_reference_layer10 U2_A_T3_radius_soft U2_A_T3_radius_mixed10,,,0,1,ok,not_run
+U1_A_T4_radius_layer10,U1,A+T4,radius,layer10,LR,U1_A_T4_reference_layer10 U1_A_T4_radius_soft U1_A_T4_radius_mixed10,,,0,0,ok,not_run
+U1_A_T3_radius_layer10,U1,A+T3,radius,layer10,LR,U1_A_T3_reference_layer10 U1_A_T3_radius_soft U1_A_T3_radius_mixed10,CT_cut,,0,0,excluded,not_run
+U2_A_radius_layer10,U2,A,radius,layer10,LR,U2_A_reference_layer10 U2_A_radius_soft U2_A_radius_mixed10,,,0,0,ok,not_run
+U2_A_R100_radius_layer10,U2,A+R100,radius,layer10,LR,U2_A_R100_reference_layer10 U2_A_R100_radius_soft U2_A_R100_radius_mixed10,,posterior_contour,1,2,ok,not_run
+U2_A_R200_radius_layer10,U2,A+R200,radius,layer10,LR,U2_A_R200_reference_layer10 U2_A_R200_radius_soft U2_A_R200_radius_mixed10,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_radius_layer10,U2,T3+T4,radius,layer10,LR,U2_T3_T4_reference_layer10 U2_T3_T4_radius_soft U2_T3_T4_radius_mixed10,,,0,0,ok,not_run
+U2_T3_R100_radius_layer10,U2,T3+R100,radius,layer10,LR,U2_T3_R100_reference_layer10 U2_T3_R100_radius_soft U2_T3_R100_radius_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_radius_layer10,U2,T3+R200,radius,layer10,LR,U2_T3_R200_reference_layer10 U2_T3_R200_radius_soft U2_T3_R200_radius_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_radius_layer10,U2,T4+R100,radius,layer10,LR,U2_T4_R100_reference_layer10 U2_T4_R100_radius_soft U2_T4_R100_radius_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_radius_layer10,U2,T4+R200,radius,layer10,LR,U2_T4_R200_reference_layer10 U2_T4_R200_radius_soft U2_T4_R200_radius_mixed10,,posterior_contour,1,0,ok,not_run
+U1_A_radius_layer10,U1,A,radius,layer10,LR,U1_A_reference_layer10 U1_A_radius_soft U1_A_radius_mixed10,,,0,0,ok,not_run
+U1_A_R100_radius_layer10,U1,A+R100,radius,layer10,LR,U1_A_R100_reference_layer10 U1_A_R100_radius_soft U1_A_R100_radius_mixed10,,posterior_contour,0,2,ok,not_run
+U1_A_R200_radius_layer10,U1,A+R200,radius,layer10,LR,U1_A_R200_reference_layer10 U1_A_R200_radius_soft U1_A_R200_radius_mixed10,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_radius_layer10,U1,T3+T4,radius,layer10,LR,U1_T3_T4_reference_layer10 U1_T3_T4_radius_soft U1_T3_T4_radius_mixed10,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_radius_layer10,U1,T3+R100,radius,layer10,LR,U1_T3_R100_reference_layer10 U1_T3_R100_radius_soft U1_T3_R100_radius_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_radius_layer10,U1,T3+R200,radius,layer10,LR,U1_T3_R200_reference_layer10 U1_T3_R200_radius_soft U1_T3_R200_radius_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_radius_layer10,U1,T4+R100,radius,layer10,LR,U1_T4_R100_reference_layer10 U1_T4_R100_radius_soft U1_T4_R100_radius_mixed10,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_radius_layer10,U1,T4+R200,radius,layer10,LR,U1_T4_R200_reference_layer10 U1_T4_R200_radius_soft U1_T4_R200_radius_mixed10,,posterior_contour,0,0,ok,not_run
+U2_A_T4_radius_core,U2,A+T4,radius,core,LR,U2_A_T4_reference_core U2_A_T4_radius_soft,,,0,1,ok,not_run
+U2_A_T3_radius_core,U2,A+T3,radius,core,LR,U2_A_T3_reference_core U2_A_T3_radius_soft,,,0,1,ok,not_run
+U1_A_T4_radius_core,U1,A+T4,radius,core,LR,U1_A_T4_reference_core U1_A_T4_radius_soft,,,0,0,ok,not_run
+U1_A_T3_radius_core,U1,A+T3,radius,core,LR,U1_A_T3_reference_core U1_A_T3_radius_soft,CT_cut,,0,0,excluded,not_run
+U2_A_radius_core,U2,A,radius,core,LR,U2_A_reference_core U2_A_radius_soft,,,0,0,ok,not_run
+U2_A_R100_radius_core,U2,A+R100,radius,core,LR,U2_A_R100_reference_core U2_A_R100_radius_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_radius_core,U2,A+R200,radius,core,LR,U2_A_R200_reference_core U2_A_R200_radius_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_radius_core,U2,T3+T4,radius,core,LR,U2_T3_T4_reference_core U2_T3_T4_radius_soft,,,0,0,ok,not_run
+U2_T3_R100_radius_core,U2,T3+R100,radius,core,LR,U2_T3_R100_reference_core U2_T3_R100_radius_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_radius_core,U2,T3+R200,radius,core,LR,U2_T3_R200_reference_core U2_T3_R200_radius_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_radius_core,U2,T4+R100,radius,core,LR,U2_T4_R100_reference_core U2_T4_R100_radius_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_radius_core,U2,T4+R200,radius,core,LR,U2_T4_R200_reference_core U2_T4_R200_radius_soft,,posterior_contour,1,0,ok,not_run
+U1_A_radius_core,U1,A,radius,core,LR,U1_A_reference_core U1_A_radius_soft,,,0,0,ok,not_run
+U1_A_R100_radius_core,U1,A+R100,radius,core,LR,U1_A_R100_reference_core U1_A_R100_radius_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_radius_core,U1,A+R200,radius,core,LR,U1_A_R200_reference_core U1_A_R200_radius_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_radius_core,U1,T3+T4,radius,core,LR,U1_T3_T4_reference_core U1_T3_T4_radius_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_radius_core,U1,T3+R100,radius,core,LR,U1_T3_R100_reference_core U1_T3_R100_radius_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_radius_core,U1,T3+R200,radius,core,LR,U1_T3_R200_reference_core U1_T3_R200_radius_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_radius_core,U1,T4+R100,radius,core,LR,U1_T4_R100_reference_core U1_T4_R100_radius_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_radius_core,U1,T4+R200,radius,core,LR,U1_T4_R200_reference_core U1_T4_R200_radius_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_radius_both,U2,A+T4,radius,both,LR,U2_A_T4_reference_both U2_A_T4_radius_soft U2_A_T4_radius_layer10 U2_A_T4_radius_core,,,0,1,ok,not_run
+U2_A_T3_radius_both,U2,A+T3,radius,both,LR,U2_A_T3_reference_both U2_A_T3_radius_soft U2_A_T3_radius_layer10 U2_A_T3_radius_core,,,0,1,ok,not_run
+U1_A_T4_radius_both,U1,A+T4,radius,both,LR,U1_A_T4_reference_both U1_A_T4_radius_soft U1_A_T4_radius_layer10 U1_A_T4_radius_core,,,0,0,ok,not_run
+U1_A_T3_radius_both,U1,A+T3,radius,both,LR,U1_A_T3_reference_both U1_A_T3_radius_soft U1_A_T3_radius_layer10 U1_A_T3_radius_core,CT_cut,,0,0,excluded,not_run
+U2_A_radius_both,U2,A,radius,both,LR,U2_A_reference_both U2_A_radius_soft U2_A_radius_layer10 U2_A_radius_core,,,0,0,ok,not_run
+U2_A_R100_radius_both,U2,A+R100,radius,both,LR,U2_A_R100_reference_both U2_A_R100_radius_soft U2_A_R100_radius_layer10 U2_A_R100_radius_core,,posterior_contour,1,2,ok,not_run
+U2_A_R200_radius_both,U2,A+R200,radius,both,LR,U2_A_R200_reference_both U2_A_R200_radius_soft U2_A_R200_radius_layer10 U2_A_R200_radius_core,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_radius_both,U2,T3+T4,radius,both,LR,U2_T3_T4_reference_both U2_T3_T4_radius_soft U2_T3_T4_radius_layer10 U2_T3_T4_radius_core,,,0,0,ok,not_run
+U2_T3_R100_radius_both,U2,T3+R100,radius,both,LR,U2_T3_R100_reference_both U2_T3_R100_radius_soft U2_T3_R100_radius_layer10 U2_T3_R100_radius_core,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_radius_both,U2,T3+R200,radius,both,LR,U2_T3_R200_reference_both U2_T3_R200_radius_soft U2_T3_R200_radius_layer10 U2_T3_R200_radius_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_radius_both,U2,T4+R100,radius,both,LR,U2_T4_R100_reference_both U2_T4_R100_radius_soft U2_T4_R100_radius_layer10 U2_T4_R100_radius_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_radius_both,U2,T4+R200,radius,both,LR,U2_T4_R200_reference_both U2_T4_R200_radius_soft U2_T4_R200_radius_layer10 U2_T4_R200_radius_core,,posterior_contour,1,0,ok,not_run
+U1_A_radius_both,U1,A,radius,both,LR,U1_A_reference_both U1_A_radius_soft U1_A_radius_layer10 U1_A_radius_core,,,0,0,ok,not_run
+U1_A_R100_radius_both,U1,A+R100,radius,both,LR,U1_A_R100_reference_both U1_A_R100_radius_soft U1_A_R100_radius_layer10 U1_A_R100_radius_core,,posterior_contour,0,2,ok,not_run
+U1_A_R200_radius_both,U1,A+R200,radius,both,LR,U1_A_R200_reference_both U1_A_R200_radius_soft U1_A_R200_radius_layer10 U1_A_R200_radius_core,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_radius_both,U1,T3+T4,radius,both,LR,U1_T3_T4_reference_both U1_T3_T4_radius_soft U1_T3_T4_radius_layer10 U1_T3_T4_radius_core,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_radius_both,U1,T3+R100,radius,both,LR,U1_T3_R100_reference_both U1_T3_R100_radius_soft U1_T3_R100_radius_layer10 U1_T3_R100_radius_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_radius_both,U1,T3+R200,radius,both,LR,U1_T3_R200_reference_both U1_T3_R200_radius_soft U1_T3_R200_radius_layer10 U1_T3_R200_radius_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_radius_both,U1,T4+R100,radius,both,LR,U1_T4_R100_reference_both U1_T4_R100_radius_soft U1_T4_R100_radius_layer10 U1_T4_R100_radius_core,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_radius_both,U1,T4+R200,radius,both,LR,U1_T4_R200_reference_both U1_T4_R200_radius_soft U1_T4_R200_radius_layer10 U1_T4_R200_radius_core,,posterior_contour,0,0,ok,not_run
+U2_A_T4_taper_soft,U2,A+T4,taper,soft,LR,U2_A_T4_reference_soft,,,0,1,ok,not_run
+U2_A_T3_taper_soft,U2,A+T3,taper,soft,LR,U2_A_T3_reference_soft,,,0,1,ok,not_run
+U1_A_T4_taper_soft,U1,A+T4,taper,soft,LR,U1_A_T4_reference_soft,,,0,0,ok,not_run
+U1_A_T3_taper_soft,U1,A+T3,taper,soft,LR,U1_A_T3_reference_soft,CT_cut,,0,0,excluded,not_run
+U2_A_taper_soft,U2,A,taper,soft,LR,U2_A_reference_soft,,,0,0,ok,not_run
+U2_A_R100_taper_soft,U2,A+R100,taper,soft,LR,U2_A_R100_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_taper_soft,U2,A+R200,taper,soft,LR,U2_A_R200_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_taper_soft,U2,T3+T4,taper,soft,LR,U2_T3_T4_reference_soft,,,0,0,ok,not_run
+U2_T3_R100_taper_soft,U2,T3+R100,taper,soft,LR,U2_T3_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_taper_soft,U2,T3+R200,taper,soft,LR,U2_T3_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_taper_soft,U2,T4+R100,taper,soft,LR,U2_T4_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_taper_soft,U2,T4+R200,taper,soft,LR,U2_T4_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U1_A_taper_soft,U1,A,taper,soft,LR,U1_A_reference_soft,,,0,0,ok,not_run
+U1_A_R100_taper_soft,U1,A+R100,taper,soft,LR,U1_A_R100_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_taper_soft,U1,A+R200,taper,soft,LR,U1_A_R200_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_taper_soft,U1,T3+T4,taper,soft,LR,U1_T3_T4_reference_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_taper_soft,U1,T3+R100,taper,soft,LR,U1_T3_R100_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_taper_soft,U1,T3+R200,taper,soft,LR,U1_T3_R200_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_taper_soft,U1,T4+R100,taper,soft,LR,U1_T4_R100_reference_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_taper_soft,U1,T4+R200,taper,soft,LR,U1_T4_R200_reference_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_taper_mixed10,U2,A+T4,taper,mixed10,LR,U2_A_T4_reference_mixed10 U2_A_T4_taper_soft,,,0,1,ok,not_run
+U2_A_T3_taper_mixed10,U2,A+T3,taper,mixed10,LR,U2_A_T3_reference_mixed10 U2_A_T3_taper_soft,,,0,1,ok,not_run
+U1_A_T4_taper_mixed10,U1,A+T4,taper,mixed10,LR,U1_A_T4_reference_mixed10 U1_A_T4_taper_soft,,,0,0,ok,not_run
+U1_A_T3_taper_mixed10,U1,A+T3,taper,mixed10,LR,U1_A_T3_reference_mixed10 U1_A_T3_taper_soft,CT_cut,,0,0,excluded,not_run
+U2_A_taper_mixed10,U2,A,taper,mixed10,LR,U2_A_reference_mixed10 U2_A_taper_soft,,,0,0,ok,not_run
+U2_A_R100_taper_mixed10,U2,A+R100,taper,mixed10,LR,U2_A_R100_reference_mixed10 U2_A_R100_taper_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_taper_mixed10,U2,A+R200,taper,mixed10,LR,U2_A_R200_reference_mixed10 U2_A_R200_taper_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_taper_mixed10,U2,T3+T4,taper,mixed10,LR,U2_T3_T4_reference_mixed10 U2_T3_T4_taper_soft,,,0,0,ok,not_run
+U2_T3_R100_taper_mixed10,U2,T3+R100,taper,mixed10,LR,U2_T3_R100_reference_mixed10 U2_T3_R100_taper_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_taper_mixed10,U2,T3+R200,taper,mixed10,LR,U2_T3_R200_reference_mixed10 U2_T3_R200_taper_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_taper_mixed10,U2,T4+R100,taper,mixed10,LR,U2_T4_R100_reference_mixed10 U2_T4_R100_taper_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_taper_mixed10,U2,T4+R200,taper,mixed10,LR,U2_T4_R200_reference_mixed10 U2_T4_R200_taper_soft,,posterior_contour,1,0,ok,not_run
+U1_A_taper_mixed10,U1,A,taper,mixed10,LR,U1_A_reference_mixed10 U1_A_taper_soft,,,0,0,ok,not_run
+U1_A_R100_taper_mixed10,U1,A+R100,taper,mixed10,LR,U1_A_R100_reference_mixed10 U1_A_R100_taper_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_taper_mixed10,U1,A+R200,taper,mixed10,LR,U1_A_R200_reference_mixed10 U1_A_R200_taper_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_taper_mixed10,U1,T3+T4,taper,mixed10,LR,U1_T3_T4_reference_mixed10 U1_T3_T4_taper_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_taper_mixed10,U1,T3+R100,taper,mixed10,LR,U1_T3_R100_reference_mixed10 U1_T3_R100_taper_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_taper_mixed10,U1,T3+R200,taper,mixed10,LR,U1_T3_R200_reference_mixed10 U1_T3_R200_taper_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_taper_mixed10,U1,T4+R100,taper,mixed10,LR,U1_T4_R100_reference_mixed10 U1_T4_R100_taper_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_taper_mixed10,U1,T4+R200,taper,mixed10,LR,U1_T4_R200_reference_mixed10 U1_T4_R200_taper_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_taper_layer10,U2,A+T4,taper,layer10,LR,U2_A_T4_reference_layer10 U2_A_T4_taper_soft U2_A_T4_taper_mixed10,,,0,1,ok,not_run
+U2_A_T3_taper_layer10,U2,A+T3,taper,layer10,LR,U2_A_T3_reference_layer10 U2_A_T3_taper_soft U2_A_T3_taper_mixed10,,,0,1,ok,not_run
+U1_A_T4_taper_layer10,U1,A+T4,taper,layer10,LR,U1_A_T4_reference_layer10 U1_A_T4_taper_soft U1_A_T4_taper_mixed10,,,0,0,ok,not_run
+U1_A_T3_taper_layer10,U1,A+T3,taper,layer10,LR,U1_A_T3_reference_layer10 U1_A_T3_taper_soft U1_A_T3_taper_mixed10,CT_cut,,0,0,excluded,not_run
+U2_A_taper_layer10,U2,A,taper,layer10,LR,U2_A_reference_layer10 U2_A_taper_soft U2_A_taper_mixed10,,,0,0,ok,not_run
+U2_A_R100_taper_layer10,U2,A+R100,taper,layer10,LR,U2_A_R100_reference_layer10 U2_A_R100_taper_soft U2_A_R100_taper_mixed10,,posterior_contour,1,2,ok,not_run
+U2_A_R200_taper_layer10,U2,A+R200,taper,layer10,LR,U2_A_R200_reference_layer10 U2_A_R200_taper_soft U2_A_R200_taper_mixed10,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_taper_layer10,U2,T3+T4,taper,layer10,LR,U2_T3_T4_reference_layer10 U2_T3_T4_taper_soft U2_T3_T4_taper_mixed10,,,0,0,ok,not_run
+U2_T3_R100_taper_layer10,U2,T3+R100,taper,layer10,LR,U2_T3_R100_reference_layer10 U2_T3_R100_taper_soft U2_T3_R100_taper_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_taper_layer10,U2,T3+R200,taper,layer10,LR,U2_T3_R200_reference_layer10 U2_T3_R200_taper_soft U2_T3_R200_taper_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_taper_layer10,U2,T4+R100,taper,layer10,LR,U2_T4_R100_reference_layer10 U2_T4_R100_taper_soft U2_T4_R100_taper_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_taper_layer10,U2,T4+R200,taper,layer10,LR,U2_T4_R200_reference_layer10 U2_T4_R200_taper_soft U2_T4_R200_taper_mixed10,,posterior_contour,1,0,ok,not_run
+U1_A_taper_layer10,U1,A,taper,layer10,LR,U1_A_reference_layer10 U1_A_taper_soft U1_A_taper_mixed10,,,0,0,ok,not_run
+U1_A_R100_taper_layer10,U1,A+R100,taper,layer10,LR,U1_A_R100_reference_layer10 U1_A_R100_taper_soft U1_A_R100_taper_mixed10,,posterior_contour,0,2,ok,not_run
+U1_A_R200_taper_layer10,U1,A+R200,taper,layer10,LR,U1_A_R200_reference_layer10 U1_A_R200_taper_soft U1_A_R200_taper_mixed10,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_taper_layer10,U1,T3+T4,taper,layer10,LR,U1_T3_T4_reference_layer10 U1_T3_T4_taper_soft U1_T3_T4_taper_mixed10,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_taper_layer10,U1,T3+R100,taper,layer10,LR,U1_T3_R100_reference_layer10 U1_T3_R100_taper_soft U1_T3_R100_taper_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_taper_layer10,U1,T3+R200,taper,layer10,LR,U1_T3_R200_reference_layer10 U1_T3_R200_taper_soft U1_T3_R200_taper_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_taper_layer10,U1,T4+R100,taper,layer10,LR,U1_T4_R100_reference_layer10 U1_T4_R100_taper_soft U1_T4_R100_taper_mixed10,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_taper_layer10,U1,T4+R200,taper,layer10,LR,U1_T4_R200_reference_layer10 U1_T4_R200_taper_soft U1_T4_R200_taper_mixed10,,posterior_contour,0,0,ok,not_run
+U2_A_T4_taper_core,U2,A+T4,taper,core,LR,U2_A_T4_reference_core U2_A_T4_taper_soft,,,0,1,ok,not_run
+U2_A_T3_taper_core,U2,A+T3,taper,core,LR,U2_A_T3_reference_core U2_A_T3_taper_soft,,,0,1,ok,not_run
+U1_A_T4_taper_core,U1,A+T4,taper,core,LR,U1_A_T4_reference_core U1_A_T4_taper_soft,,,0,0,ok,not_run
+U1_A_T3_taper_core,U1,A+T3,taper,core,LR,U1_A_T3_reference_core U1_A_T3_taper_soft,CT_cut,,0,0,excluded,not_run
+U2_A_taper_core,U2,A,taper,core,LR,U2_A_reference_core U2_A_taper_soft,,,0,0,ok,not_run
+U2_A_R100_taper_core,U2,A+R100,taper,core,LR,U2_A_R100_reference_core U2_A_R100_taper_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_taper_core,U2,A+R200,taper,core,LR,U2_A_R200_reference_core U2_A_R200_taper_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_taper_core,U2,T3+T4,taper,core,LR,U2_T3_T4_reference_core U2_T3_T4_taper_soft,,,0,0,ok,not_run
+U2_T3_R100_taper_core,U2,T3+R100,taper,core,LR,U2_T3_R100_reference_core U2_T3_R100_taper_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_taper_core,U2,T3+R200,taper,core,LR,U2_T3_R200_reference_core U2_T3_R200_taper_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_taper_core,U2,T4+R100,taper,core,LR,U2_T4_R100_reference_core U2_T4_R100_taper_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_taper_core,U2,T4+R200,taper,core,LR,U2_T4_R200_reference_core U2_T4_R200_taper_soft,,posterior_contour,1,0,ok,not_run
+U1_A_taper_core,U1,A,taper,core,LR,U1_A_reference_core U1_A_taper_soft,,,0,0,ok,not_run
+U1_A_R100_taper_core,U1,A+R100,taper,core,LR,U1_A_R100_reference_core U1_A_R100_taper_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_taper_core,U1,A+R200,taper,core,LR,U1_A_R200_reference_core U1_A_R200_taper_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_taper_core,U1,T3+T4,taper,core,LR,U1_T3_T4_reference_core U1_T3_T4_taper_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_taper_core,U1,T3+R100,taper,core,LR,U1_T3_R100_reference_core U1_T3_R100_taper_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_taper_core,U1,T3+R200,taper,core,LR,U1_T3_R200_reference_core U1_T3_R200_taper_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_taper_core,U1,T4+R100,taper,core,LR,U1_T4_R100_reference_core U1_T4_R100_taper_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_taper_core,U1,T4+R200,taper,core,LR,U1_T4_R200_reference_core U1_T4_R200_taper_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_taper_both,U2,A+T4,taper,both,LR,U2_A_T4_reference_both U2_A_T4_taper_soft U2_A_T4_taper_layer10 U2_A_T4_taper_core,,,0,1,ok,not_run
+U2_A_T3_taper_both,U2,A+T3,taper,both,LR,U2_A_T3_reference_both U2_A_T3_taper_soft U2_A_T3_taper_layer10 U2_A_T3_taper_core,,,0,1,ok,not_run
+U1_A_T4_taper_both,U1,A+T4,taper,both,LR,U1_A_T4_reference_both U1_A_T4_taper_soft U1_A_T4_taper_layer10 U1_A_T4_taper_core,,,0,0,ok,not_run
+U1_A_T3_taper_both,U1,A+T3,taper,both,LR,U1_A_T3_reference_both U1_A_T3_taper_soft U1_A_T3_taper_layer10 U1_A_T3_taper_core,CT_cut,,0,0,excluded,not_run
+U2_A_taper_both,U2,A,taper,both,LR,U2_A_reference_both U2_A_taper_soft U2_A_taper_layer10 U2_A_taper_core,,,0,0,ok,not_run
+U2_A_R100_taper_both,U2,A+R100,taper,both,LR,U2_A_R100_reference_both U2_A_R100_taper_soft U2_A_R100_taper_layer10 U2_A_R100_taper_core,,posterior_contour,1,2,ok,not_run
+U2_A_R200_taper_both,U2,A+R200,taper,both,LR,U2_A_R200_reference_both U2_A_R200_taper_soft U2_A_R200_taper_layer10 U2_A_R200_taper_core,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_taper_both,U2,T3+T4,taper,both,LR,U2_T3_T4_reference_both U2_T3_T4_taper_soft U2_T3_T4_taper_layer10 U2_T3_T4_taper_core,,,0,0,ok,not_run
+U2_T3_R100_taper_both,U2,T3+R100,taper,both,LR,U2_T3_R100_reference_both U2_T3_R100_taper_soft U2_T3_R100_taper_layer10 U2_T3_R100_taper_core,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_taper_both,U2,T3+R200,taper,both,LR,U2_T3_R200_reference_both U2_T3_R200_taper_soft U2_T3_R200_taper_layer10 U2_T3_R200_taper_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_taper_both,U2,T4+R100,taper,both,LR,U2_T4_R100_reference_both U2_T4_R100_taper_soft U2_T4_R100_taper_layer10 U2_T4_R100_taper_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_taper_both,U2,T4+R200,taper,both,LR,U2_T4_R200_reference_both U2_T4_R200_taper_soft U2_T4_R200_taper_layer10 U2_T4_R200_taper_core,,posterior_contour,1,0,ok,not_run
+U1_A_taper_both,U1,A,taper,both,LR,U1_A_reference_both U1_A_taper_soft U1_A_taper_layer10 U1_A_taper_core,,,0,0,ok,not_run
+U1_A_R100_taper_both,U1,A+R100,taper,both,LR,U1_A_R100_reference_both U1_A_R100_taper_soft U1_A_R100_taper_layer10 U1_A_R100_taper_core,,posterior_contour,0,2,ok,not_run
+U1_A_R200_taper_both,U1,A+R200,taper,both,LR,U1_A_R200_reference_both U1_A_R200_taper_soft U1_A_R200_taper_layer10 U1_A_R200_taper_core,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_taper_both,U1,T3+T4,taper,both,LR,U1_T3_T4_reference_both U1_T3_T4_taper_soft U1_T3_T4_taper_layer10 U1_T3_T4_taper_core,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_taper_both,U1,T3+R100,taper,both,LR,U1_T3_R100_reference_both U1_T3_R100_taper_soft U1_T3_R100_taper_layer10 U1_T3_R100_taper_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_taper_both,U1,T3+R200,taper,both,LR,U1_T3_R200_reference_both U1_T3_R200_taper_soft U1_T3_R200_taper_layer10 U1_T3_R200_taper_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_taper_both,U1,T4+R100,taper,both,LR,U1_T4_R100_reference_both U1_T4_R100_taper_soft U1_T4_R100_taper_layer10 U1_T4_R100_taper_core,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_taper_both,U1,T4+R200,taper,both,LR,U1_T4_R200_reference_both U1_T4_R200_taper_soft U1_T4_R200_taper_layer10 U1_T4_R200_taper_core,,posterior_contour,0,0,ok,not_run
+U2_A_T4_longer_soft,U2,A+T4,longer,soft,LR,U2_A_T4_reference_soft,,,0,1,ok,not_run
+U2_A_T3_longer_soft,U2,A+T3,longer,soft,LR,U2_A_T3_reference_soft,,,0,1,ok,not_run
+U1_A_T4_longer_soft,U1,A+T4,longer,soft,LR,U1_A_T4_reference_soft,,,0,0,ok,not_run
+U1_A_T3_longer_soft,U1,A+T3,longer,soft,LR,U1_A_T3_reference_soft,CT_cut,,0,0,excluded,not_run
+U2_A_longer_soft,U2,A,longer,soft,LR,U2_A_reference_soft,,,0,0,ok,not_run
+U2_A_R100_longer_soft,U2,A+R100,longer,soft,LR,U2_A_R100_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_longer_soft,U2,A+R200,longer,soft,LR,U2_A_R200_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_longer_soft,U2,T3+T4,longer,soft,LR,U2_T3_T4_reference_soft,,,0,0,ok,not_run
+U2_T3_R100_longer_soft,U2,T3+R100,longer,soft,LR,U2_T3_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_longer_soft,U2,T3+R200,longer,soft,LR,U2_T3_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_longer_soft,U2,T4+R100,longer,soft,LR,U2_T4_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_longer_soft,U2,T4+R200,longer,soft,LR,U2_T4_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U1_A_longer_soft,U1,A,longer,soft,LR,U1_A_reference_soft,,,0,0,ok,not_run
+U1_A_R100_longer_soft,U1,A+R100,longer,soft,LR,U1_A_R100_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_longer_soft,U1,A+R200,longer,soft,LR,U1_A_R200_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_longer_soft,U1,T3+T4,longer,soft,LR,U1_T3_T4_reference_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_longer_soft,U1,T3+R100,longer,soft,LR,U1_T3_R100_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_longer_soft,U1,T3+R200,longer,soft,LR,U1_T3_R200_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_longer_soft,U1,T4+R100,longer,soft,LR,U1_T4_R100_reference_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_longer_soft,U1,T4+R200,longer,soft,LR,U1_T4_R200_reference_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_longer_mixed10,U2,A+T4,longer,mixed10,LR,U2_A_T4_reference_mixed10 U2_A_T4_longer_soft,,,0,1,ok,not_run
+U2_A_T3_longer_mixed10,U2,A+T3,longer,mixed10,LR,U2_A_T3_reference_mixed10 U2_A_T3_longer_soft,,,0,1,ok,not_run
+U1_A_T4_longer_mixed10,U1,A+T4,longer,mixed10,LR,U1_A_T4_reference_mixed10 U1_A_T4_longer_soft,,,0,0,ok,not_run
+U1_A_T3_longer_mixed10,U1,A+T3,longer,mixed10,LR,U1_A_T3_reference_mixed10 U1_A_T3_longer_soft,CT_cut,,0,0,excluded,not_run
+U2_A_longer_mixed10,U2,A,longer,mixed10,LR,U2_A_reference_mixed10 U2_A_longer_soft,,,0,0,ok,not_run
+U2_A_R100_longer_mixed10,U2,A+R100,longer,mixed10,LR,U2_A_R100_reference_mixed10 U2_A_R100_longer_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_longer_mixed10,U2,A+R200,longer,mixed10,LR,U2_A_R200_reference_mixed10 U2_A_R200_longer_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_longer_mixed10,U2,T3+T4,longer,mixed10,LR,U2_T3_T4_reference_mixed10 U2_T3_T4_longer_soft,,,0,0,ok,not_run
+U2_T3_R100_longer_mixed10,U2,T3+R100,longer,mixed10,LR,U2_T3_R100_reference_mixed10 U2_T3_R100_longer_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_longer_mixed10,U2,T3+R200,longer,mixed10,LR,U2_T3_R200_reference_mixed10 U2_T3_R200_longer_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_longer_mixed10,U2,T4+R100,longer,mixed10,LR,U2_T4_R100_reference_mixed10 U2_T4_R100_longer_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_longer_mixed10,U2,T4+R200,longer,mixed10,LR,U2_T4_R200_reference_mixed10 U2_T4_R200_longer_soft,,posterior_contour,1,0,ok,not_run
+U1_A_longer_mixed10,U1,A,longer,mixed10,LR,U1_A_reference_mixed10 U1_A_longer_soft,,,0,0,ok,not_run
+U1_A_R100_longer_mixed10,U1,A+R100,longer,mixed10,LR,U1_A_R100_reference_mixed10 U1_A_R100_longer_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_longer_mixed10,U1,A+R200,longer,mixed10,LR,U1_A_R200_reference_mixed10 U1_A_R200_longer_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_longer_mixed10,U1,T3+T4,longer,mixed10,LR,U1_T3_T4_reference_mixed10 U1_T3_T4_longer_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_longer_mixed10,U1,T3+R100,longer,mixed10,LR,U1_T3_R100_reference_mixed10 U1_T3_R100_longer_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_longer_mixed10,U1,T3+R200,longer,mixed10,LR,U1_T3_R200_reference_mixed10 U1_T3_R200_longer_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_longer_mixed10,U1,T4+R100,longer,mixed10,LR,U1_T4_R100_reference_mixed10 U1_T4_R100_longer_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_longer_mixed10,U1,T4+R200,longer,mixed10,LR,U1_T4_R200_reference_mixed10 U1_T4_R200_longer_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_longer_layer10,U2,A+T4,longer,layer10,LR,U2_A_T4_reference_layer10 U2_A_T4_longer_soft U2_A_T4_longer_mixed10,,,0,1,ok,not_run
+U2_A_T3_longer_layer10,U2,A+T3,longer,layer10,LR,U2_A_T3_reference_layer10 U2_A_T3_longer_soft U2_A_T3_longer_mixed10,,,0,1,ok,not_run
+U1_A_T4_longer_layer10,U1,A+T4,longer,layer10,LR,U1_A_T4_reference_layer10 U1_A_T4_longer_soft U1_A_T4_longer_mixed10,,,0,0,ok,not_run
+U1_A_T3_longer_layer10,U1,A+T3,longer,layer10,LR,U1_A_T3_reference_layer10 U1_A_T3_longer_soft U1_A_T3_longer_mixed10,CT_cut,,0,0,excluded,not_run
+U2_A_longer_layer10,U2,A,longer,layer10,LR,U2_A_reference_layer10 U2_A_longer_soft U2_A_longer_mixed10,,,0,0,ok,not_run
+U2_A_R100_longer_layer10,U2,A+R100,longer,layer10,LR,U2_A_R100_reference_layer10 U2_A_R100_longer_soft U2_A_R100_longer_mixed10,,posterior_contour,1,2,ok,not_run
+U2_A_R200_longer_layer10,U2,A+R200,longer,layer10,LR,U2_A_R200_reference_layer10 U2_A_R200_longer_soft U2_A_R200_longer_mixed10,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_longer_layer10,U2,T3+T4,longer,layer10,LR,U2_T3_T4_reference_layer10 U2_T3_T4_longer_soft U2_T3_T4_longer_mixed10,,,0,0,ok,not_run
+U2_T3_R100_longer_layer10,U2,T3+R100,longer,layer10,LR,U2_T3_R100_reference_layer10 U2_T3_R100_longer_soft U2_T3_R100_longer_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_longer_layer10,U2,T3+R200,longer,layer10,LR,U2_T3_R200_reference_layer10 U2_T3_R200_longer_soft U2_T3_R200_longer_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_longer_layer10,U2,T4+R100,longer,layer10,LR,U2_T4_R100_reference_layer10 U2_T4_R100_longer_soft U2_T4_R100_longer_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_longer_layer10,U2,T4+R200,longer,layer10,LR,U2_T4_R200_reference_layer10 U2_T4_R200_longer_soft U2_T4_R200_longer_mixed10,,posterior_contour,1,0,ok,not_run
+U1_A_longer_layer10,U1,A,longer,layer10,LR,U1_A_reference_layer10 U1_A_longer_soft U1_A_longer_mixed10,,,0,0,ok,not_run
+U1_A_R100_longer_layer10,U1,A+R100,longer,layer10,LR,U1_A_R100_reference_layer10 U1_A_R100_longer_soft U1_A_R100_longer_mixed10,,posterior_contour,0,2,ok,not_run
+U1_A_R200_longer_layer10,U1,A+R200,longer,layer10,LR,U1_A_R200_reference_layer10 U1_A_R200_longer_soft U1_A_R200_longer_mixed10,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_longer_layer10,U1,T3+T4,longer,layer10,LR,U1_T3_T4_reference_layer10 U1_T3_T4_longer_soft U1_T3_T4_longer_mixed10,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_longer_layer10,U1,T3+R100,longer,layer10,LR,U1_T3_R100_reference_layer10 U1_T3_R100_longer_soft U1_T3_R100_longer_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_longer_layer10,U1,T3+R200,longer,layer10,LR,U1_T3_R200_reference_layer10 U1_T3_R200_longer_soft U1_T3_R200_longer_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_longer_layer10,U1,T4+R100,longer,layer10,LR,U1_T4_R100_reference_layer10 U1_T4_R100_longer_soft U1_T4_R100_longer_mixed10,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_longer_layer10,U1,T4+R200,longer,layer10,LR,U1_T4_R200_reference_layer10 U1_T4_R200_longer_soft U1_T4_R200_longer_mixed10,,posterior_contour,0,0,ok,not_run
+U2_A_T4_longer_core,U2,A+T4,longer,core,LR,U2_A_T4_reference_core U2_A_T4_longer_soft,,,0,1,ok,not_run
+U2_A_T3_longer_core,U2,A+T3,longer,core,LR,U2_A_T3_reference_core U2_A_T3_longer_soft,,,0,1,ok,not_run
+U1_A_T4_longer_core,U1,A+T4,longer,core,LR,U1_A_T4_reference_core U1_A_T4_longer_soft,,,0,0,ok,not_run
+U1_A_T3_longer_core,U1,A+T3,longer,core,LR,U1_A_T3_reference_core U1_A_T3_longer_soft,CT_cut,,0,0,excluded,not_run
+U2_A_longer_core,U2,A,longer,core,LR,U2_A_reference_core U2_A_longer_soft,,,0,0,ok,not_run
+U2_A_R100_longer_core,U2,A+R100,longer,core,LR,U2_A_R100_reference_core U2_A_R100_longer_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_longer_core,U2,A+R200,longer,core,LR,U2_A_R200_reference_core U2_A_R200_longer_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_longer_core,U2,T3+T4,longer,core,LR,U2_T3_T4_reference_core U2_T3_T4_longer_soft,,,0,0,ok,not_run
+U2_T3_R100_longer_core,U2,T3+R100,longer,core,LR,U2_T3_R100_reference_core U2_T3_R100_longer_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_longer_core,U2,T3+R200,longer,core,LR,U2_T3_R200_reference_core U2_T3_R200_longer_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_longer_core,U2,T4+R100,longer,core,LR,U2_T4_R100_reference_core U2_T4_R100_longer_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_longer_core,U2,T4+R200,longer,core,LR,U2_T4_R200_reference_core U2_T4_R200_longer_soft,,posterior_contour,1,0,ok,not_run
+U1_A_longer_core,U1,A,longer,core,LR,U1_A_reference_core U1_A_longer_soft,,,0,0,ok,not_run
+U1_A_R100_longer_core,U1,A+R100,longer,core,LR,U1_A_R100_reference_core U1_A_R100_longer_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_longer_core,U1,A+R200,longer,core,LR,U1_A_R200_reference_core U1_A_R200_longer_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_longer_core,U1,T3+T4,longer,core,LR,U1_T3_T4_reference_core U1_T3_T4_longer_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_longer_core,U1,T3+R100,longer,core,LR,U1_T3_R100_reference_core U1_T3_R100_longer_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_longer_core,U1,T3+R200,longer,core,LR,U1_T3_R200_reference_core U1_T3_R200_longer_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_longer_core,U1,T4+R100,longer,core,LR,U1_T4_R100_reference_core U1_T4_R100_longer_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_longer_core,U1,T4+R200,longer,core,LR,U1_T4_R200_reference_core U1_T4_R200_longer_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_longer_both,U2,A+T4,longer,both,LR,U2_A_T4_reference_both U2_A_T4_longer_soft U2_A_T4_longer_layer10 U2_A_T4_longer_core,,,0,1,ok,not_run
+U2_A_T3_longer_both,U2,A+T3,longer,both,LR,U2_A_T3_reference_both U2_A_T3_longer_soft U2_A_T3_longer_layer10 U2_A_T3_longer_core,,,0,1,ok,not_run
+U1_A_T4_longer_both,U1,A+T4,longer,both,LR,U1_A_T4_reference_both U1_A_T4_longer_soft U1_A_T4_longer_layer10 U1_A_T4_longer_core,,,0,0,ok,not_run
+U1_A_T3_longer_both,U1,A+T3,longer,both,LR,U1_A_T3_reference_both U1_A_T3_longer_soft U1_A_T3_longer_layer10 U1_A_T3_longer_core,CT_cut,,0,0,excluded,not_run
+U2_A_longer_both,U2,A,longer,both,LR,U2_A_reference_both U2_A_longer_soft U2_A_longer_layer10 U2_A_longer_core,,,0,0,ok,not_run
+U2_A_R100_longer_both,U2,A+R100,longer,both,LR,U2_A_R100_reference_both U2_A_R100_longer_soft U2_A_R100_longer_layer10 U2_A_R100_longer_core,,posterior_contour,1,2,ok,not_run
+U2_A_R200_longer_both,U2,A+R200,longer,both,LR,U2_A_R200_reference_both U2_A_R200_longer_soft U2_A_R200_longer_layer10 U2_A_R200_longer_core,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_longer_both,U2,T3+T4,longer,both,LR,U2_T3_T4_reference_both U2_T3_T4_longer_soft U2_T3_T4_longer_layer10 U2_T3_T4_longer_core,,,0,0,ok,not_run
+U2_T3_R100_longer_both,U2,T3+R100,longer,both,LR,U2_T3_R100_reference_both U2_T3_R100_longer_soft U2_T3_R100_longer_layer10 U2_T3_R100_longer_core,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_longer_both,U2,T3+R200,longer,both,LR,U2_T3_R200_reference_both U2_T3_R200_longer_soft U2_T3_R200_longer_layer10 U2_T3_R200_longer_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_longer_both,U2,T4+R100,longer,both,LR,U2_T4_R100_reference_both U2_T4_R100_longer_soft U2_T4_R100_longer_layer10 U2_T4_R100_longer_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_longer_both,U2,T4+R200,longer,both,LR,U2_T4_R200_reference_both U2_T4_R200_longer_soft U2_T4_R200_longer_layer10 U2_T4_R200_longer_core,,posterior_contour,1,0,ok,not_run
+U1_A_longer_both,U1,A,longer,both,LR,U1_A_reference_both U1_A_longer_soft U1_A_longer_layer10 U1_A_longer_core,,,0,0,ok,not_run
+U1_A_R100_longer_both,U1,A+R100,longer,both,LR,U1_A_R100_reference_both U1_A_R100_longer_soft U1_A_R100_longer_layer10 U1_A_R100_longer_core,,posterior_contour,0,2,ok,not_run
+U1_A_R200_longer_both,U1,A+R200,longer,both,LR,U1_A_R200_reference_both U1_A_R200_longer_soft U1_A_R200_longer_layer10 U1_A_R200_longer_core,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_longer_both,U1,T3+T4,longer,both,LR,U1_T3_T4_reference_both U1_T3_T4_longer_soft U1_T3_T4_longer_layer10 U1_T3_T4_longer_core,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_longer_both,U1,T3+R100,longer,both,LR,U1_T3_R100_reference_both U1_T3_R100_longer_soft U1_T3_R100_longer_layer10 U1_T3_R100_longer_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_longer_both,U1,T3+R200,longer,both,LR,U1_T3_R200_reference_both U1_T3_R200_longer_soft U1_T3_R200_longer_layer10 U1_T3_R200_longer_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_longer_both,U1,T4+R100,longer,both,LR,U1_T4_R100_reference_both U1_T4_R100_longer_soft U1_T4_R100_longer_layer10 U1_T4_R100_longer_core,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_longer_both,U1,T4+R200,longer,both,LR,U1_T4_R200_reference_both U1_T4_R200_longer_soft U1_T4_R200_longer_layer10 U1_T4_R200_longer_core,,posterior_contour,0,0,ok,not_run
+U2_A_T4_junction_soft,U2,A+T4,junction,soft,LR,U2_A_T4_reference_soft,,,0,1,ok,not_run
+U2_A_T3_junction_soft,U2,A+T3,junction,soft,LR,U2_A_T3_reference_soft,,,0,1,ok,not_run
+U1_A_T4_junction_soft,U1,A+T4,junction,soft,LR,U1_A_T4_reference_soft,,,0,0,ok,not_run
+U1_A_T3_junction_soft,U1,A+T3,junction,soft,LR,U1_A_T3_reference_soft,CT_cut,,0,0,excluded,not_run
+U2_A_junction_soft,U2,A,junction,soft,LR,U2_A_reference_soft,,,0,0,ok,not_run
+U2_A_R100_junction_soft,U2,A+R100,junction,soft,LR,U2_A_R100_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_junction_soft,U2,A+R200,junction,soft,LR,U2_A_R200_reference_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_junction_soft,U2,T3+T4,junction,soft,LR,U2_T3_T4_reference_soft,,,0,0,ok,not_run
+U2_T3_R100_junction_soft,U2,T3+R100,junction,soft,LR,U2_T3_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_junction_soft,U2,T3+R200,junction,soft,LR,U2_T3_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_junction_soft,U2,T4+R100,junction,soft,LR,U2_T4_R100_reference_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_junction_soft,U2,T4+R200,junction,soft,LR,U2_T4_R200_reference_soft,,posterior_contour,1,0,ok,not_run
+U1_A_junction_soft,U1,A,junction,soft,LR,U1_A_reference_soft,,,0,0,ok,not_run
+U1_A_R100_junction_soft,U1,A+R100,junction,soft,LR,U1_A_R100_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_junction_soft,U1,A+R200,junction,soft,LR,U1_A_R200_reference_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_junction_soft,U1,T3+T4,junction,soft,LR,U1_T3_T4_reference_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_junction_soft,U1,T3+R100,junction,soft,LR,U1_T3_R100_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_junction_soft,U1,T3+R200,junction,soft,LR,U1_T3_R200_reference_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_junction_soft,U1,T4+R100,junction,soft,LR,U1_T4_R100_reference_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_junction_soft,U1,T4+R200,junction,soft,LR,U1_T4_R200_reference_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_junction_mixed10,U2,A+T4,junction,mixed10,LR,U2_A_T4_reference_mixed10 U2_A_T4_junction_soft,,,0,1,ok,not_run
+U2_A_T3_junction_mixed10,U2,A+T3,junction,mixed10,LR,U2_A_T3_reference_mixed10 U2_A_T3_junction_soft,,,0,1,ok,not_run
+U1_A_T4_junction_mixed10,U1,A+T4,junction,mixed10,LR,U1_A_T4_reference_mixed10 U1_A_T4_junction_soft,,,0,0,ok,not_run
+U1_A_T3_junction_mixed10,U1,A+T3,junction,mixed10,LR,U1_A_T3_reference_mixed10 U1_A_T3_junction_soft,CT_cut,,0,0,excluded,not_run
+U2_A_junction_mixed10,U2,A,junction,mixed10,LR,U2_A_reference_mixed10 U2_A_junction_soft,,,0,0,ok,not_run
+U2_A_R100_junction_mixed10,U2,A+R100,junction,mixed10,LR,U2_A_R100_reference_mixed10 U2_A_R100_junction_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_junction_mixed10,U2,A+R200,junction,mixed10,LR,U2_A_R200_reference_mixed10 U2_A_R200_junction_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_junction_mixed10,U2,T3+T4,junction,mixed10,LR,U2_T3_T4_reference_mixed10 U2_T3_T4_junction_soft,,,0,0,ok,not_run
+U2_T3_R100_junction_mixed10,U2,T3+R100,junction,mixed10,LR,U2_T3_R100_reference_mixed10 U2_T3_R100_junction_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_junction_mixed10,U2,T3+R200,junction,mixed10,LR,U2_T3_R200_reference_mixed10 U2_T3_R200_junction_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_junction_mixed10,U2,T4+R100,junction,mixed10,LR,U2_T4_R100_reference_mixed10 U2_T4_R100_junction_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_junction_mixed10,U2,T4+R200,junction,mixed10,LR,U2_T4_R200_reference_mixed10 U2_T4_R200_junction_soft,,posterior_contour,1,0,ok,not_run
+U1_A_junction_mixed10,U1,A,junction,mixed10,LR,U1_A_reference_mixed10 U1_A_junction_soft,,,0,0,ok,not_run
+U1_A_R100_junction_mixed10,U1,A+R100,junction,mixed10,LR,U1_A_R100_reference_mixed10 U1_A_R100_junction_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_junction_mixed10,U1,A+R200,junction,mixed10,LR,U1_A_R200_reference_mixed10 U1_A_R200_junction_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_junction_mixed10,U1,T3+T4,junction,mixed10,LR,U1_T3_T4_reference_mixed10 U1_T3_T4_junction_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_junction_mixed10,U1,T3+R100,junction,mixed10,LR,U1_T3_R100_reference_mixed10 U1_T3_R100_junction_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_junction_mixed10,U1,T3+R200,junction,mixed10,LR,U1_T3_R200_reference_mixed10 U1_T3_R200_junction_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_junction_mixed10,U1,T4+R100,junction,mixed10,LR,U1_T4_R100_reference_mixed10 U1_T4_R100_junction_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_junction_mixed10,U1,T4+R200,junction,mixed10,LR,U1_T4_R200_reference_mixed10 U1_T4_R200_junction_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_junction_layer10,U2,A+T4,junction,layer10,LR,U2_A_T4_reference_layer10 U2_A_T4_junction_soft U2_A_T4_junction_mixed10,,,0,1,ok,not_run
+U2_A_T3_junction_layer10,U2,A+T3,junction,layer10,LR,U2_A_T3_reference_layer10 U2_A_T3_junction_soft U2_A_T3_junction_mixed10,,,0,1,ok,not_run
+U1_A_T4_junction_layer10,U1,A+T4,junction,layer10,LR,U1_A_T4_reference_layer10 U1_A_T4_junction_soft U1_A_T4_junction_mixed10,,,0,0,ok,not_run
+U1_A_T3_junction_layer10,U1,A+T3,junction,layer10,LR,U1_A_T3_reference_layer10 U1_A_T3_junction_soft U1_A_T3_junction_mixed10,CT_cut,,0,0,excluded,not_run
+U2_A_junction_layer10,U2,A,junction,layer10,LR,U2_A_reference_layer10 U2_A_junction_soft U2_A_junction_mixed10,,,0,0,ok,not_run
+U2_A_R100_junction_layer10,U2,A+R100,junction,layer10,LR,U2_A_R100_reference_layer10 U2_A_R100_junction_soft U2_A_R100_junction_mixed10,,posterior_contour,1,2,ok,not_run
+U2_A_R200_junction_layer10,U2,A+R200,junction,layer10,LR,U2_A_R200_reference_layer10 U2_A_R200_junction_soft U2_A_R200_junction_mixed10,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_junction_layer10,U2,T3+T4,junction,layer10,LR,U2_T3_T4_reference_layer10 U2_T3_T4_junction_soft U2_T3_T4_junction_mixed10,,,0,0,ok,not_run
+U2_T3_R100_junction_layer10,U2,T3+R100,junction,layer10,LR,U2_T3_R100_reference_layer10 U2_T3_R100_junction_soft U2_T3_R100_junction_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_junction_layer10,U2,T3+R200,junction,layer10,LR,U2_T3_R200_reference_layer10 U2_T3_R200_junction_soft U2_T3_R200_junction_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_junction_layer10,U2,T4+R100,junction,layer10,LR,U2_T4_R100_reference_layer10 U2_T4_R100_junction_soft U2_T4_R100_junction_mixed10,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_junction_layer10,U2,T4+R200,junction,layer10,LR,U2_T4_R200_reference_layer10 U2_T4_R200_junction_soft U2_T4_R200_junction_mixed10,,posterior_contour,1,0,ok,not_run
+U1_A_junction_layer10,U1,A,junction,layer10,LR,U1_A_reference_layer10 U1_A_junction_soft U1_A_junction_mixed10,,,0,0,ok,not_run
+U1_A_R100_junction_layer10,U1,A+R100,junction,layer10,LR,U1_A_R100_reference_layer10 U1_A_R100_junction_soft U1_A_R100_junction_mixed10,,posterior_contour,0,2,ok,not_run
+U1_A_R200_junction_layer10,U1,A+R200,junction,layer10,LR,U1_A_R200_reference_layer10 U1_A_R200_junction_soft U1_A_R200_junction_mixed10,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_junction_layer10,U1,T3+T4,junction,layer10,LR,U1_T3_T4_reference_layer10 U1_T3_T4_junction_soft U1_T3_T4_junction_mixed10,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_junction_layer10,U1,T3+R100,junction,layer10,LR,U1_T3_R100_reference_layer10 U1_T3_R100_junction_soft U1_T3_R100_junction_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_junction_layer10,U1,T3+R200,junction,layer10,LR,U1_T3_R200_reference_layer10 U1_T3_R200_junction_soft U1_T3_R200_junction_mixed10,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_junction_layer10,U1,T4+R100,junction,layer10,LR,U1_T4_R100_reference_layer10 U1_T4_R100_junction_soft U1_T4_R100_junction_mixed10,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_junction_layer10,U1,T4+R200,junction,layer10,LR,U1_T4_R200_reference_layer10 U1_T4_R200_junction_soft U1_T4_R200_junction_mixed10,,posterior_contour,0,0,ok,not_run
+U2_A_T4_junction_core,U2,A+T4,junction,core,LR,U2_A_T4_reference_core U2_A_T4_junction_soft,,,0,1,ok,not_run
+U2_A_T3_junction_core,U2,A+T3,junction,core,LR,U2_A_T3_reference_core U2_A_T3_junction_soft,,,0,1,ok,not_run
+U1_A_T4_junction_core,U1,A+T4,junction,core,LR,U1_A_T4_reference_core U1_A_T4_junction_soft,,,0,0,ok,not_run
+U1_A_T3_junction_core,U1,A+T3,junction,core,LR,U1_A_T3_reference_core U1_A_T3_junction_soft,CT_cut,,0,0,excluded,not_run
+U2_A_junction_core,U2,A,junction,core,LR,U2_A_reference_core U2_A_junction_soft,,,0,0,ok,not_run
+U2_A_R100_junction_core,U2,A+R100,junction,core,LR,U2_A_R100_reference_core U2_A_R100_junction_soft,,posterior_contour,1,2,ok,not_run
+U2_A_R200_junction_core,U2,A+R200,junction,core,LR,U2_A_R200_reference_core U2_A_R200_junction_soft,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_junction_core,U2,T3+T4,junction,core,LR,U2_T3_T4_reference_core U2_T3_T4_junction_soft,,,0,0,ok,not_run
+U2_T3_R100_junction_core,U2,T3+R100,junction,core,LR,U2_T3_R100_reference_core U2_T3_R100_junction_soft,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_junction_core,U2,T3+R200,junction,core,LR,U2_T3_R200_reference_core U2_T3_R200_junction_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_junction_core,U2,T4+R100,junction,core,LR,U2_T4_R100_reference_core U2_T4_R100_junction_soft,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_junction_core,U2,T4+R200,junction,core,LR,U2_T4_R200_reference_core U2_T4_R200_junction_soft,,posterior_contour,1,0,ok,not_run
+U1_A_junction_core,U1,A,junction,core,LR,U1_A_reference_core U1_A_junction_soft,,,0,0,ok,not_run
+U1_A_R100_junction_core,U1,A+R100,junction,core,LR,U1_A_R100_reference_core U1_A_R100_junction_soft,,posterior_contour,0,2,ok,not_run
+U1_A_R200_junction_core,U1,A+R200,junction,core,LR,U1_A_R200_reference_core U1_A_R200_junction_soft,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_junction_core,U1,T3+T4,junction,core,LR,U1_T3_T4_reference_core U1_T3_T4_junction_soft,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_junction_core,U1,T3+R100,junction,core,LR,U1_T3_R100_reference_core U1_T3_R100_junction_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_junction_core,U1,T3+R200,junction,core,LR,U1_T3_R200_reference_core U1_T3_R200_junction_soft,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_junction_core,U1,T4+R100,junction,core,LR,U1_T4_R100_reference_core U1_T4_R100_junction_soft,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_junction_core,U1,T4+R200,junction,core,LR,U1_T4_R200_reference_core U1_T4_R200_junction_soft,,posterior_contour,0,0,ok,not_run
+U2_A_T4_junction_both,U2,A+T4,junction,both,LR,U2_A_T4_reference_both U2_A_T4_junction_soft U2_A_T4_junction_layer10 U2_A_T4_junction_core,,,0,1,ok,not_run
+U2_A_T3_junction_both,U2,A+T3,junction,both,LR,U2_A_T3_reference_both U2_A_T3_junction_soft U2_A_T3_junction_layer10 U2_A_T3_junction_core,,,0,1,ok,not_run
+U1_A_T4_junction_both,U1,A+T4,junction,both,LR,U1_A_T4_reference_both U1_A_T4_junction_soft U1_A_T4_junction_layer10 U1_A_T4_junction_core,,,0,0,ok,not_run
+U1_A_T3_junction_both,U1,A+T3,junction,both,LR,U1_A_T3_reference_both U1_A_T3_junction_soft U1_A_T3_junction_layer10 U1_A_T3_junction_core,CT_cut,,0,0,excluded,not_run
+U2_A_junction_both,U2,A,junction,both,LR,U2_A_reference_both U2_A_junction_soft U2_A_junction_layer10 U2_A_junction_core,,,0,0,ok,not_run
+U2_A_R100_junction_both,U2,A+R100,junction,both,LR,U2_A_R100_reference_both U2_A_R100_junction_soft U2_A_R100_junction_layer10 U2_A_R100_junction_core,,posterior_contour,1,2,ok,not_run
+U2_A_R200_junction_both,U2,A+R200,junction,both,LR,U2_A_R200_reference_both U2_A_R200_junction_soft U2_A_R200_junction_layer10 U2_A_R200_junction_core,,posterior_contour,1,2,ok,not_run
+U2_T3_T4_junction_both,U2,T3+T4,junction,both,LR,U2_T3_T4_reference_both U2_T3_T4_junction_soft U2_T3_T4_junction_layer10 U2_T3_T4_junction_core,,,0,0,ok,not_run
+U2_T3_R100_junction_both,U2,T3+R100,junction,both,LR,U2_T3_R100_reference_both U2_T3_R100_junction_soft U2_T3_R100_junction_layer10 U2_T3_R100_junction_core,,posterior_contour,1,0,ok,not_run
+U2_T3_R200_junction_both,U2,T3+R200,junction,both,LR,U2_T3_R200_reference_both U2_T3_R200_junction_soft U2_T3_R200_junction_layer10 U2_T3_R200_junction_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R100_junction_both,U2,T4+R100,junction,both,LR,U2_T4_R100_reference_both U2_T4_R100_junction_soft U2_T4_R100_junction_layer10 U2_T4_R100_junction_core,,posterior_contour,1,0,ok,not_run
+U2_T4_R200_junction_both,U2,T4+R200,junction,both,LR,U2_T4_R200_reference_both U2_T4_R200_junction_soft U2_T4_R200_junction_layer10 U2_T4_R200_junction_core,,posterior_contour,1,0,ok,not_run
+U1_A_junction_both,U1,A,junction,both,LR,U1_A_reference_both U1_A_junction_soft U1_A_junction_layer10 U1_A_junction_core,,,0,0,ok,not_run
+U1_A_R100_junction_both,U1,A+R100,junction,both,LR,U1_A_R100_reference_both U1_A_R100_junction_soft U1_A_R100_junction_layer10 U1_A_R100_junction_core,,posterior_contour,0,2,ok,not_run
+U1_A_R200_junction_both,U1,A+R200,junction,both,LR,U1_A_R200_reference_both U1_A_R200_junction_soft U1_A_R200_junction_layer10 U1_A_R200_junction_core,,posterior_contour,0,2,ok,not_run
+U1_T3_T4_junction_both,U1,T3+T4,junction,both,LR,U1_T3_T4_reference_both U1_T3_T4_junction_soft U1_T3_T4_junction_layer10 U1_T3_T4_junction_core,CT_cut,,0,0,excluded,not_run
+U1_T3_R100_junction_both,U1,T3+R100,junction,both,LR,U1_T3_R100_reference_both U1_T3_R100_junction_soft U1_T3_R100_junction_layer10 U1_T3_R100_junction_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_junction_both,U1,T3+R200,junction,both,LR,U1_T3_R200_reference_both U1_T3_R200_junction_soft U1_T3_R200_junction_layer10 U1_T3_R200_junction_core,CT_cut,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_junction_both,U1,T4+R100,junction,both,LR,U1_T4_R100_reference_both U1_T4_R100_junction_soft U1_T4_R100_junction_layer10 U1_T4_R100_junction_core,,posterior_contour,0,0,ok,not_run
+U1_T4_R200_junction_both,U1,T4+R200,junction,both,LR,U1_T4_R200_reference_both U1_T4_R200_junction_soft U1_T4_R200_junction_layer10 U1_T4_R200_junction_core,,posterior_contour,0,0,ok,not_run
+U2_A_T4_shift_soft,U2,A+T4,shift,soft,LR,U2_A_T4_reference_soft,shift_review,,0,1,excluded,not_run
+U2_A_T3_shift_soft,U2,A+T3,shift,soft,LR,U2_A_T3_reference_soft,shift_review,,0,1,excluded,not_run
+U1_A_T4_shift_soft,U1,A+T4,shift,soft,LR,U1_A_T4_reference_soft,shift_review,,0,0,excluded,not_run
+U1_A_T3_shift_soft,U1,A+T3,shift,soft,LR,U1_A_T3_reference_soft,CT_cut+shift_review,,0,0,excluded,not_run
+U2_A_shift_soft,U2,A,shift,soft,LR,U2_A_reference_soft,shift_review,,0,0,excluded,not_run
+U2_A_R100_shift_soft,U2,A+R100,shift,soft,LR,U2_A_R100_reference_soft,shift_review,posterior_contour,1,2,excluded,not_run
+U2_A_R200_shift_soft,U2,A+R200,shift,soft,LR,U2_A_R200_reference_soft,shift_review,posterior_contour,1,2,excluded,not_run
+U2_T3_T4_shift_soft,U2,T3+T4,shift,soft,LR,U2_T3_T4_reference_soft,shift_review,,0,0,excluded,not_run
+U2_T3_R100_shift_soft,U2,T3+R100,shift,soft,LR,U2_T3_R100_reference_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T3_R200_shift_soft,U2,T3+R200,shift,soft,LR,U2_T3_R200_reference_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R100_shift_soft,U2,T4+R100,shift,soft,LR,U2_T4_R100_reference_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R200_shift_soft,U2,T4+R200,shift,soft,LR,U2_T4_R200_reference_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U1_A_shift_soft,U1,A,shift,soft,LR,U1_A_reference_soft,shift_review,,0,0,excluded,not_run
+U1_A_R100_shift_soft,U1,A+R100,shift,soft,LR,U1_A_R100_reference_soft,shift_review,posterior_contour,0,2,excluded,not_run
+U1_A_R200_shift_soft,U1,A+R200,shift,soft,LR,U1_A_R200_reference_soft,shift_review,posterior_contour,0,2,excluded,not_run
+U1_T3_T4_shift_soft,U1,T3+T4,shift,soft,LR,U1_T3_T4_reference_soft,CT_cut+shift_review,,0,0,excluded,not_run
+U1_T3_R100_shift_soft,U1,T3+R100,shift,soft,LR,U1_T3_R100_reference_soft,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_shift_soft,U1,T3+R200,shift,soft,LR,U1_T3_R200_reference_soft,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_shift_soft,U1,T4+R100,shift,soft,LR,U1_T4_R100_reference_soft,shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R200_shift_soft,U1,T4+R200,shift,soft,LR,U1_T4_R200_reference_soft,shift_review,posterior_contour,0,0,excluded,not_run
+U2_A_T4_shift_mixed10,U2,A+T4,shift,mixed10,LR,U2_A_T4_reference_mixed10 U2_A_T4_shift_soft,shift_review,,0,1,excluded,not_run
+U2_A_T3_shift_mixed10,U2,A+T3,shift,mixed10,LR,U2_A_T3_reference_mixed10 U2_A_T3_shift_soft,shift_review,,0,1,excluded,not_run
+U1_A_T4_shift_mixed10,U1,A+T4,shift,mixed10,LR,U1_A_T4_reference_mixed10 U1_A_T4_shift_soft,shift_review,,0,0,excluded,not_run
+U1_A_T3_shift_mixed10,U1,A+T3,shift,mixed10,LR,U1_A_T3_reference_mixed10 U1_A_T3_shift_soft,CT_cut+shift_review,,0,0,excluded,not_run
+U2_A_shift_mixed10,U2,A,shift,mixed10,LR,U2_A_reference_mixed10 U2_A_shift_soft,shift_review,,0,0,excluded,not_run
+U2_A_R100_shift_mixed10,U2,A+R100,shift,mixed10,LR,U2_A_R100_reference_mixed10 U2_A_R100_shift_soft,shift_review,posterior_contour,1,2,excluded,not_run
+U2_A_R200_shift_mixed10,U2,A+R200,shift,mixed10,LR,U2_A_R200_reference_mixed10 U2_A_R200_shift_soft,shift_review,posterior_contour,1,2,excluded,not_run
+U2_T3_T4_shift_mixed10,U2,T3+T4,shift,mixed10,LR,U2_T3_T4_reference_mixed10 U2_T3_T4_shift_soft,shift_review,,0,0,excluded,not_run
+U2_T3_R100_shift_mixed10,U2,T3+R100,shift,mixed10,LR,U2_T3_R100_reference_mixed10 U2_T3_R100_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T3_R200_shift_mixed10,U2,T3+R200,shift,mixed10,LR,U2_T3_R200_reference_mixed10 U2_T3_R200_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R100_shift_mixed10,U2,T4+R100,shift,mixed10,LR,U2_T4_R100_reference_mixed10 U2_T4_R100_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R200_shift_mixed10,U2,T4+R200,shift,mixed10,LR,U2_T4_R200_reference_mixed10 U2_T4_R200_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U1_A_shift_mixed10,U1,A,shift,mixed10,LR,U1_A_reference_mixed10 U1_A_shift_soft,shift_review,,0,0,excluded,not_run
+U1_A_R100_shift_mixed10,U1,A+R100,shift,mixed10,LR,U1_A_R100_reference_mixed10 U1_A_R100_shift_soft,shift_review,posterior_contour,0,2,excluded,not_run
+U1_A_R200_shift_mixed10,U1,A+R200,shift,mixed10,LR,U1_A_R200_reference_mixed10 U1_A_R200_shift_soft,shift_review,posterior_contour,0,2,excluded,not_run
+U1_T3_T4_shift_mixed10,U1,T3+T4,shift,mixed10,LR,U1_T3_T4_reference_mixed10 U1_T3_T4_shift_soft,CT_cut+shift_review,,0,0,excluded,not_run
+U1_T3_R100_shift_mixed10,U1,T3+R100,shift,mixed10,LR,U1_T3_R100_reference_mixed10 U1_T3_R100_shift_soft,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_shift_mixed10,U1,T3+R200,shift,mixed10,LR,U1_T3_R200_reference_mixed10 U1_T3_R200_shift_soft,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_shift_mixed10,U1,T4+R100,shift,mixed10,LR,U1_T4_R100_reference_mixed10 U1_T4_R100_shift_soft,shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R200_shift_mixed10,U1,T4+R200,shift,mixed10,LR,U1_T4_R200_reference_mixed10 U1_T4_R200_shift_soft,shift_review,posterior_contour,0,0,excluded,not_run
+U2_A_T4_shift_layer10,U2,A+T4,shift,layer10,LR,U2_A_T4_reference_layer10 U2_A_T4_shift_soft U2_A_T4_shift_mixed10,shift_review,,0,1,excluded,not_run
+U2_A_T3_shift_layer10,U2,A+T3,shift,layer10,LR,U2_A_T3_reference_layer10 U2_A_T3_shift_soft U2_A_T3_shift_mixed10,shift_review,,0,1,excluded,not_run
+U1_A_T4_shift_layer10,U1,A+T4,shift,layer10,LR,U1_A_T4_reference_layer10 U1_A_T4_shift_soft U1_A_T4_shift_mixed10,shift_review,,0,0,excluded,not_run
+U1_A_T3_shift_layer10,U1,A+T3,shift,layer10,LR,U1_A_T3_reference_layer10 U1_A_T3_shift_soft U1_A_T3_shift_mixed10,CT_cut+shift_review,,0,0,excluded,not_run
+U2_A_shift_layer10,U2,A,shift,layer10,LR,U2_A_reference_layer10 U2_A_shift_soft U2_A_shift_mixed10,shift_review,,0,0,excluded,not_run
+U2_A_R100_shift_layer10,U2,A+R100,shift,layer10,LR,U2_A_R100_reference_layer10 U2_A_R100_shift_soft U2_A_R100_shift_mixed10,shift_review,posterior_contour,1,2,excluded,not_run
+U2_A_R200_shift_layer10,U2,A+R200,shift,layer10,LR,U2_A_R200_reference_layer10 U2_A_R200_shift_soft U2_A_R200_shift_mixed10,shift_review,posterior_contour,1,2,excluded,not_run
+U2_T3_T4_shift_layer10,U2,T3+T4,shift,layer10,LR,U2_T3_T4_reference_layer10 U2_T3_T4_shift_soft U2_T3_T4_shift_mixed10,shift_review,,0,0,excluded,not_run
+U2_T3_R100_shift_layer10,U2,T3+R100,shift,layer10,LR,U2_T3_R100_reference_layer10 U2_T3_R100_shift_soft U2_T3_R100_shift_mixed10,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T3_R200_shift_layer10,U2,T3+R200,shift,layer10,LR,U2_T3_R200_reference_layer10 U2_T3_R200_shift_soft U2_T3_R200_shift_mixed10,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R100_shift_layer10,U2,T4+R100,shift,layer10,LR,U2_T4_R100_reference_layer10 U2_T4_R100_shift_soft U2_T4_R100_shift_mixed10,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R200_shift_layer10,U2,T4+R200,shift,layer10,LR,U2_T4_R200_reference_layer10 U2_T4_R200_shift_soft U2_T4_R200_shift_mixed10,shift_review,posterior_contour,1,0,excluded,not_run
+U1_A_shift_layer10,U1,A,shift,layer10,LR,U1_A_reference_layer10 U1_A_shift_soft U1_A_shift_mixed10,shift_review,,0,0,excluded,not_run
+U1_A_R100_shift_layer10,U1,A+R100,shift,layer10,LR,U1_A_R100_reference_layer10 U1_A_R100_shift_soft U1_A_R100_shift_mixed10,shift_review,posterior_contour,0,2,excluded,not_run
+U1_A_R200_shift_layer10,U1,A+R200,shift,layer10,LR,U1_A_R200_reference_layer10 U1_A_R200_shift_soft U1_A_R200_shift_mixed10,shift_review,posterior_contour,0,2,excluded,not_run
+U1_T3_T4_shift_layer10,U1,T3+T4,shift,layer10,LR,U1_T3_T4_reference_layer10 U1_T3_T4_shift_soft U1_T3_T4_shift_mixed10,CT_cut+shift_review,,0,0,excluded,not_run
+U1_T3_R100_shift_layer10,U1,T3+R100,shift,layer10,LR,U1_T3_R100_reference_layer10 U1_T3_R100_shift_soft U1_T3_R100_shift_mixed10,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_shift_layer10,U1,T3+R200,shift,layer10,LR,U1_T3_R200_reference_layer10 U1_T3_R200_shift_soft U1_T3_R200_shift_mixed10,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_shift_layer10,U1,T4+R100,shift,layer10,LR,U1_T4_R100_reference_layer10 U1_T4_R100_shift_soft U1_T4_R100_shift_mixed10,shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R200_shift_layer10,U1,T4+R200,shift,layer10,LR,U1_T4_R200_reference_layer10 U1_T4_R200_shift_soft U1_T4_R200_shift_mixed10,shift_review,posterior_contour,0,0,excluded,not_run
+U2_A_T4_shift_core,U2,A+T4,shift,core,LR,U2_A_T4_reference_core U2_A_T4_shift_soft,shift_review,,0,1,excluded,not_run
+U2_A_T3_shift_core,U2,A+T3,shift,core,LR,U2_A_T3_reference_core U2_A_T3_shift_soft,shift_review,,0,1,excluded,not_run
+U1_A_T4_shift_core,U1,A+T4,shift,core,LR,U1_A_T4_reference_core U1_A_T4_shift_soft,shift_review,,0,0,excluded,not_run
+U1_A_T3_shift_core,U1,A+T3,shift,core,LR,U1_A_T3_reference_core U1_A_T3_shift_soft,CT_cut+shift_review,,0,0,excluded,not_run
+U2_A_shift_core,U2,A,shift,core,LR,U2_A_reference_core U2_A_shift_soft,shift_review,,0,0,excluded,not_run
+U2_A_R100_shift_core,U2,A+R100,shift,core,LR,U2_A_R100_reference_core U2_A_R100_shift_soft,shift_review,posterior_contour,1,2,excluded,not_run
+U2_A_R200_shift_core,U2,A+R200,shift,core,LR,U2_A_R200_reference_core U2_A_R200_shift_soft,shift_review,posterior_contour,1,2,excluded,not_run
+U2_T3_T4_shift_core,U2,T3+T4,shift,core,LR,U2_T3_T4_reference_core U2_T3_T4_shift_soft,shift_review,,0,0,excluded,not_run
+U2_T3_R100_shift_core,U2,T3+R100,shift,core,LR,U2_T3_R100_reference_core U2_T3_R100_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T3_R200_shift_core,U2,T3+R200,shift,core,LR,U2_T3_R200_reference_core U2_T3_R200_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R100_shift_core,U2,T4+R100,shift,core,LR,U2_T4_R100_reference_core U2_T4_R100_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R200_shift_core,U2,T4+R200,shift,core,LR,U2_T4_R200_reference_core U2_T4_R200_shift_soft,shift_review,posterior_contour,1,0,excluded,not_run
+U1_A_shift_core,U1,A,shift,core,LR,U1_A_reference_core U1_A_shift_soft,shift_review,,0,0,excluded,not_run
+U1_A_R100_shift_core,U1,A+R100,shift,core,LR,U1_A_R100_reference_core U1_A_R100_shift_soft,shift_review,posterior_contour,0,2,excluded,not_run
+U1_A_R200_shift_core,U1,A+R200,shift,core,LR,U1_A_R200_reference_core U1_A_R200_shift_soft,shift_review,posterior_contour,0,2,excluded,not_run
+U1_T3_T4_shift_core,U1,T3+T4,shift,core,LR,U1_T3_T4_reference_core U1_T3_T4_shift_soft,CT_cut+shift_review,,0,0,excluded,not_run
+U1_T3_R100_shift_core,U1,T3+R100,shift,core,LR,U1_T3_R100_reference_core U1_T3_R100_shift_soft,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_shift_core,U1,T3+R200,shift,core,LR,U1_T3_R200_reference_core U1_T3_R200_shift_soft,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_shift_core,U1,T4+R100,shift,core,LR,U1_T4_R100_reference_core U1_T4_R100_shift_soft,shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R200_shift_core,U1,T4+R200,shift,core,LR,U1_T4_R200_reference_core U1_T4_R200_shift_soft,shift_review,posterior_contour,0,0,excluded,not_run
+U2_A_T4_shift_both,U2,A+T4,shift,both,LR,U2_A_T4_reference_both U2_A_T4_shift_soft U2_A_T4_shift_layer10 U2_A_T4_shift_core,shift_review,,0,1,excluded,not_run
+U2_A_T3_shift_both,U2,A+T3,shift,both,LR,U2_A_T3_reference_both U2_A_T3_shift_soft U2_A_T3_shift_layer10 U2_A_T3_shift_core,shift_review,,0,1,excluded,not_run
+U1_A_T4_shift_both,U1,A+T4,shift,both,LR,U1_A_T4_reference_both U1_A_T4_shift_soft U1_A_T4_shift_layer10 U1_A_T4_shift_core,shift_review,,0,0,excluded,not_run
+U1_A_T3_shift_both,U1,A+T3,shift,both,LR,U1_A_T3_reference_both U1_A_T3_shift_soft U1_A_T3_shift_layer10 U1_A_T3_shift_core,CT_cut+shift_review,,0,0,excluded,not_run
+U2_A_shift_both,U2,A,shift,both,LR,U2_A_reference_both U2_A_shift_soft U2_A_shift_layer10 U2_A_shift_core,shift_review,,0,0,excluded,not_run
+U2_A_R100_shift_both,U2,A+R100,shift,both,LR,U2_A_R100_reference_both U2_A_R100_shift_soft U2_A_R100_shift_layer10 U2_A_R100_shift_core,shift_review,posterior_contour,1,2,excluded,not_run
+U2_A_R200_shift_both,U2,A+R200,shift,both,LR,U2_A_R200_reference_both U2_A_R200_shift_soft U2_A_R200_shift_layer10 U2_A_R200_shift_core,shift_review,posterior_contour,1,2,excluded,not_run
+U2_T3_T4_shift_both,U2,T3+T4,shift,both,LR,U2_T3_T4_reference_both U2_T3_T4_shift_soft U2_T3_T4_shift_layer10 U2_T3_T4_shift_core,shift_review,,0,0,excluded,not_run
+U2_T3_R100_shift_both,U2,T3+R100,shift,both,LR,U2_T3_R100_reference_both U2_T3_R100_shift_soft U2_T3_R100_shift_layer10 U2_T3_R100_shift_core,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T3_R200_shift_both,U2,T3+R200,shift,both,LR,U2_T3_R200_reference_both U2_T3_R200_shift_soft U2_T3_R200_shift_layer10 U2_T3_R200_shift_core,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R100_shift_both,U2,T4+R100,shift,both,LR,U2_T4_R100_reference_both U2_T4_R100_shift_soft U2_T4_R100_shift_layer10 U2_T4_R100_shift_core,shift_review,posterior_contour,1,0,excluded,not_run
+U2_T4_R200_shift_both,U2,T4+R200,shift,both,LR,U2_T4_R200_reference_both U2_T4_R200_shift_soft U2_T4_R200_shift_layer10 U2_T4_R200_shift_core,shift_review,posterior_contour,1,0,excluded,not_run
+U1_A_shift_both,U1,A,shift,both,LR,U1_A_reference_both U1_A_shift_soft U1_A_shift_layer10 U1_A_shift_core,shift_review,,0,0,excluded,not_run
+U1_A_R100_shift_both,U1,A+R100,shift,both,LR,U1_A_R100_reference_both U1_A_R100_shift_soft U1_A_R100_shift_layer10 U1_A_R100_shift_core,shift_review,posterior_contour,0,2,excluded,not_run
+U1_A_R200_shift_both,U1,A+R200,shift,both,LR,U1_A_R200_reference_both U1_A_R200_shift_soft U1_A_R200_shift_layer10 U1_A_R200_shift_core,shift_review,posterior_contour,0,2,excluded,not_run
+U1_T3_T4_shift_both,U1,T3+T4,shift,both,LR,U1_T3_T4_reference_both U1_T3_T4_shift_soft U1_T3_T4_shift_layer10 U1_T3_T4_shift_core,CT_cut+shift_review,,0,0,excluded,not_run
+U1_T3_R100_shift_both,U1,T3+R100,shift,both,LR,U1_T3_R100_reference_both U1_T3_R100_shift_soft U1_T3_R100_shift_layer10 U1_T3_R100_shift_core,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T3_R200_shift_both,U1,T3+R200,shift,both,LR,U1_T3_R200_reference_both U1_T3_R200_shift_soft U1_T3_R200_shift_layer10 U1_T3_R200_shift_core,CT_cut+shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R100_shift_both,U1,T4+R100,shift,both,LR,U1_T4_R100_reference_both U1_T4_R100_shift_soft U1_T4_R100_shift_layer10 U1_T4_R100_shift_core,shift_review,posterior_contour,0,0,excluded,not_run
+U1_T4_R200_shift_both,U1,T4+R200,shift,both,LR,U1_T4_R200_reference_both U1_T4_R200_shift_soft U1_T4_R200_shift_layer10 U1_T4_R200_shift_core,shift_review,posterior_contour,0,0,excluded,not_run
