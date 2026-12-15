@@ -1,0 +1,15 @@
+stage,after,columns,heart
+volume,,V,per_model
+common,volume,V S+F+A+J,per_model
+lung,common,V S+F+A+J L,per_model
+fat,lung,V S+A+J F L,per_model
+arms,fat,V S+J F L A,per_model
+join,arms,V S F L A J,per_model
+x,join,V S F L A J x,per_model
+y,join,V S F L A J y,per_model
+z,join,V S F L A J z,per_model
+xyz,x y z,V S F L A J x y z,per_model
+turn,xyz,V S F L A J x y z rx ry rz,per_model
+deform,turn,V S F L A J x y z rx ry rz D,per_model
+heart_control,volume,V H,fixed_only
+free_heart,deform heart_control,V S F L A J x y z rx ry rz D H,fixed_only
