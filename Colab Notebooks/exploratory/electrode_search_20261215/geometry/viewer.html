@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТЕПС на КТ · Проверка размещения электродов</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1722;--card:#132433;--stroke:#304555;--txt:#edf5fa;--muted:#a9c1cf;--gold:#ffca62;--cyan:#52dcff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.48 'Segoe UI',sans-serif}main{max-width:1490px;margin:auto;padding:20px 3.2vw 42px}h1{font-size:clamp(23px,3vw,34px);line-height:1.13;margin:0}h2{font-size:21px;margin:0}p{margin:5px 0;color:var(--muted)}small,.small{color:var(--muted);font-size:14px}
+header,nav,.legend,.top,.toggles,.flex,.choices{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,.top,nav{justify-content:space-between}nav{margin:18px 0 14px;padding-top:15px;border-top:1px solid var(--stroke)}
+.legend{gap:16px;font-size:14px}.legend b{margin-right:4px} .cur{color:var(--gold)}.volt{color:var(--cyan)}
+.choices{gap:5px}button,a{font:600 15px/1.35 'Segoe UI',sans-serif;cursor:pointer;color:var(--txt);text-decoration:none}
+button{border:1px solid var(--stroke);border-radius:8px;background:#172b3b;padding:9px 14px;min-height:40px}
+button[aria-pressed=true]{color:#10202a;background:#b9eced;border-color:#b9eced}
+button:hover,a:hover{border-color:var(--cyan);text-decoration:underline}button:focus-visible,a:focus-visible{outline:2px solid var(--gold)}
+h2 span{font-size:15px;color:var(--muted);font-weight:400}a{color:var(--cyan)}
+.note{background:#1d2b36;border-left:3px solid var(--gold);padding:10px 15px;margin-bottom:12px;color:#dfebf1}
+article{border:1px solid var(--stroke);border-radius:14px;background:var(--card);padding:15px 18px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pic{display:block;width:100%;margin:12px auto 6px;max-height:53vh;object-fit:contain}
+[hidden]{display:none!important}.subnav{margin-bottom:13px}.toggles{margin:8px 0 10px}.toggles label{white-space:nowrap}input{accent-color:#79d3d9}
+#viewer{min-height:400px;height:53vh;background:#0a1520;border-radius:10px;overflow:hidden}
+#cut{display:block;width:100%;max-height:49vh;object-fit:contain;background:#05090c;border-radius:10px;margin-top:8px}
+#investigate .grid{grid-template-columns:minmax(0,1.58fr) minmax(330px,1fr)}
+td,th{padding:7px 9px;border-bottom:1px solid var(--stroke);font-weight:400;font-variant-numeric:tabular-nums;text-align:right}
+th{color:var(--muted)}td:first-child,th:first-child{text-align:left}table{width:100%;border-collapse:collapse;font-size:14px}
+tr.focus{background:#203d4b}td b{font-size:16px}td button{min-height:30px;padding:3px 9px}
+footer{border-top:1px solid var(--stroke);padding-top:10px;margin-top:14px}
+@media(max-width:900px){main{padding:12px}.grid,#investigate .grid{grid-template-columns:minmax(0,1fr)}article{padding:12px}.choices{gap:4px}button{padding:7px 10px}.pic{max-height:54vh}.tablewrap{overflow-x:auto}}
+</style></head>
+<body><main>
+<header><div><h1>ТЕПС на КТ</h1><p>Проверка размещения электродов · глубокий вдох</p></div>
+<div class="legend"><span><b class="cur">● I</b>Ток</span><span><b class="volt">● V</b>Напряжение</span><span><b style="color:#ff878b">●</b>Сердце</span><span><b style="color:#66cbbf">●</b>Лёгкие</span></div></header>
+<nav><div class="choices" id="leads"></div><div class="choices" id="modes"><button id="comp">Сравнение на КТ</button><button id="nik">Ник · 3D и срез</button><button id="georg">Георгий · 3D и срез</button></div></nav>
+<div class="note" id="info"></div>
+<div id="pair" class="grid">
+<article><div class="top"><h2>Ник <span>· координаты 40.09</span></h2><a href="nik.png">Все шесть схем ↗</a></div>
+<img class="pic" id="img0" alt="Ник, вид спереди"><p>Исходные центры на модели Ника. Запись ТЕПС с прибора не подтверждена.</p></article>
+<article><div class="top"><h2>Георгий <span id="probe"></span></h2><a href="georg.png">Все шесть схем ↗</a></div>
+<img class="pic" id="img1" alt="Георгий, вид спереди"><p>Ручная реконструкция. В этой пробе ТЕПС записана одновременно с ТТРКГ 1×1.</p></article>
+</div>
+<section id="investigate" hidden>
+<div class="grid"><article>
+<div class="top"><h2 id="ttl"></h2><button id="reset">Вид спереди</button></div>
+<div class="toggles"><label><input id="arms" type="checkbox" checked> Продолжения рук</label>
+<label><input id="bones" type="checkbox" checked> Кости</label><label><input id="skin" type="checkbox" checked> Поверхность</label>
+<label><input id="nearest" type="checkbox"> Ближайшие точки</label></div>
+<div id="viewer"></div>
+<p class="small">Поворот мышью, колесо для масштаба. В 3D показаны исходные центры. Белые точки при включении показывают ближайшую поверхность. Геометрия упрощена только для показа.</p>
+<p id="armNote" class="small"></p></article>
+<article><div class="top"><h2>Срез через центр</h2><div class="choices" id="roles"></div></div>
+<img id="cut" alt="Аксиальный срез КТ на ближайшем уровне">
+<p id="cutnote"></p>
+<p class="small">Сверху передняя сторона грудной клетки. П и Л относятся к сторонам человека. Метка указывает исходный центр в плоскости ближайшего среза.</p>
+</article></div>
+<article style="margin-top:14px">
+<h2>Координаты центров и расстояния <span>· LPS, мм</span></h2>
+<div class="tablewrap"><table><thead><tr><th>Точка</th><th>X</th><th>Y</th><th>Z</th><th>До КТ-контура</th><th>До поверхности с руками</th><th>До края КТ</th></tr></thead><tbody id="coords"></tbody></table></div>
+<p class="small">Расстояния до поверхностей измерены на полных сетках. Они характеризуют перенос исходной разметки. Точность фактической установки электродов неизвестна.</p>
+</article></section>
+<footer><p>Вид спереди. Правая сторона человека слева на экране. Размеры меток увеличены для чтения. Проекция показывает расположение, по ней нельзя судить о глубине или величине чувствительности.</p>
+<p class="small">Исходные точки по именам контактов из JSON, без отражения и переноса на новую поверхность. Привязка полюсов к проводам требует проверки. Электрический расчёт в просмотре не выполняется.</p></footer>
+</main>
+<script>/*PLOTLY*/</script>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id),labels=['I+','V+','V−','I−'],colors=['#ffca62','#52dcff','#52dcff','#ffca62'];
+let lead=0,mode=-1,role=0,shown=-1;
+const statuses=[
+'Диагональная схема. У Ника и Георгия обе пары имеют встречную нумерацию полюсов. Исходная полярность сохранена.',
+'Ник · ТЕПС-3. Обе токовые точки проецируются на верхний срез модели у плеч. Положение на коже требует уточнения.',
+'Продольная схема. У Ника и Георгия противоположное направление нумерации обеих пар. Исходная полярность сохранена.',
+'Сравните высоту нижних контактов относительно проекции сердца и положение верхних относительно грудины.',
+'Нижняя пара токовая, верхняя измерительная. У Георгия для пробы 016 внутреннее окно вдоха длится всего 2 с.',
+'Справа у человека расположена токовая пара, слева измерительная. Сохранены знаки исходных координатных файлов.'
+];
+function button(id,str,fn){const b=document.createElement('button');b.textContent=str;b.onclick=fn;$(id).appendChild(b);return b}
+function mark(id,v){Array.from($(id).children).forEach((b,j)=>b.setAttribute('aria-pressed',j===v))}
+const num=n=>n.toFixed(2).replace('.',',');
+function slice(){
+ const point=data[mode].leads[lead];
+ mark('roles',role);$('cut').src=point.slices[role];
+ $('cutnote').textContent=labels[role]+' · До ближайшей поверхности по КТ '+num(point.ds[role])+' мм. До края поля КТ '+num(point.margin[role])+' мм.';
+ $('coords').replaceChildren();
+ point.raw.forEach((v,i)=>{
+  const row=$('coords').insertRow();if(role===i)row.className='focus';
+  const who=row.insertCell();const lab=document.createElement('button');lab.textContent=labels[i];lab.style.color=colors[i];
+  lab.onclick=()=>{role=i;slice()};who.append(lab);
+  for(const a of [...v,point.ds[i],point.dm[i],point.margin[i]])row.insertCell().textContent=num(a)
+ })
+}
+function mesh(g,color,opacity,visible){
+ const [x,y,z]=[0,1,2].map(k=>g.p.map(v=>v[k])),[i,j,k]=[0,1,2].map(c=>g.f.map(v=>v[c]));
+ return {type:'mesh3d',x,y,z,i,j,k,color,opacity,visible,hoverinfo:'skip',showlegend:false,lighting:{ambient:.64,diffuse:.73,specular:.1,roughness:.7},lightposition:{x:-100,y:-500,z:500}}
+}
+function pos(points){return {x:points.map(p=>p[0]),y:points.map(p=>p[1]),z:points.map(p=>p[2])}}
+function dots(points,names,size,col,visible,position){
+ return {type:'scatter3d',...pos(points),mode:names?'markers+text':'markers',text:names||null,textposition:position||'top center',textfont:{color:'#ffffff',size:14},
+ marker:{color:col,size,line:{color:'#071825',width:1.8}},visible,showlegend:false,hoverinfo:'text'}
+}
+function anchor(raw){
+ return raw.map(([x,_,z],i)=>{
+  const other=raw.reduce((b,p,j)=>i===j?b:(!b||Math.hypot(x-p[0],z-p[2])<Math.hypot(x-b[0],z-b[2])?p:b),null);
+  return (z<other[2]?'bottom ':'top ')+(Math.abs(x-other[0])<8?(i===0||i===3?'left':'right'):(x<other[0]?'left':'right'));
+ });
+}
+function scale(){return {x:2.22,y:1.1256,z:1.2264}}
+function cam(){return {eye:{x:0,y:-1.16,z:.02},up:{x:0,y:0,z:1},center:{x:0,y:0,z:0},projection:{type:'orthographic'}}}
+const axis=(range)=>({range,autorange:false,showgrid:false,showticklabels:false,showbackground:false,visible:false,zeroline:false});
+function make(){
+ const d=data[mode],g=d.components,A=$('arms').checked,skin=$('skin').checked,bone=$('bones').checked,near=$('nearest').checked;
+ const L=d.leads[lead];
+ const traces=[mesh(g.outer,'#b3c9df',.17,A&&skin),mesh(g.body,'#b3c9df',.17,!A&&skin),
+ mesh(g.lung,'#49cdb7',.38,true),mesh(g.heart,'#fa777f',.94,true),mesh(g.bone,'#e1e3df',.28,bone),
+ dots(d.arms,labels,5,colors,A,'top center'),dots(L.raw,labels,7,colors,true,anchor(L.raw)),dots(A?L.model:L.skin,null,3,'white',near)];
+ const layout={scene:{xaxis:axis([-420,420]),yaxis:axis([-213,213]),zaxis:axis([-400,64]),aspectmode:'manual',aspectratio:scale(),camera:cam(),dragmode:'orbit',uirevision:'fixed'},
+ paper_bgcolor:'#0a1520',margin:{l:0,r:0,b:0,t:0},showlegend:false,uirevision:'fixed'};
+ const cfg={displayModeBar:false,responsive:true,scrollZoom:true,showLink:false};
+ const el=$('viewer');if(shown===-1){
+  Plotly.newPlot(el,traces,layout,cfg);
+ }else{layout.scene.camera=el.layout.scene.camera;layout.scene.aspectratio={...el.layout.scene.aspectratio};Plotly.react(el,traces,layout,cfg)}
+ shown=mode;
+}
+function change(){
+ const A=$('arms').checked,skin=$('skin').checked,L=data[mode].leads[lead],near=A?L.model:L.skin;
+ const coords=[L.raw,near].map(pos);
+ Plotly.restyle($('viewer'),{x:coords.map(c=>c.x),y:coords.map(c=>c.y),z:coords.map(c=>c.z),textposition:[anchor(L.raw),'top center']},[6,7]);
+ Plotly.restyle($('viewer'),{visible:[A&&skin,!A&&skin,$('bones').checked,A,$('nearest').checked]},[0,1,4,5,7]);
+}
+function update(){
+ mark('leads',lead);mark('modes',mode+1);$('pair').hidden=mode!==-1;$('investigate').hidden=mode===-1;
+ $('info').textContent=statuses[lead];
+ if(mode===-1){
+  data.forEach((d,i)=>$('img'+i).src=d.leads[lead].front);
+  $('probe').textContent='· 05.10.2026 · BEI2, 0'+(12+lead);return
+ }
+ $('ttl').textContent=data[mode].name+' · ТЕПС-'+(lead+2);
+ $('armNote').textContent='Контакты на искусственных руках даны по опорной геометрии 1×1. '+(mode===0?'У Ника это отдельный сценарий, регистрация с ТЕПС не подтверждена.':'У Георгия отведение между руками записано на BEI1. Координаты на цилиндрах расчётные.');
+ slice();if(shown!==mode){make()}else{change();Plotly.Plots.resize($('viewer'))}
+}
+for(let j=0;j<6;j++)button('leads','ТЕПС-'+(j+2),()=>{lead=j;update()});
+labels.forEach((v,i)=>button('roles',v,()=>{role=i;slice()}));
+['comp','nik','georg'].forEach((x,i)=>$(x).onclick=()=>{mode=i-1;update()});
+['arms','skin','bones','nearest'].forEach(x=>$(x).onchange=change);
+$('reset').onclick=()=>Plotly.relayout($('viewer'),{'scene.camera':cam(),'scene.aspectratio':scale()});update();
+</script></body></html>
