@@ -1,0 +1,140 @@
+{
+  "stage": "ЭС1.5 В",
+  "date": "2026-12-15",
+  "instrument": "Scorpion v2",
+  "frequency_hz": 100000,
+  "session": "2026-10-05",
+  "participant": "U2",
+  "status": "exploratory_hypothesis_not_validated",
+  "code": {
+    "inspect_scorpion_bin.py": "980fdcd528fcebe2f728a52ed3f16351e2d64d0dc18dc9cdc33cc1c02a327180",
+    "lateral_pilot.py": "aab1bc096773bc2df7f96a3e0d46a327a3b51f65156fcae6bc3ecfb5844468e6",
+    "predict.py": "260c69c5376af896de20cff9169c85f0e7a86c6b0bd3728fc8617deaae260c3f",
+    "records.py": "1b41fb28184ac64f45352ba36d6c2acf4d24367d5402ec5825ed6fd350afd065",
+    "scorpion_protocol.py": "85e49b1ed729df29573ee8e0b300099f3e55354b0c9b49321ce8263214b9a1dc",
+    "scorpion_qc.py": "9474b069f4e7adb79608627b942edabfe4798faa5557544728883b1458c14edf",
+    "metrics.py": "2c8c3a4829904c2c6855446e1d34906ec46d3df513b193fa054821821ccec7a4",
+    "score.py": "2bea7d67305c369c5463456bf7ea45b2c9c3168b3e39d79be44cf210377b8f0f",
+    "verify.py": "18da2fadd64e7d0fad05c0d1fe59a37d8dd7b9313fb73123af4362d25f0daff2"
+  },
+  "versions": {
+    "numpy": "2.4.3",
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "scipy": "1.17.1"
+  },
+  "arm_lock": "fd6679e09c72c6af8a99fbce92a0dce5d51db565a42de22c80f9bb8eeda2867e",
+  "marked_utc": "2026-12-15T13:02:53.380428+00:00",
+  "folds": [
+    {
+      "saved_utc": "2026-12-15T13:03:46.804017+00:00",
+      "sha256": "e6eaaee9b8c1ea0f94229af8cc711c3e8daf61c656b93924588325749cfeab27",
+      "status": "predicted",
+      "target_columns": [
+        "BEI2ohm_100kHz"
+      ],
+      "test": "012",
+      "train": [
+        "013",
+        "014",
+        "015",
+        "016",
+        "017"
+      ]
+    },
+    {
+      "saved_utc": "2026-12-15T13:03:47.130331+00:00",
+      "sha256": "c138430768ca98f3ef34a1180a0afe36bd2bded683565fe113070cf01a38744d",
+      "status": "predicted",
+      "target_columns": [
+        "BEI2ohm_100kHz"
+      ],
+      "test": "013",
+      "train": [
+        "012",
+        "014",
+        "015",
+        "016",
+        "017"
+      ]
+    },
+    {
+      "saved_utc": "2026-12-15T13:03:47.483988+00:00",
+      "sha256": "d1f452e7f7a27e700a8b80572ecdc99ca2b4b09ba88eee8595ed303d3ba2e06e",
+      "status": "predicted",
+      "target_columns": [
+        "BEI2ohm_100kHz"
+      ],
+      "test": "014",
+      "train": [
+        "012",
+        "013",
+        "015",
+        "016",
+        "017"
+      ]
+    },
+    {
+      "saved_utc": "2026-12-15T13:03:47.873017+00:00",
+      "sha256": "6260f3445b4310029741ab1144e1c5ac2f57c3e6daecb684bdc3f24a093617b5",
+      "status": "predicted",
+      "target_columns": [
+        "BEI2ohm_100kHz"
+      ],
+      "test": "015",
+      "train": [
+        "012",
+        "013",
+        "014",
+        "016",
+        "017"
+      ]
+    },
+    {
+      "saved_utc": "2026-12-15T13:03:48.230518+00:00",
+      "sha256": "d8b6fa8bb6155647499090aa6e7c965bb25252cdb785dd401dc06c10e921db2b",
+      "status": "predicted",
+      "target_columns": [
+        "BEI2ohm_100kHz"
+      ],
+      "test": "016",
+      "train": [
+        "012",
+        "013",
+        "014",
+        "015",
+        "017"
+      ]
+    },
+    {
+      "saved_utc": "2026-12-15T13:03:48.620966+00:00",
+      "sha256": "09415f8bfed0b238883fc602f4d069b4c15a347e20b77d9c83a30dba121e33c7",
+      "status": "predicted",
+      "target_columns": [
+        "BEI2ohm_100kHz"
+      ],
+      "test": "017",
+      "train": [
+        "012",
+        "013",
+        "014",
+        "015",
+        "016"
+      ]
+    }
+  ],
+  "sealed_sha256": "a3ed5323a3c1c3b6fc147d447604fd230b49599e5de670f7ee3d8b789662217f",
+  "sealed_utc": "2026-12-15T13:03:48.621140+00:00",
+  "opened_utc": "2026-12-15T13:05:10.424109+00:00",
+  "completed_utc": "2026-12-15T13:05:16.353916+00:00",
+  "receipt_sha256": "1cf08d1df1797f90bb3de47ea785eb4f0b0a2bec0c8de214667ec9d0a0f57558",
+  "csv": {
+    "diagnostic.csv": "18a0607168bc5001754e5b5d59b588993d5c9a9ee9fe91cec41ef0e8d99bee95",
+    "quality.csv": "8516551cd0a9fd4f5f7ac32ceda39df0c228a032199dbf5f87b14a8633ca90b9",
+    "resampling.csv": "83f82aa4acd01fd49310c64858e67bec65f3cb2e7806f9dc4e3c181df8c1e066",
+    "scores.csv": "6220b14bef664a0f7c8877b11f3dd043575f4f772a128ae5f803d2474b0bfe8c",
+    "summary.csv": "f087e2ca3c1f54bbd8d0a3eba0bb5956e20b7ee1ef04a88baf5caae0d5aed1ab",
+    "timing.csv": "0d85d9c1fbfbf0f24da30003a33ddb11b959420286c5f455103d319a662165d8",
+    "variants.csv": "851f5fbd9cacb3003339f78251cca617d672d62da9956ba0c84efb2a7faa6089",
+    "windows.csv": "e63ecfa360fb861c23405f060ab8a7ce1ea50cfb13eb3bb9c16d7a1a1a4f7c3a"
+  }
+}
