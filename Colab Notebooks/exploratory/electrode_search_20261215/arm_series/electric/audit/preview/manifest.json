@@ -1,0 +1,81 @@
+{
+  "audit_code": {
+    "audit_inputs.py": "4d38acf57903e12268baee22e87252a54a22f5e953a3d45d231192c9a433531e",
+    "audit_math.py": "c188bb993875c0a9085a04e2dcce7a1c8d746eef8d699aac425df23e2d52fa4d",
+    "audit_results.py": "9031e67b496554160c936c1295eb52bc8ec841a64cba8fd4013f82f2a592e6f9",
+    "check_second.py": "1ca259c89733ffa329ba6451014e6f098b625314fa2b2f2520c67ec8e51afd50"
+  },
+  "audit_sha256": "6237d5d57796517dd4c74fff9f972e6fbd28b381f025eb6520f321df79f5c2bd",
+  "checked_utc": "2026-12-15T19:50:34.515697+00:00",
+  "complete": false,
+  "controls": {
+    "U1_T4_R100": {
+      "max_difference": 0.0,
+      "rows": 4,
+      "sha256": "e3ba4e764f844504520b5adb7641e3d16060fc9831259530763a154fc6befebe"
+    },
+    "U2_T3_R100": {
+      "max_difference": 0.0,
+      "rows": 4,
+      "sha256": "ad0c547a41d418f628ce27694aa62beb5250e377272bb21d33e9ee867358ae2f"
+    }
+  },
+  "counts": {
+    "ok": 93,
+    "pending": 174,
+    "running": 1
+  },
+  "files": {
+    "comparisons.csv": "49ad4941cf013abf3db542abea00ae30c9b786bb93f36c4d378249df469abec0",
+    "heart.csv": "97a7086d14251974391300dae727a825d3bd8f5da5b4061eeedc9eac962502c3",
+    "limitations.csv": "1f78f24e497cb983c38bdf1e5cecfcbbcd3dc7ed8c5f0cfda47c4d1422ba932b",
+    "scope_III.csv": "1f50cd5eec9ee91caf918b6c5ee2bdc1263e6ed88fd1f52fbd943e9ab3d60066",
+    "statistics.csv": "da4fc8827ebc347baad9c12ca488b6ab32118d228a9ee4fc6c18d400cdc5e8b0"
+  },
+  "n": 93,
+  "ok": false,
+  "partial": true,
+  "rows": 468,
+  "status": "exploratory_hypothesis_not_validated",
+  "subset_replay": {
+    "max_difference": 0.0,
+    "rows": 468
+  },
+  "technical": {
+    "accepted": 93,
+    "answers_sha256": "782f6eaef591b80792eb8f02fd9071b3613c7ffea4b2c878f221cce03f6d2902",
+    "attempts": 93,
+    "evidence_sha256": "a7684efa6619552bbc1623b08397a65d43e382236cf93aa6d8827dacd6e73202",
+    "maxima": {
+      "matrix_asymmetry_ohm": 5.684341886080802e-14,
+      "reciprocity_ohm": 5.684341886080802e-14,
+      "system_relative_residual": 2.6773184051880337e-14
+    },
+    "scope": {
+      "disputed_U2": 37,
+      "level": {
+        "1": 47,
+        "2": 46
+      },
+      "mode": {
+        "arm_up": 8,
+        "base": 44,
+        "both": 8,
+        "fat_up": 4,
+        "heart_down": 8,
+        "join_up": 8,
+        "lung_up": 5,
+        "soft_up": 8
+      },
+      "subject": {
+        "U1": 16,
+        "U2": 77
+      },
+      "variant": {
+        "fresh": 46,
+        "inherit": 47
+      }
+    }
+  },
+  "version": "19e5e2004db3dc5699ba857f61cc6a4f28ca1febcc852b1f9f7c2605e9283d36"
+}
