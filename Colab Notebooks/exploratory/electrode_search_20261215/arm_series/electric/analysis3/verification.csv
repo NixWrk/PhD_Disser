@@ -1,0 +1,4 @@
+synthetic,expected,received,accepted,missing,invalid,blocked,sequence_gaps,heart_available,counts.mesh.rows,counts.mesh.missing_L2,counts.contrasts.rows,counts.pairs.rows,counts.mesh.hidden_L2,heart_opposite,joint_only_warnings,within_resolved
+stress,1920,1920,1920,0,0,0,0,3600,12600,0,88200,188160,3,1,73,1216
+partial,1920,1917,1869,3,1,47,33,3516,12600,336,88200,188160,0,0,0,1209
+empty,1920,0,0,1920,0,0,0,0,12600,12600,88200,188160,0,0,0,0
