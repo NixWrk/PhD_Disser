@@ -1,0 +1,17 @@
+subject,leads,posterior,disputed_U2,existing_base,has_heart_step_design,needs_separate_base,checked_last,failed_last,partial,status
+U1,A,,0,1,1,0,10,0,0,exploratory_hypothesis_not_validated
+U2,A,,0,1,1,0,10,0,0,exploratory_hypothesis_not_validated
+U1,A+T4,,0,1,0,0,4,0,0,exploratory_hypothesis_not_validated
+U2,A+T3,,0,1,0,0,4,0,0,exploratory_hypothesis_not_validated
+U2,A+T4,,0,1,0,0,4,0,0,exploratory_hypothesis_not_validated
+U1,T4+R100,posterior_contour,0,1,1,0,20,0,0,exploratory_hypothesis_not_validated
+U1,T4+R200,posterior_contour,0,1,1,0,20,0,0,exploratory_hypothesis_not_validated
+U2,T3+R100,posterior_contour,1,1,1,0,20,0,0,exploratory_hypothesis_not_validated
+U2,T3+R200,posterior_contour,1,1,1,0,20,0,0,exploratory_hypothesis_not_validated
+U2,T4+R100,posterior_contour,1,1,1,0,20,0,0,exploratory_hypothesis_not_validated
+U2,T4+R200,posterior_contour,1,1,1,0,20,0,0,exploratory_hypothesis_not_validated
+U1,A+R100,posterior_contour,0,0,0,1,0,0,0,exploratory_hypothesis_not_validated
+U1,A+R200,posterior_contour,0,0,0,1,0,0,0,exploratory_hypothesis_not_validated
+U2,A+R100,posterior_contour,1,0,0,1,0,0,0,exploratory_hypothesis_not_validated
+U2,A+R200,posterior_contour,1,0,0,1,0,0,0,exploratory_hypothesis_not_validated
+U2,T3+T4,,0,0,0,1,0,0,0,exploratory_hypothesis_not_validated
