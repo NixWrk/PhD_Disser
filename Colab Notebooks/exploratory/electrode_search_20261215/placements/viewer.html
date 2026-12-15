@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ЭС2.2 · Размещение электродных сборок</title>
+<style>
+:root{color-scheme:dark;--ink:#edf5fa;--muted:#b0c7d4;--gold:#ffca62;--cyan:#52dcff;--edge:#365268}
+*{box-sizing:border-box}body{margin:0;background:#0c1722;color:var(--ink);font:16px/1.45 'Segoe UI',sans-serif}
+main{max-width:1640px;padding:22px 3vw;margin:auto}h1,h2,p{margin:0}h1{font-size:clamp(23px,2.4vw,36px)}h2{font-size:20px}
+header,nav,.line,.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header,.line{justify-content:space-between}nav{margin:8px 0 18px;font-size:15px;gap:10px 24px}
+select,button{padding:7px 10px;background:#1a3143;font:600 15px 'Segoe UI',sans-serif;color:var(--ink);cursor:pointer;border:1px solid var(--edge);border-radius:8px}
+button:hover,a:hover,select:hover{border-color:var(--cyan);text-decoration:underline}button[aria-pressed=true]{color:#10202a;background:#b9eced}
+a{color:var(--cyan);text-underline-offset:4px}p,label{color:var(--muted);font-size:15px}label{white-space:nowrap}input{accent-color:#66cbbf}
+[hidden]{display:none!important}.controls{margin:10px 0}.notice{background:#1b2b38;border-left:3px solid var(--gold);padding:11px 14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:14px}article{min-width:0;background:#132433;border:1px solid #264256;border-radius:12px;padding:14px 16px}
+#viewer{height:clamp(380px,49vh,650px);border-radius:8px;background:#08111a;overflow:hidden}
+#slice{width:100%;height:clamp(320px,44vh,600px);object-fit:contain;display:block;margin:10px 0;background:#08111a;border-radius:8px}
+.details{margin:14px 0;display:grid;grid-template-columns:minmax(0,1fr) 228px;gap:16px}
+#patch{width:100%;display:block;border-radius:10px}small{color:var(--muted)}.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 12px}
+td,th{text-align:right;padding:6px;border-bottom:1px solid #304555}th,td:first-child{color:var(--muted);font-weight:400}
+th:first-child,td:first-child{text-align:left}#data td:nth-child(2){min-width:160px}tr.active{background:#223c51}
+@media(max-width:980px){.grid,.details{grid-template-columns:1fr}#patch{max-width:280px}main{padding:14px}article{padding:12px}label{white-space:normal}}
+</style></head>
+<body><main>
+<header><h1>Размещение электродных сборок</h1>
+<p>ЭС2.2  ·  КТ на глубоком вдохе  ·  «Скорпион», 100 кГц</p></header>
+<nav id="links"></nav>
+<div class="controls">
+<select id="who" aria-label="Участник"><option value="U1">У1</option><option value="U2">У2</option></select>
+<select id="mode" aria-label="Отведения">
+<option value="TS">ТЕПС + спина</option><option value="TA">ТЕПС + руки</option><option value="SA">Спина + руки</option>
+<option value="TSA">ТЕПС + спина + руки</option><option value="RL">Спина с двух сторон</option>
+<option value="T">Только ТЕПС</option><option value="S">Только спина</option><option value="A">Только руки</option>
+</select>
+<select id="chest" aria-label="Схема ТЕПС"></select>
+<select id="side" aria-label="Сторона спины"><option value="R">Справа</option><option value="L">Слева</option></select>
+<select id="length" aria-label="Размер задней сборки"></select>
+</div>
+<div class="notice" id="note"></div>
+<div class="grid">
+<article>
+<div class="line"><h2>Индивидуальная модель</h2><div>
+<button id="front">Спереди</button> <button id="back">Сзади</button> <button id="top">Сверху</button></div></div>
+<div class="controls">
+<label><input id="skin" type="checkbox" checked>Тело</label>
+<label><input id="arms" type="checkbox" checked>Продолжения рук</label>
+<label><input id="bones" type="checkbox">Кости</label>
+<select id="markers" aria-label="Положение меток">
+<option value="raw">До проекции</option><option value="model">На сетке L0</option>
+<option value="centre">Центры площадок</option><option value="skin">На поверхности КТ</option>
+</select>
+</div>
+<div id="viewer"></div>
+<p style="margin-top:8px"><b style="color:#ffca62">● I ток</b>　<b style="color:#52dcff">● V напряжение</b>　
+<span style="color:#ff878b">● сердце</span>　<span style="color:#66cbbf">● лёгкие</span>　
+<span style="color:#cfbaf8">● модель вне КТ</span></p>
+<p id="guide"></p>
+</article>
+<article>
+<div class="line"><h2>Поперечный срез</h2><select id="focus" aria-label="Сборка для среза"></select></div>
+<div id="poles" class="controls"></div>
+<img id="slice" alt="Ближайший поперечный срез через исходную метку">
+<p id="caption"></p></article>
+</div>
+<article class="details">
+<div><h2 id="subtitle"></h2>
+<div class="scroll"><table><thead><tr><th>Точка</th><th>X, Y, Z в LPS, мм</th><th>До КТ</th><th>До L0</th><th>До края КТ</th><th>До центра площади</th><th>Площадь, мм²</th></tr></thead><tbody id="data"></tbody></table></div>
+<p>Все расстояния в мм от положения до проекции. Отрицательный отступ от края означает выход за пределы КТ. У рук отсчёт ведётся после реконструкции.</p>
+<div class="scroll"><table><thead><tr><th id="current">Выбранный контакт</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody id="track"></tbody></table></div>
+<p id="checks"></p>
+</div>
+<div><img id="patch" alt="Площадка в собственной плоскости"><p id="patchNote"></p></div>
+</article>
+<p>Положение полюсов задано согласно исходным файлам. Физическое подключение проводов и координаты на коже требуют отдельной проверки. Геометрия упрощена только для показа. Размер меток условный. Заключения о точности электрического расчёта по этим изображениям не делают.</p>
+</main>
+<script>/*PLOTLY*/</script>
+<script>
+const data=/*DATA*/;
+const $=id=>document.getElementById(id);
+const colors=['#ffca62','#52dcff','#52dcff','#ffca62'], pol=['I+','V+','V−','I−'];
+/*HELPERS*/
+let k=0, keys=[], shown=false;
+function options(id,values,selected){
+ const el=$(id);el.replaceChildren(...values.map(([id,text])=>new Option(text,id)));
+ if(values.some(v=>v[0]===selected))el.value=selected;
+}
+options("length",[60,100,140,200].map(n=>[""+n,n+" мм"]),"100");
+options("chest",[2,3,4,5,6,7].map(n=>["T"+n,"ТЕПС-"+n]),"T4");
+function title(code){
+ return code[0]==="T"?"ТЕПС-"+code.slice(1):code==="A"?"ТТРКГ 1×1, 100 мм":
+   (code[0]==="R"?"Справа, ":"Слева, ")+code.slice(1)+" мм"
+}
+function select(){
+ const mode=$("mode").value, chest=$("chest").value, side=$("side").value, n=$("length").value;
+ const who=$("who").value, pair=(mode==="RL");
+ $("chest").hidden=!mode.includes("T");$("side").hidden=!mode.includes("S");
+ $("length").hidden=$("side").hidden&&!pair;
+ keys=Array.from(mode,c=>({T:chest,S:side+n,A:"A",L:"L"+n,R:"R"+n})[c]);
+ options("focus",keys.map(key=>[key,title(key)]),$("focus").value);
+ let notes=[];
+ if(keys.includes("T3")&&who==="U1")notes.push("ТЕПС-3 У1 исключена. I+ и I− проецируются на обрез КТ. Площадок этой схемы нет.");
+ if(mode==="TS"||mode==="TSA"||(mode==="SA"&&side==="L")||(mode==="TA"&&who==="U1"))
+   notes.push("Гипотеза. Совместная запись такого набора не подтверждена.");
+ if(mode.includes("T"))notes.push(who==="U1"?"ТЕПС по разметке 40.09. Запись не установлена.":
+   "Ручная разметка ТЕПС. 05.10, проба 0"+(10+Number(chest.slice(1)))+", BEI2. BEI1 в этой пробе на руках.");
+ if(pair)notes.push("19.11. BEI1 справа и BEI2 слева. Сидя"+(n==="100"&&who==="U2"?" и отдельно лёжа.":"."));
+ if(mode.includes("S"))notes.push(side==="L"?"19.11. BEI2 слева только при двусторонней записи.":
+   (mode==="SA"?"19.11. BEI1 справа, BEI2 на руках. Сидя и лёжа в разных пробах.":"19.11. Правое заднее отведение на BEI1."));
+ if(mode==="A")notes.push("Руки на BEI2 при правом заднем отведении 19.11."+(who==="U2"?" С ТЕПС 05.10 руки на BEI1.":""));
+ if((pair||mode.includes("S"))&&n==="60")notes.push("60 мм. Помеха в BEI1, пригодной пульсовой пары нет.");
+ if(who==="U2"&&(keys.includes("R100")||keys.includes("R200")))
+   notes.push("Проверить сечение У2. Справа "+(n==="100"?"I− 100 мм":"V− 200 мм")+" на перегибе сетки L0. Положение сохранено.");
+ if(who==="U2"&&mode.includes("A"))
+   notes.push("Полюсы I+ и V+ анатомически справа по LPS, хотя в именах групп У2 указано left. Физическая полярность не проверена.");
+ if((pair||mode.includes("S"))&&who==="U2"&&n==="100")notes.push("У2 лёжа, 100 мм. В двусторонней пробе окно вдоха не выделено. В пробе с руками в окне всего три общих цикла.");
+ $("note").textContent=notes.join(" ");
+ const links=[["","Первые пары"],["_TEPS","ТЕПС-2…7"],["_right","Справа"],["_left","Слева"],["_arms","Руки"],
+              ["_with_arms","Пары с руками"],["_arm_transfer","Перенос на руках"],["_TEPS_patches","Площадки ТЕПС"]];
+ if(who==="U2")links.push(["_posterior_detail","Сечение У2"]);
+ $("links").replaceChildren(...links.map(([suffix,name])=>{
+   const a=document.createElement("a");a.href=who+suffix+".png";a.textContent=name;a.target="_blank";return a;
+ }));
+}
+function num(v){return v==null?"—":v.toFixed(3).replace(".",",")}
+function detail(){
+ const code=$("focus").value, items=data[$("who").value].leads[code], item=items[k];
+ $("slice").src=item.slice;$("patch").src=item.patch;
+ $("subtitle").textContent=title(code)+" · координаты и перенос";
+ $("caption").textContent="П и Л — стороны участника. Сверху передняя сторона тела. "+
+   (code==="A"?"Метка после реконструкции руки, за пределами КТ.":"Метка до проекции на поверхность.")+
+   (item.cut?" Ближайшая поверхность проходит по плоскости обреза.":"");
+ $("poles").replaceChildren(...pol.map((t,i)=>{
+   const b=document.createElement("button");b.textContent=t;b.setAttribute("aria-pressed",i===k);
+   b.onclick=()=>{k=i;detail()};return b
+ }));
+ $("data").innerHTML=items.map((q,i)=>"<tr class='"+(i===k?"active":"")+"'><td><b style='color:"+colors[i]+"'>"+q.role+
+     (q.cut?" ⚠":"")+"</b></td><td>"+q.raw.map(num).join("　")+"</td>"+
+     [q.ds,q.dm,q.margin,q.transfer,q.area].map(n=>"<td>"+num(n)+"</td>").join("")+"</tr>").join("");
+ $("current").textContent=item.role+" · положение, мм";
+ const steps=[["Входной центр до реконструкции",item.input],[code==="A"?"После реконструкции":"Исходный центр",item.raw],
+              ["Ближайшая точка поверхности КТ",item.skin],["Проекция на L0",item.model],["Центр площади",item.centre]];
+ $("track").innerHTML=steps.filter(s=>s[1]).map(([t,q])=>"<tr><td>"+t+"</td>"+q.map(n=>"<td>"+num(n)+"</td>").join("")+"</tr>").join("");
+ $("patchNote").textContent=item.area?"Крест — проекция на L0. Тёмная точка — центр площади. Вид по местной нормали.":"Площадку не строили.";
+ $("checks").textContent=(item.pre?"До проекции центр сместился на "+num(item.pre)+" мм. Ближайшая точка КТ не используется для установки на руке. ":"")+
+   (item.area?"От проекции на L0 до центра площади "+num(item.offset)+" мм.":"У1, ТЕПС-3. Все четыре точки оставлены для просмотра.");
+}
+function make(){
+ const scene=$("viewer"), obj=data[$("who").value], g=obj.components;
+ const type=$("markers").value;
+ const items=keys.flatMap(c=>obj.leads[c].filter(q=>q[type]&&!(type==="skin"&&c==="A")));
+ const points=items.map(q=>q[type]);
+ let lines={x:[],y:[],z:[]};
+ if(type==="centre")for(const q of items)for(const poly of q.polygons)for(const [i,t] of ["x","y","z"].entries())
+    lines[t].push(...poly.map(p=>p[i]),poly[0][i],null);
+ const traces=[mesh(g.body,"#b3c9df",.17,$("skin").checked),mesh(g.arms,"#b897eb",.52,$("arms").checked),
+   mesh(g.heart,"#fa777f",.88,true),mesh(g.lung,"#49cdb7",.36,true),mesh(g.bone,"#e1e3df",.28,$("bones").checked),
+   dots(points,items.map(q=>q.role),type==="centre"?3:7,items.map(q=>q.role[0]==="I"?colors[0]:colors[1]),
+        !!points.length,anchor(points)),
+   {type:"scatter3d",mode:"lines",...lines,line:{width:2,color:"#fff"},hoverinfo:"skip",visible:type==="centre"&&!!points.length}];
+ const layout={scene:{xaxis:axis([-420,420]),yaxis:axis([-213,213]),zaxis:axis([-400,64]),aspectmode:"manual",aspectratio:scale(),camera:cam(),dragmode:"orbit",uirevision:"fixed"},
+     paper_bgcolor:"#08111a",margin:{l:0,r:0,b:0,t:0},showlegend:false,uirevision:"fixed"};
+ const cfg={displayModeBar:false,responsive:true,scrollZoom:true,showLink:false};
+ $("guide").textContent="Вращение мышью, масштаб колесом. "+
+   (type==="skin"&&keys.includes("A")?"За пределами КТ точки рук скрыты. ":
+    type==="centre"?"Белые линии показывают границы участков граней. ":"")+
+   "Вид спереди показывает правую сторону слева. Сзади она справа.";
+ if(shown){
+   layout.scene.camera=structuredClone(scene.layout.scene.camera);layout.scene.aspectratio={...scene.layout.scene.aspectratio};
+   return Plotly.react(scene,traces,layout,cfg);
+ }
+ shown=true;return Plotly.newPlot(scene,traces,layout,cfg);
+}
+function update(){select();detail();window.ready=make()}
+for(const id of ["who","mode","chest","side","length"])$(id).onchange=update;
+for(const id of ["skin","arms","bones","markers"])$(id).onchange=()=>{window.ready=make()};
+$("focus").onchange=detail;
+for(const id of ["front","back","top"])$(id).onclick=()=>{
+ const camera=cam();
+ if(id==="back")camera.eye.y=1.16;
+ if(id==="top"){camera.eye={x:0,y:0,z:1.16};camera.up={x:0,y:1,z:0}}
+ window.ready=Plotly.relayout($("viewer"),{"scene.camera":camera,"scene.aspectratio":scale()})
+};
+update();
+</script></body></html>
