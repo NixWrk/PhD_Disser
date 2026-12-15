@@ -1,0 +1,14 @@
+record,window,start_s,stop_s,full,used,rejected,bad_qrs,ecg_exclusions,rr_exclusions,drift_exclusions,status
+012,guard2,24.575,39.646,15,15,0,0,0,0,0,candidate
+012,main,23.575,40.646,17,17,0,0,0,0,0,candidate
+013,guard2,28.913,38.824,9,9,0,0,0,0,0,candidate
+013,main,27.913,39.824,11,11,0,0,0,0,0,candidate
+014,guard2,23.266,40.111,16,16,0,0,0,0,0,candidate
+014,main,22.266,41.111,18,17,1,0,0,0,1,candidate
+015,guard2,26.006,40.406,13,13,0,0,0,0,0,candidate
+015,main,25.006,41.406,15,14,1,0,0,0,1,candidate
+016,author,22,30,7,3,4,1,2,0,4,too_few
+016,guard2,22.91,30.787,8,4,4,1,2,0,4,too_few
+016,main,21.91,31.787,10,5,5,1,2,0,5,candidate
+017,guard2,27.434,43.814,15,15,0,0,0,0,0,candidate
+017,main,26.434,44.814,17,15,2,0,0,0,2,candidate
