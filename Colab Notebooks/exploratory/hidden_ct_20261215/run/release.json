@@ -1,0 +1,42 @@
+{
+  "status": "exploratory_hypothesis_not_validated",
+  "frequency_hz": 100000,
+  "instrument": "Scorpion",
+  "record": "004",
+  "date": "2026-10-22",
+  "subject": "У1",
+  "sampling_hz": 1000,
+  "annotation": "pending_manual_review",
+  "simultaneous_with_CT": false,
+  "mesh": "v5",
+  "anchor_rr1_pct": 14,
+  "extra_anchor_rr2_pct": 1,
+  "independent_participants": 1,
+  "held_out_pairs": 2,
+  "original_passport": "5576b407c3f55a4abb9ae130ffc593948df5b4718c63888919363573188e5f78",
+  "current_task": "18a8b914a27bcb83272fdc0b7615a0e1fc14852dd2ac95a2fbd0ff0d9e5aeece",
+  "code": {
+    "cem_skt.m": "b7548c0d1e47de256556165adee329218c936e7a9d22751adf236fd687f9132e",
+    "diagnosis.py": "d1fcb93c1d7f8dfe3792fc948be1246903f5022a604dd42d514d93e28ca74ecb",
+    "figure.py": "c96b37473d906373422121d600d9f93bd49e7add3519de0d4a2f615985afae3b",
+    "forward.py": "d872dffa6dbc0f810f4395e62bb816885ad8d56c568db2b71509fc1b7cd268be",
+    "geometry.py": "593ce2c81622a41f1411fb683c0120a7bb3e19603c93c41dd253e15ef216602d",
+    "inputs.py": "8205fff266e9eeeff132ac3d296b6e275113e2bf0cc535350c27d2a494969352",
+    "inverse.py": "190627ee9d4da9a87de6b459055fceb6f835e1373b00795c7e3ca7c400c9f7c1",
+    "launch.py": "ee6a7dd20309a7cb0efb9030406fb84830e215fcac7e041859917f08a42492ec",
+    "measured.py": "13dc30dd2701ddbfc0dbe2e731c13bf4e996ded1a98d98833c0f156fdf20b640",
+    "nonlinear.py": "cc7e6025b121629ce57969d8b6156a482345c848291d517658f268500abcde8a",
+    "predict.py": "c71f326bead88edf77b82a8eea954cacbdb1a7cf7ead8eb1e2426b5110f4213f",
+    "score.py": "1c09f5712ee2a38b2c37d4bfa19f2cfd5b5faf659c1c15ffe71abd642a61998f",
+    "signals.py": "1243720f0275623ce3860b755bcd59df8a3b3c74fb561bb6340a59c60fba61f3",
+    "study.py": "c31171bcc70aab43bda2a01c995dbd40b09ebe314ff2c6fa26d4b52bf776ac18",
+    "test_skt.py": "8919e0d4cdbe27c0daaf8de31cf304624638ba17c7b0b5aedefed660bead5f29"
+  },
+  "solver": {
+    "n": 374,
+    "independent_LP": 748,
+    "denied_file_access": true,
+    "substitution": true
+  },
+  "matlab_full_solves": 44
+}
