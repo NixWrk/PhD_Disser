@@ -1,0 +1,185 @@
+id,subject,level,leads,mode,active_edge,block,prerequisite,exclusion,caution,status
+U2_A_T4,U2,0,A+T4,base,heart,pilot,,,,design_only
+U2_A_T3,U2,0,A+T3,base,heart,pilot,,,,design_only
+U1_A_T4,U1,0,A+T4,base,heart,pilot,,,,design_only
+U1_A_T3,U1,0,A+T3,base,heart,pilot,,CT_cut,,design_only
+U2_A,U2,0,A,base,heart,base,U2_A_T4,,,design_only
+U2_T3,U2,0,T3,base,heart,base,U2_A_T3,,,design_only
+U2_T4,U2,0,T4,base,heart,base,U2_A_T4,,,design_only
+U2_R100,U2,0,R100,base,heart,base,U2_A_T4,,posterior_contour,design_only
+U2_R200,U2,0,R200,base,heart,base,U2_A_T4,,posterior_contour,design_only
+U2_A_R100,U2,0,A+R100,base,heart,base,U2_A_T4 U2_A U2_R100,,posterior_contour,design_only
+U2_A_R200,U2,0,A+R200,base,heart,base,U2_A_T4 U2_A U2_R200,,posterior_contour,design_only
+U2_T3_T4,U2,0,T3+T4,base,heart,base,U2_A_T3 U2_A_T4 U2_T3 U2_T4,,,design_only
+U2_T3_R100,U2,0,T3+R100,base,heart,base,U2_A_T3 U2_T3 U2_R100,,posterior_contour,design_only
+U2_T3_R200,U2,0,T3+R200,base,heart,base,U2_A_T3 U2_T3 U2_R200,,posterior_contour,design_only
+U2_T4_R100,U2,0,T4+R100,base,heart,base,U2_A_T4 U2_T4 U2_R100,,posterior_contour,design_only
+U2_T4_R200,U2,0,T4+R200,base,heart,base,U2_A_T4 U2_T4 U2_R200,,posterior_contour,design_only
+U2_A_T3_R100,U2,0,A+T3+R100,base,heart,base,U2_A_T3 U2_A U2_T3 U2_R100,,posterior_contour,design_only
+U2_A_T3_R200,U2,0,A+T3+R200,base,heart,base,U2_A_T3 U2_A U2_T3 U2_R200,,posterior_contour,design_only
+U2_A_T4_R100,U2,0,A+T4+R100,base,heart,base,U2_A_T4 U2_A U2_T4 U2_R100,,posterior_contour,design_only
+U2_A_T4_R200,U2,0,A+T4+R200,base,heart,base,U2_A_T4 U2_A U2_T4 U2_R200,,posterior_contour,design_only
+U2_T3_T4_R100,U2,0,T3+T4+R100,base,heart,base,U2_A_T3 U2_A_T4 U2_T3 U2_T4 U2_R100,,posterior_contour,design_only
+U2_T3_T4_R200,U2,0,T3+T4+R200,base,heart,base,U2_A_T3 U2_A_T4 U2_T3 U2_T4 U2_R200,,posterior_contour,design_only
+U1_A,U1,0,A,base,heart,base,U1_A_T4,,,design_only
+U1_T3,U1,0,T3,base,heart,base,U1_A_T3,CT_cut,,design_only
+U1_T4,U1,0,T4,base,heart,base,U1_A_T4,,,design_only
+U1_R100,U1,0,R100,base,heart,base,U1_A_T4,,,design_only
+U1_R200,U1,0,R200,base,heart,base,U1_A_T4,,,design_only
+U1_A_R100,U1,0,A+R100,base,heart,base,U1_A_T4 U1_A U1_R100,,,design_only
+U1_A_R200,U1,0,A+R200,base,heart,base,U1_A_T4 U1_A U1_R200,,,design_only
+U1_T3_T4,U1,0,T3+T4,base,heart,base,U1_A_T3 U1_A_T4 U1_T3 U1_T4,CT_cut,,design_only
+U1_T3_R100,U1,0,T3+R100,base,heart,base,U1_A_T3 U1_T3 U1_R100,CT_cut,,design_only
+U1_T3_R200,U1,0,T3+R200,base,heart,base,U1_A_T3 U1_T3 U1_R200,CT_cut,,design_only
+U1_T4_R100,U1,0,T4+R100,base,heart,base,U1_A_T4 U1_T4 U1_R100,,,design_only
+U1_T4_R200,U1,0,T4+R200,base,heart,base,U1_A_T4 U1_T4 U1_R200,,,design_only
+U1_A_T3_R100,U1,0,A+T3+R100,base,heart,base,U1_A_T3 U1_A U1_T3 U1_R100,CT_cut,,design_only
+U1_A_T3_R200,U1,0,A+T3+R200,base,heart,base,U1_A_T3 U1_A U1_T3 U1_R200,CT_cut,,design_only
+U1_A_T4_R100,U1,0,A+T4+R100,base,heart,base,U1_A_T4 U1_A U1_T4 U1_R100,,,design_only
+U1_A_T4_R200,U1,0,A+T4+R200,base,heart,base,U1_A_T4 U1_A U1_T4 U1_R200,,,design_only
+U1_T3_T4_R100,U1,0,T3+T4+R100,base,heart,base,U1_A_T3 U1_A_T4 U1_T3 U1_T4 U1_R100,CT_cut,,design_only
+U1_T3_T4_R200,U1,0,T3+T4+R200,base,heart,base,U1_A_T3 U1_A_T4 U1_T3 U1_T4 U1_R200,CT_cut,,design_only
+U2_A_arm_up,U2,0,A,arm_up,heart,factors,U2_A,,,design_only
+U2_A_arm_down,U2,0,A,arm_down,heart,factors,U2_A,,,design_only
+U2_A_heart_down,U2,0,A,heart_down,,factors,U2_A,,,design_only
+U2_A_both,U2,0,A,both,,factors,U2_A U2_A_arm_up U2_A_heart_down,,,design_only
+U2_A_join_up,U2,0,A,join_up,heart,factors,U2_A,,,design_only
+U2_A_soft_up,U2,0,A,soft_up,heart,factors,U2_A,,,design_only
+U2_A_lung_up,U2,0,A,lung_up,heart,factors,U2_A,,,design_only
+U2_A_fat_up,U2,0,A,fat_up,heart,factors,U2_A,,,design_only
+U2_T3_arm_up,U2,0,T3,arm_up,heart,factors,U2_T3,,,design_only
+U2_T3_arm_down,U2,0,T3,arm_down,heart,factors,U2_T3,,,design_only
+U2_T3_heart_down,U2,0,T3,heart_down,,factors,U2_T3,,,design_only
+U2_T3_both,U2,0,T3,both,,factors,U2_T3 U2_T3_arm_up U2_T3_heart_down,,,design_only
+U2_T3_join_up,U2,0,T3,join_up,heart,factors,U2_T3,,,design_only
+U2_T3_soft_up,U2,0,T3,soft_up,heart,factors,U2_T3,,,design_only
+U2_T3_lung_up,U2,0,T3,lung_up,heart,factors,U2_T3,,,design_only
+U2_T3_fat_up,U2,0,T3,fat_up,heart,factors,U2_T3,,,design_only
+U2_T4_arm_up,U2,0,T4,arm_up,heart,factors,U2_T4,,,design_only
+U2_T4_arm_down,U2,0,T4,arm_down,heart,factors,U2_T4,,,design_only
+U2_T4_heart_down,U2,0,T4,heart_down,,factors,U2_T4,,,design_only
+U2_T4_both,U2,0,T4,both,,factors,U2_T4 U2_T4_arm_up U2_T4_heart_down,,,design_only
+U2_T4_join_up,U2,0,T4,join_up,heart,factors,U2_T4,,,design_only
+U2_T4_soft_up,U2,0,T4,soft_up,heart,factors,U2_T4,,,design_only
+U2_T4_lung_up,U2,0,T4,lung_up,heart,factors,U2_T4,,,design_only
+U2_T4_fat_up,U2,0,T4,fat_up,heart,factors,U2_T4,,,design_only
+U2_R100_arm_up,U2,0,R100,arm_up,heart,factors,U2_R100,,posterior_contour,design_only
+U2_R100_arm_down,U2,0,R100,arm_down,heart,factors,U2_R100,,posterior_contour,design_only
+U2_R100_heart_down,U2,0,R100,heart_down,,factors,U2_R100,,posterior_contour,design_only
+U2_R100_both,U2,0,R100,both,,factors,U2_R100 U2_R100_arm_up U2_R100_heart_down,,posterior_contour,design_only
+U2_R100_join_up,U2,0,R100,join_up,heart,factors,U2_R100,,posterior_contour,design_only
+U2_R100_soft_up,U2,0,R100,soft_up,heart,factors,U2_R100,,posterior_contour,design_only
+U2_R100_lung_up,U2,0,R100,lung_up,heart,factors,U2_R100,,posterior_contour,design_only
+U2_R100_fat_up,U2,0,R100,fat_up,heart,factors,U2_R100,,posterior_contour,design_only
+U2_R200_arm_up,U2,0,R200,arm_up,heart,factors,U2_R200,,posterior_contour,design_only
+U2_R200_arm_down,U2,0,R200,arm_down,heart,factors,U2_R200,,posterior_contour,design_only
+U2_R200_heart_down,U2,0,R200,heart_down,,factors,U2_R200,,posterior_contour,design_only
+U2_R200_both,U2,0,R200,both,,factors,U2_R200 U2_R200_arm_up U2_R200_heart_down,,posterior_contour,design_only
+U2_R200_join_up,U2,0,R200,join_up,heart,factors,U2_R200,,posterior_contour,design_only
+U2_R200_soft_up,U2,0,R200,soft_up,heart,factors,U2_R200,,posterior_contour,design_only
+U2_R200_lung_up,U2,0,R200,lung_up,heart,factors,U2_R200,,posterior_contour,design_only
+U2_R200_fat_up,U2,0,R200,fat_up,heart,factors,U2_R200,,posterior_contour,design_only
+U2_T3_R100_arm_up,U2,0,T3+R100,arm_up,heart,factors,U2_T3_R100,,posterior_contour,design_only
+U2_T3_R100_arm_down,U2,0,T3+R100,arm_down,heart,factors,U2_T3_R100,,posterior_contour,design_only
+U2_T3_R100_heart_down,U2,0,T3+R100,heart_down,,factors,U2_T3_R100,,posterior_contour,design_only
+U2_T3_R100_both,U2,0,T3+R100,both,,factors,U2_T3_R100 U2_T3_R100_arm_up U2_T3_R100_heart_down,,posterior_contour,design_only
+U2_T3_R100_join_up,U2,0,T3+R100,join_up,heart,factors,U2_T3_R100,,posterior_contour,design_only
+U2_T3_R100_soft_up,U2,0,T3+R100,soft_up,heart,factors,U2_T3_R100,,posterior_contour,design_only
+U2_T3_R100_lung_up,U2,0,T3+R100,lung_up,heart,factors,U2_T3_R100,,posterior_contour,design_only
+U2_T3_R100_fat_up,U2,0,T3+R100,fat_up,heart,factors,U2_T3_R100,,posterior_contour,design_only
+U2_T3_R200_arm_up,U2,0,T3+R200,arm_up,heart,factors,U2_T3_R200,,posterior_contour,design_only
+U2_T3_R200_arm_down,U2,0,T3+R200,arm_down,heart,factors,U2_T3_R200,,posterior_contour,design_only
+U2_T3_R200_heart_down,U2,0,T3+R200,heart_down,,factors,U2_T3_R200,,posterior_contour,design_only
+U2_T3_R200_both,U2,0,T3+R200,both,,factors,U2_T3_R200 U2_T3_R200_arm_up U2_T3_R200_heart_down,,posterior_contour,design_only
+U2_T3_R200_join_up,U2,0,T3+R200,join_up,heart,factors,U2_T3_R200,,posterior_contour,design_only
+U2_T3_R200_soft_up,U2,0,T3+R200,soft_up,heart,factors,U2_T3_R200,,posterior_contour,design_only
+U2_T3_R200_lung_up,U2,0,T3+R200,lung_up,heart,factors,U2_T3_R200,,posterior_contour,design_only
+U2_T3_R200_fat_up,U2,0,T3+R200,fat_up,heart,factors,U2_T3_R200,,posterior_contour,design_only
+U2_T4_R100_arm_up,U2,0,T4+R100,arm_up,heart,factors,U2_T4_R100,,posterior_contour,design_only
+U2_T4_R100_arm_down,U2,0,T4+R100,arm_down,heart,factors,U2_T4_R100,,posterior_contour,design_only
+U2_T4_R100_heart_down,U2,0,T4+R100,heart_down,,factors,U2_T4_R100,,posterior_contour,design_only
+U2_T4_R100_both,U2,0,T4+R100,both,,factors,U2_T4_R100 U2_T4_R100_arm_up U2_T4_R100_heart_down,,posterior_contour,design_only
+U2_T4_R100_join_up,U2,0,T4+R100,join_up,heart,factors,U2_T4_R100,,posterior_contour,design_only
+U2_T4_R100_soft_up,U2,0,T4+R100,soft_up,heart,factors,U2_T4_R100,,posterior_contour,design_only
+U2_T4_R100_lung_up,U2,0,T4+R100,lung_up,heart,factors,U2_T4_R100,,posterior_contour,design_only
+U2_T4_R100_fat_up,U2,0,T4+R100,fat_up,heart,factors,U2_T4_R100,,posterior_contour,design_only
+U2_T4_R200_arm_up,U2,0,T4+R200,arm_up,heart,factors,U2_T4_R200,,posterior_contour,design_only
+U2_T4_R200_arm_down,U2,0,T4+R200,arm_down,heart,factors,U2_T4_R200,,posterior_contour,design_only
+U2_T4_R200_heart_down,U2,0,T4+R200,heart_down,,factors,U2_T4_R200,,posterior_contour,design_only
+U2_T4_R200_both,U2,0,T4+R200,both,,factors,U2_T4_R200 U2_T4_R200_arm_up U2_T4_R200_heart_down,,posterior_contour,design_only
+U2_T4_R200_join_up,U2,0,T4+R200,join_up,heart,factors,U2_T4_R200,,posterior_contour,design_only
+U2_T4_R200_soft_up,U2,0,T4+R200,soft_up,heart,factors,U2_T4_R200,,posterior_contour,design_only
+U2_T4_R200_lung_up,U2,0,T4+R200,lung_up,heart,factors,U2_T4_R200,,posterior_contour,design_only
+U2_T4_R200_fat_up,U2,0,T4+R200,fat_up,heart,factors,U2_T4_R200,,posterior_contour,design_only
+U1_A_arm_up,U1,0,A,arm_up,heart,factors,U1_A,,,design_only
+U1_A_arm_down,U1,0,A,arm_down,heart,factors,U1_A,,,design_only
+U1_A_heart_down,U1,0,A,heart_down,,factors,U1_A,,,design_only
+U1_A_both,U1,0,A,both,,factors,U1_A U1_A_arm_up U1_A_heart_down,,,design_only
+U1_A_join_up,U1,0,A,join_up,heart,factors,U1_A,,,design_only
+U1_A_soft_up,U1,0,A,soft_up,heart,factors,U1_A,,,design_only
+U1_A_lung_up,U1,0,A,lung_up,heart,factors,U1_A,,,design_only
+U1_A_fat_up,U1,0,A,fat_up,heart,factors,U1_A,,,design_only
+U1_T3_arm_up,U1,0,T3,arm_up,heart,factors,U1_T3,CT_cut,,design_only
+U1_T3_arm_down,U1,0,T3,arm_down,heart,factors,U1_T3,CT_cut,,design_only
+U1_T3_heart_down,U1,0,T3,heart_down,,factors,U1_T3,CT_cut,,design_only
+U1_T3_both,U1,0,T3,both,,factors,U1_T3 U1_T3_arm_up U1_T3_heart_down,CT_cut,,design_only
+U1_T3_join_up,U1,0,T3,join_up,heart,factors,U1_T3,CT_cut,,design_only
+U1_T3_soft_up,U1,0,T3,soft_up,heart,factors,U1_T3,CT_cut,,design_only
+U1_T3_lung_up,U1,0,T3,lung_up,heart,factors,U1_T3,CT_cut,,design_only
+U1_T3_fat_up,U1,0,T3,fat_up,heart,factors,U1_T3,CT_cut,,design_only
+U1_T4_arm_up,U1,0,T4,arm_up,heart,factors,U1_T4,,,design_only
+U1_T4_arm_down,U1,0,T4,arm_down,heart,factors,U1_T4,,,design_only
+U1_T4_heart_down,U1,0,T4,heart_down,,factors,U1_T4,,,design_only
+U1_T4_both,U1,0,T4,both,,factors,U1_T4 U1_T4_arm_up U1_T4_heart_down,,,design_only
+U1_T4_join_up,U1,0,T4,join_up,heart,factors,U1_T4,,,design_only
+U1_T4_soft_up,U1,0,T4,soft_up,heart,factors,U1_T4,,,design_only
+U1_T4_lung_up,U1,0,T4,lung_up,heart,factors,U1_T4,,,design_only
+U1_T4_fat_up,U1,0,T4,fat_up,heart,factors,U1_T4,,,design_only
+U1_R100_arm_up,U1,0,R100,arm_up,heart,factors,U1_R100,,,design_only
+U1_R100_arm_down,U1,0,R100,arm_down,heart,factors,U1_R100,,,design_only
+U1_R100_heart_down,U1,0,R100,heart_down,,factors,U1_R100,,,design_only
+U1_R100_both,U1,0,R100,both,,factors,U1_R100 U1_R100_arm_up U1_R100_heart_down,,,design_only
+U1_R100_join_up,U1,0,R100,join_up,heart,factors,U1_R100,,,design_only
+U1_R100_soft_up,U1,0,R100,soft_up,heart,factors,U1_R100,,,design_only
+U1_R100_lung_up,U1,0,R100,lung_up,heart,factors,U1_R100,,,design_only
+U1_R100_fat_up,U1,0,R100,fat_up,heart,factors,U1_R100,,,design_only
+U1_R200_arm_up,U1,0,R200,arm_up,heart,factors,U1_R200,,,design_only
+U1_R200_arm_down,U1,0,R200,arm_down,heart,factors,U1_R200,,,design_only
+U1_R200_heart_down,U1,0,R200,heart_down,,factors,U1_R200,,,design_only
+U1_R200_both,U1,0,R200,both,,factors,U1_R200 U1_R200_arm_up U1_R200_heart_down,,,design_only
+U1_R200_join_up,U1,0,R200,join_up,heart,factors,U1_R200,,,design_only
+U1_R200_soft_up,U1,0,R200,soft_up,heart,factors,U1_R200,,,design_only
+U1_R200_lung_up,U1,0,R200,lung_up,heart,factors,U1_R200,,,design_only
+U1_R200_fat_up,U1,0,R200,fat_up,heart,factors,U1_R200,,,design_only
+U1_T3_R100_arm_up,U1,0,T3+R100,arm_up,heart,factors,U1_T3_R100,CT_cut,,design_only
+U1_T3_R100_arm_down,U1,0,T3+R100,arm_down,heart,factors,U1_T3_R100,CT_cut,,design_only
+U1_T3_R100_heart_down,U1,0,T3+R100,heart_down,,factors,U1_T3_R100,CT_cut,,design_only
+U1_T3_R100_both,U1,0,T3+R100,both,,factors,U1_T3_R100 U1_T3_R100_arm_up U1_T3_R100_heart_down,CT_cut,,design_only
+U1_T3_R100_join_up,U1,0,T3+R100,join_up,heart,factors,U1_T3_R100,CT_cut,,design_only
+U1_T3_R100_soft_up,U1,0,T3+R100,soft_up,heart,factors,U1_T3_R100,CT_cut,,design_only
+U1_T3_R100_lung_up,U1,0,T3+R100,lung_up,heart,factors,U1_T3_R100,CT_cut,,design_only
+U1_T3_R100_fat_up,U1,0,T3+R100,fat_up,heart,factors,U1_T3_R100,CT_cut,,design_only
+U1_T3_R200_arm_up,U1,0,T3+R200,arm_up,heart,factors,U1_T3_R200,CT_cut,,design_only
+U1_T3_R200_arm_down,U1,0,T3+R200,arm_down,heart,factors,U1_T3_R200,CT_cut,,design_only
+U1_T3_R200_heart_down,U1,0,T3+R200,heart_down,,factors,U1_T3_R200,CT_cut,,design_only
+U1_T3_R200_both,U1,0,T3+R200,both,,factors,U1_T3_R200 U1_T3_R200_arm_up U1_T3_R200_heart_down,CT_cut,,design_only
+U1_T3_R200_join_up,U1,0,T3+R200,join_up,heart,factors,U1_T3_R200,CT_cut,,design_only
+U1_T3_R200_soft_up,U1,0,T3+R200,soft_up,heart,factors,U1_T3_R200,CT_cut,,design_only
+U1_T3_R200_lung_up,U1,0,T3+R200,lung_up,heart,factors,U1_T3_R200,CT_cut,,design_only
+U1_T3_R200_fat_up,U1,0,T3+R200,fat_up,heart,factors,U1_T3_R200,CT_cut,,design_only
+U1_T4_R100_arm_up,U1,0,T4+R100,arm_up,heart,factors,U1_T4_R100,,,design_only
+U1_T4_R100_arm_down,U1,0,T4+R100,arm_down,heart,factors,U1_T4_R100,,,design_only
+U1_T4_R100_heart_down,U1,0,T4+R100,heart_down,,factors,U1_T4_R100,,,design_only
+U1_T4_R100_both,U1,0,T4+R100,both,,factors,U1_T4_R100 U1_T4_R100_arm_up U1_T4_R100_heart_down,,,design_only
+U1_T4_R100_join_up,U1,0,T4+R100,join_up,heart,factors,U1_T4_R100,,,design_only
+U1_T4_R100_soft_up,U1,0,T4+R100,soft_up,heart,factors,U1_T4_R100,,,design_only
+U1_T4_R100_lung_up,U1,0,T4+R100,lung_up,heart,factors,U1_T4_R100,,,design_only
+U1_T4_R100_fat_up,U1,0,T4+R100,fat_up,heart,factors,U1_T4_R100,,,design_only
+U1_T4_R200_arm_up,U1,0,T4+R200,arm_up,heart,factors,U1_T4_R200,,,design_only
+U1_T4_R200_arm_down,U1,0,T4+R200,arm_down,heart,factors,U1_T4_R200,,,design_only
+U1_T4_R200_heart_down,U1,0,T4+R200,heart_down,,factors,U1_T4_R200,,,design_only
+U1_T4_R200_both,U1,0,T4+R200,both,,factors,U1_T4_R200 U1_T4_R200_arm_up U1_T4_R200_heart_down,,,design_only
+U1_T4_R200_join_up,U1,0,T4+R200,join_up,heart,factors,U1_T4_R200,,,design_only
+U1_T4_R200_soft_up,U1,0,T4+R200,soft_up,heart,factors,U1_T4_R200,,,design_only
+U1_T4_R200_lung_up,U1,0,T4+R200,lung_up,heart,factors,U1_T4_R200,,,design_only
+U1_T4_R200_fat_up,U1,0,T4+R200,fat_up,heart,factors,U1_T4_R200,,,design_only
