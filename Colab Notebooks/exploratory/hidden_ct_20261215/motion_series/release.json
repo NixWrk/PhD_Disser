@@ -1,0 +1,333 @@
+{
+  "study": "IV",
+  "role": "geometry_only",
+  "status": "exploratory_hypothesis_not_validated",
+  "electrical": false,
+  "frequency_hz": 100000,
+  "future_device": "Scorpion",
+  "signal_inputs": [],
+  "code": {
+    "inputs_iv.py": "b4d9c08a21788f79659bac80241a135b51d8fbbc87f0a1c691be5af9bfb852fc",
+    "models.py": "84672c6662a733fab7764219a97ec9af089be3cfa8ed078ab5c4bc6a52ab86a5",
+    "prepare.py": "a2838f12bda10ee0825fa4a4db946093c129da173a1a4979f449415777f6d21e",
+    "sample_iv.py": "07e6f3bccbfd47c79c2d45d477dfbf4ec630e81c9bd3baf7cdfc7249e1843881"
+  },
+  "environment": {
+    "nibabel": "5.3.3",
+    "numpy": "2.4.3",
+    "psutil": "7.2.2",
+    "python": "3.13.6",
+    "scipy": "1.17.1"
+  },
+  "placements": {
+    "U1_A": {
+      "caution": "",
+      "leads": [
+        "A"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_A_R100": {
+      "caution": "posterior_contour",
+      "leads": [
+        "A",
+        "R100"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_A_R200": {
+      "caution": "posterior_contour",
+      "leads": [
+        "A",
+        "R200"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_A_T4": {
+      "caution": "",
+      "leads": [
+        "A",
+        "T4"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_A_T4_R100": {
+      "caution": "posterior_contour",
+      "leads": [
+        "A",
+        "T4",
+        "R100"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_A_T4_R200": {
+      "caution": "posterior_contour",
+      "leads": [
+        "A",
+        "T4",
+        "R200"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_R100": {
+      "caution": "posterior_contour",
+      "leads": [
+        "R100"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_R200": {
+      "caution": "posterior_contour",
+      "leads": [
+        "R200"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_T4": {
+      "caution": "",
+      "leads": [
+        "T4"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_T4_R100": {
+      "caution": "posterior_contour",
+      "leads": [
+        "T4",
+        "R100"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    },
+    "U1_T4_R200": {
+      "caution": "posterior_contour",
+      "leads": [
+        "T4",
+        "R200"
+      ],
+      "shift_mm": 0,
+      "simultaneous_record_assumed": false
+    }
+  },
+  "tasks": [
+    {
+      "after": [],
+      "id": "rr1",
+      "kind": "geometry",
+      "rr": 1
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_14_23",
+      "kind": "pair",
+      "rr": 1,
+      "start": 14,
+      "stop": 23
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_23_33",
+      "kind": "pair",
+      "rr": 1,
+      "start": 23,
+      "stop": 33
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_33_43",
+      "kind": "pair",
+      "rr": 1,
+      "start": 33,
+      "stop": 43
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_43_53",
+      "kind": "pair",
+      "rr": 1,
+      "start": 43,
+      "stop": 53
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_53_62",
+      "kind": "pair",
+      "rr": 1,
+      "start": 53,
+      "stop": 62
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_62_72",
+      "kind": "pair",
+      "rr": 1,
+      "start": 62,
+      "stop": 72
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_72_82",
+      "kind": "pair",
+      "rr": 1,
+      "start": 72,
+      "stop": 82
+    },
+    {
+      "after": [
+        "rr1"
+      ],
+      "id": "rr1_82_92",
+      "kind": "pair",
+      "rr": 1,
+      "start": 82,
+      "stop": 92
+    },
+    {
+      "after": [
+        "rr1_14_23",
+        "rr1_23_33",
+        "rr1_33_43",
+        "rr1_43_53",
+        "rr1_53_62",
+        "rr1_62_72",
+        "rr1_72_82",
+        "rr1_82_92"
+      ],
+      "hold": "No electrical launch. Mesh, coefficients and review pending.",
+      "id": "rr1_electric",
+      "kind": "excluded",
+      "rr": 1
+    },
+    {
+      "after": [],
+      "id": "rr2",
+      "kind": "geometry",
+      "rr": 2
+    },
+    {
+      "after": [
+        "rr2"
+      ],
+      "id": "rr2_1_11",
+      "kind": "pair",
+      "rr": 2,
+      "start": 1,
+      "stop": 11
+    },
+    {
+      "after": [
+        "rr2"
+      ],
+      "id": "rr2_11_21",
+      "kind": "pair",
+      "rr": 2,
+      "start": 11,
+      "stop": 21
+    },
+    {
+      "after": [
+        "rr2_1_11",
+        "rr2_11_21"
+      ],
+      "hold": "No electrical launch. Mesh, coefficients and review pending.",
+      "id": "rr2_electric",
+      "kind": "excluded",
+      "rr": 2
+    }
+  ],
+  "policies": [
+    "soft",
+    "nearest"
+  ],
+  "composition_controls": [
+    "constant_effective",
+    "f_only_fixed_shape",
+    "f_with_real_shape",
+    "spatial_chambers_with_residual"
+  ],
+  "blocked": [
+    "no_dynamic_surrounding_labels",
+    "unknown_tissue_advection",
+    "no_valve_boundaries",
+    "no_independent_motion_truth",
+    "unknown_residual",
+    "no_validated_mixture_law",
+    "no_synchronous_signals",
+    "series_II_mesh_check_required",
+    "electrical_authorization_required"
+  ],
+  "version": "2b353d43a828958d23bf27dcc76227ef7c1a8cc12c81cbc555c447b14dd2369d",
+  "input_count": 147,
+  "other_dependencies": 19,
+  "sources_sha256": "4ba8e0f01c491223b2cde01ce0a29b793ced2f8e39c5b32029d446444bcb5813",
+  "dependency_set_sha256": "69ac16da358bccc8e19f1c979d69e4c50bb3e638a9d1f965b5d906edf780aa30",
+  "results_sha256": "fe07c0c46fffa97bd871f595cbda57bb2352d9734e3b1ac7fac0bab380ba563f",
+  "tables": {
+    "boundary.csv": "d2a623a3be073dde55b584c3c3bc1ef0d0d1cc623a1af3d444f5a2c44ff2642d",
+    "fractions.csv": "c84344de94a92eefe55ce8f0a9b0e5a067fd26fe030127cd4df19cc9e66b3238"
+  },
+  "factors": {
+    "V": [
+      0,
+      1
+    ],
+    "D": [
+      0,
+      1
+    ],
+    "T": [
+      "fixed",
+      "x",
+      "y",
+      "z",
+      "xyz"
+    ],
+    "R": [
+      0,
+      1
+    ],
+    "sphere": {
+      "D": [
+        0
+      ],
+      "R": [
+        0
+      ]
+    }
+  },
+  "anchors_pct": [
+    14,
+    1
+  ],
+  "rows_per_phase": 90,
+  "phase_counts": [
+    9,
+    3
+  ],
+  "accepted": 12,
+  "excluded": 2,
+  "solver_allowed": false
+}
