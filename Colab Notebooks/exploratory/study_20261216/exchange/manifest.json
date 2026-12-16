@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-16",
+  "inputs": {
+    "arms": "8aca8f66cf39571c9e826178d66738e2d5b986306f260857355417473051d791",
+    "boundary": "d2a623a3be073dde55b584c3c3bc1ef0d0d1cc623a1af3d444f5a2c44ff2642d",
+    "changes": "d9254c0817b7efa8407865780c84abde10e5862335ad60eea1a25d4ae7018df7",
+    "channels": "4de7c4f2e3023e821a0b1a837408bb256703b4b9e5614415fc89d8803a385fdf",
+    "chest": "57531b040eb24c8bef751d445fbdd7b09c23fd23cd67420513d6dd8a51a77de2",
+    "fractions": "c84344de94a92eefe55ce8f0a9b0e5a067fd26fe030127cd4df19cc9e66b3238",
+    "labels": "630671cc690497b3db85443f1d1b25a4c0ee79b949366716c58071cf2e256d75",
+    "limits": "d51e8ef91c9235c4e9025d071a9c426747c4104380e0139f4a47e1cba35fae25",
+    "lock": "fd6679e09c72c6af8a99fbce92a0dce5d51db565a42de22c80f9bb8eeda2867e",
+    "phases": "4a30e75b93bb3c6764ba80e9e6e573ee8311788dd051c8f237a0ec0c600b958b",
+    "provenance": "e241139757b02e4a898f12ee4f1c5ce704d48aa6919ace72af9fcdb5ca0fd520",
+    "pulse": "58bcf19c79f646c12445adc720b7f6239acc909f558e3c86469f6e84639225e4",
+    "receipt": "1cf08d1df1797f90bb3de47ea785eb4f0b0a2bec0c8de214667ec9d0a0f57558",
+    "windows": "e63ecfa360fb861c23405f060ab8a7ce1ea50cfb13eb3bb9c16d7a1a1a4f7c3a"
+  },
+  "outputs": {
+    "curves.csv": "a98be5aba99415a0059be9da33387834f47840551d0d0abcc4988c3f9b81aef5",
+    "direct.csv": "5f1133a6699b577f299171cc8e5a5c16dedaaad0074177e98505ba8d8fa53952",
+    "factors.csv": "3cdc4f428232ceffd5591fc99066303b114909fb846c466501dd9e5328182bb1",
+    "flows.csv": "932e6613d8ad654de643c3f5721caacbbe105994926b8fe0e8f44ce5f81c282d",
+    "lung.csv": "4285722876c778a4c3c5c794ddd23afb724681dd732165b65dce4f23be2da54e",
+    "paths.csv": "ea6e39239628dba2e740701f6ad6fe44dd6eb96f90f92e4b43635cb56302067b",
+    "witnesses.csv": "b5b91d8d044b6ce03627f21873454c53087cbd5bcc39c96aae5099c3e7c895b3"
+  },
+  "programs": {
+    "check.py": "cd02da5d70ba238bad05872d0a193663954c00edb19d8a366c8424713fc4e82e",
+    "ct.py": "ca3beff70b9d2fcff89f6e8a70f51e5120c77f452aed14ce97bb59e412608692",
+    "curves.py": "e59dc686eb32c010ba83a17194edbb56f3949c91c5fd2d0ea6c7aace3feaf034",
+    "exchange.py": "6d842c0923fd317f96ebd99e8c915e7f328a643948976f0d05b424f2ef6f03d5",
+    "inputs.py": "65a6197dfe7ea6af126df886a1dd4231efbbdd96eec2d2bd7b832ee1d6ae6a28"
+  },
+  "rows": {
+    "curves": 24,
+    "direct": 4,
+    "factors": 14,
+    "flows": 20,
+    "lung": 20,
+    "paths": 4,
+    "witnesses": 8
+  },
+  "stage": "СКТ2.3б",
+  "status": "exploratory_hypothesis_not_validated"
+}
