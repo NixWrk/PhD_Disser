@@ -1,0 +1,13 @@
+﻿trial,bei1,bei2,arms,assigned,fs,ecg,full,used,status,flags
+U2_001,ttrkg,lateral_horizontal,1x1,True,,,,,missing_clock_and_window,
+U2_002,ttrkg,lateral_horizontal,1x1,True,,,,,missing_clock,
+U2_003,ttrkg,lateral_horizontal,2x2,True,1000,1,15,15,descriptive,less_than_half_candidate_cycles_common
+U2_004,ttrkg,lateral_horizontal,1x4,True,1000,1,10,10,descriptive,less_than_half_candidate_cycles_common
+U2_005,ttrkg,lateral_vertical,1x4,True,400,1,10,9,descriptive,less_than_half_candidate_cycles_common
+U2_006,lateral_horizontal,lateral_vertical,,True,400,1,11,7,descriptive,less_than_half_candidate_cycles_common|bei1_filter_sensitivity_over_20_percent
+U2_007,lateral_horizontal,ttrkg,1x1,True,1000,2,12,12,descriptive,less_than_half_candidate_cycles_common|bei1_filter_sensitivity_over_20_percent
+U2_008,lateral_horizontal,ttrkg,1x1,False,1000,2,9,9,descriptive,less_than_half_candidate_cycles_common|bei1_filter_sensitivity_over_20_percent
+U2_009,lateral_horizontal,ttrkg,1x1,False,1000,2,9,9,descriptive,less_than_half_candidate_cycles_common|bei1_filter_sensitivity_over_20_percent
+U2_010,lateral_horizontal,ttrkg,1x1,False,1000,2,16,1,insufficient,insufficient_common_cycles|less_than_half_candidate_cycles_common|bei1_low_pulse_consistency|bei1_alternating_component_exceeds_pulse_ptp
+U2_011,lateral_horizontal,lateral_vertical,,False,1000,,,,missing_ecg,
+U2_018,ttrkg,aepc,1x1,True,1000,1,11,11,descriptive,less_than_half_candidate_cycles_common|bei1_filter_sensitivity_over_20_percent
