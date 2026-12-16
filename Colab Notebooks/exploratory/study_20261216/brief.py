@@ -352,6 +352,37 @@ tx(1394,757,"Второй R–R, %",20,muted,"m","c")
 finish("Выделены переходы с противоположными знаками. При втором правиле замещения тканей выделяются те же шесть.",
        "Числа над столбцами округлены до 1 мОм. Верхняя граница маски обрезана. Переходы зависимы. Это проверка двух способов расчёта на одной КТ.")
 
+extra="--compare-sizes" in sys.argv
+if extra:
+    start("Два размера на спине   /   У1","При 100 мм отклик на форму меньше похож на отклик жира",
+          "Серия IV. ТЕПС‑4 с задней сборкой 100 или 200 мм. Показаны те же десять переходов с замещением ближайшей тканью.")
+    values=rows(IV/"posterior.csv")
+    samples=[r for r in values if r["policy"]=="nearest"]
+    assert len(samples)==10 and all(v["larger_angle"]=="100" for v in values)
+    assert sum(v["larger_abs_back"]=="200" for v in values)==19
+    label(50,213,"ФАЗЫ, %")
+    label(275,213,"МОДУЛЬ ИЗМЕНЕНИЯ Z НА СПИНЕ, мОм")
+    label(946,213,"УГОЛ МЕЖДУ ОТКЛИКАМИ ФОРМЫ И ЖИРА, °")
+    for x,dx,ticks in ((273,97,[0,1,2,3,4,5]),(945,15,[0,10,20,30,40])):
+        for k in ticks:
+            line(x+dx*k,277,x+dx*k,686)
+            tx(x+dx*k,255,str(k),18,muted,"m","c")
+    for i,r in enumerate(samples):
+        y=294+38*i+(19 if i>=8 else 0)
+        tx(50,y,"R–R "+r["rr"],18,muted)
+        tx(201,y,r["start"]+"→"+r["stop"],19,ink,"m","r")
+        if i==8:line(50,y-29,1550,y-29)
+        for k,x,dx in (("back_mohm",273,97),("angle_deg",945,15)):
+            x1,x2=[x+dx*abs(float(r[k+n])) for n in ("100","200")]
+            line(x1,y,x2,y,muted,2)
+            line(x1,y,x1,y-5,teal,2);dot(x1,y-5,6.1,teal)
+            line(x2,y,x2,y+5,blue,2);rect(x2-5.7,y-.7,11.4,11.4,blue)
+    dot(67,730,6.2,teal);tx(85,730,"100 мм",21,teal,"b")
+    rect(223,724,12,12,blue);tx(247,730,"200 мм",21,blue,"b")
+    tx(447,730,"Чем больше угол, тем слабее сходство с откликом на изменение ρ жира.",22,muted,"m")
+    finish("При 200 мм модуль больше в 10 переходах из 10 на графике и в 9 из 10 при замещении мягкими тканями. Угол больше при 100 мм.",
+           "Для расчёта угла использован отклик жира на статической КТ. Разница между правилами видна на 43→53 % первого R–R. Шум прибора не учтён.")
+
 start("Кровообмен   /   У1","Одинаковые маски допускают разные изменения доли крови",
       "Второй R–R, переход 1 → 11 %. Вторая версия разметки. Исходная доля крови в этих трёх расчётных примерах задана равной 71,03 %.")
 label(50,219,"ПРЕДПОЛОЖЕНИЕ О СОСТАВЕ СЕРДЦА")
@@ -420,15 +451,15 @@ finish("Показано, что движение и изменение конт
        "16.12.2026    /    СКТ2, Z03, ЭС2.5    /    Промежуточные результаты на время работы серии IV. Для внутреннего обсуждения.")
 
 P.set_metadata({"title":"Отведения со спины и вклад формы сердца","subject":"Внутреннее обсуждение. У1–У3. 16.12.2026."})
-pdf=OUT/"scorpion_meeting.pdf"
+pdf=OUT/("scorpion_meeting_iv.pdf" if extra else "scorpion_meeting.pdf")
 P.save(pdf,garbage=4,deflate=True,no_new_id=True)
 P.close()
 with fitz.open(pdf) as f:
-    assert len(f)==16
+    assert len(f)==16+int(extra)
     for i,page in enumerate(f):
         assert "СКОРПИОН" in page.get_text() and page.rect.width==1600
         assert all(0<=a[0]<a[2]<=1600 and 0<=a[1]<a[3]<=900 for a in page.get_text("blocks"))
 used.extend([ROOT/"back/private/back_19_11.pdf",Path(__file__),pdf])
 proof={p.relative_to(EXP).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in used}
-(OUT/"meeting_inputs.json").write_text(json.dumps(proof,indent=2),encoding="utf-8")
+(OUT/("meeting_iv_inputs.json" if extra else "meeting_inputs.json")).write_text(json.dumps(proof,indent=2),encoding="utf-8")
 print("Checked",pdf.name,pdf.stat().st_size,proof[pdf.relative_to(EXP).as_posix()])
