@@ -1,0 +1,9 @@
+scope,metric,n,absent,failed,hidden,inputs,eligible,drift10,drift50
+contrasts,Z_ohm,6300,0,0,0,0,6300,13,0
+contrasts,Z_down_ohm,6300,0,0,0,0,6300,13,0
+contrasts,heart_step_mohm,6300,0,81,32,0,6219,180,33
+contrasts,J,69300,5580,16,4,0,63704,250,66
+pairs,Z_ohm,13440,0,120,40,0,13320,669,50
+pairs,Z_down_ohm,13440,0,120,26,0,13320,682,38
+pairs,heart_step_mohm,13440,0,3596,717,144,9700,2227,682
+pairs,J,147840,11904,2058,495,21,133857,8837,1200
