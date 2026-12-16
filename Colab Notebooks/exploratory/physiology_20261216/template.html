@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пульсовой сигнал и его источники</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142e44;background:#f4f6f7;font:16px/1.48 'Segoe UI',sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1210px,96%);margin:18px auto 36px}header{display:flex;align-items:center;gap:12px;justify-content:space-between}
+h1{font-size:clamp(23px,3vw,34px);line-height:1.16;margin:10px 0 16px;letter-spacing:-.7px}small,.sub{color:#4b6170}
+h2{font-size:23px;margin:0 0 5px}h3{margin:0 0 10px;font-size:17px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}button,select{color:#173b53;font:inherit;border:1px solid #c6d6db;border-radius:8px;background:#fff;padding:7px 14px;cursor:pointer}
+button[aria-pressed=true]{background:#153952;color:#fff;border-color:#153952}
+button:hover,select:hover{border-color:#008b86}button:focus-visible,select:focus-visible{outline:3px solid #c45a1e}select{max-width:100%}
+article{background:white;border:1px solid #d5dfe5;border-radius:14px;padding:20px 24px}section{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(238px,1fr);gap:24px}
+aside{padding:10px 0 10px 22px;border-left:1px solid #dae1e4}p{margin:6px 0 12px}.num{font-size:25px;font-weight:650;line-height:1.14;margin-bottom:12px;color:#0b6767}
+.banner{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}.note{border-left:3px solid #be6333;padding:6px 10px;background:#fff8f1;margin:14px 0 0}
+.key{color:#0a6665;font-weight:650}footer{font-size:13px;color:#546774;margin-top:8px}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{font:14px 'Segoe UI',sans-serif;fill:#41596b}svg .lab{font-size:16px;font-weight:600;fill:#14334a}
+table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:right;border-bottom:1px solid #e1eaec;padding:7px 5px}td:first-child,th:first-child{text-align:left}
+tr:last-child td{border-bottom:0}a{color:#146a85}.legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:8px}.legend span{font-weight:600}.panel{padding:8px 0}#chart{align-self:center}
+@media(max-width:850px){section{grid-template-columns:minmax(0,1fr);gap:8px}article{padding:14px}aside{border-left:0;border-top:1px solid #dae1e4;padding:12px 0}header{flex-wrap:wrap}}
+@media print{body{background:white}main{width:100%;margin:0}nav,button,header small{display:none}article{padding:8px}section{grid-template-columns:2fr 1fr}svg{max-height:64vh}h1{font-size:22px}p,table{font-size:13px}}
+</style></head>
+<body><main><header><h1>Пульсовой сигнал и его источники</h1><small>Исследование на 16 декабря 2026 г.</small></header>
+<nav aria-label="Разделы"></nav><article id="body" aria-live="polite"></article>
+<footer>Рабочие материалы · Расчёты и наблюдения показаны раздельно · УО и ФВ по этим данным не определяли</footer></main>
+<script>
+"use strict";
+const D=__DATA__, tabs=['Сигналы «Скорпиона»','Кровенаполнение лёгких','Жировая ткань и ρ','Модель рук'];
+const teal='#006963',blue='#345eaf',orange='#b7531a',slate='#566675';
+const fmt=(x,n=1)=>(Math.abs(x)<0.5*10**(-n)?0:Number(x)).toLocaleString('ru-RU',{maximumFractionDigits:n,minimumFractionDigits:n}).replace('-','−');
+const txt=(x,y,s,a='start',cls='')=>'<text x="'+x+'" y="'+y+'" class="'+cls+'" text-anchor="'+a+'">'+s+'</text>';
+const line=(x,y,w,z,c='#dce6eb',dash='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+w+'" y2="'+z+'" stroke="'+c+'" stroke-dasharray="'+dash+'"/>';
+const svg=(h,s,label)=>'<svg role="img" aria-label="'+label+'" viewBox="0 0 796 '+h+'">'+s+'</svg>';
+const option=(items,index)=>'<select aria-label="Выбрать условие" id="choice">'+items.map((s,i)=>'<option value="'+i+'" '+(index===i?'selected':'')+'>'+s+'</option>').join('')+'</select>';
+const legend=(items)=>'<div class="legend">'+items.map(([s,c])=>'<span style="color:'+c+'">━ '+s+'</span>').join('')+'</div>';
+const number=(s,v)=>'<div class="sub">'+s+'</div><div class="num">'+v+'</div>';
+const makeTable=(head,rows)=>'<table><thead><tr>'+head.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(s=>'<td>'+s+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+function page(title,control,intro,chart,stat,caption){
+document.querySelector('#body').innerHTML='<div class="banner"><h2>'+title+'</h2>'+control+'</div><p class="sub">'+intro+'</p><section><div id="chart">'+chart+'</div><aside>'+stat+'</aside></section><p class="note">'+caption+'</p>';
+}
+function traces(x,tracks,ticks,xlabel){
+let parts='',row=450/tracks.length,scale=t=>72+697*(t-x[0])/(x[x.length-1]-x[0]);
+tracks.forEach((g,i)=>{
+let top=i*row+35,bot=(i+1)*row-10;
+let all=g.data.flatMap(d=>d.b.flat()),max=Math.max(...all,0),min=Math.min(...all,0),pad=(max-min)*.06||.1;
+let sy=t=>bot-(t-min+pad)/(max-min+2*pad)*(bot-top);
+parts+=txt(72,top-12,g.name,'start','lab');
+for(const t of ticks)parts+=line(scale(t),top,scale(t),bot,t===0?orange:'#dfe8ec',t===0?'5 4':'');
+for(const y of [max, (min+max)/2,min])parts+=line(72,sy(y),769,sy(y))+txt(62,sy(y)+4,fmt(y,max-min<1?2:max-min<50?1:0),'end');
+parts+=line(72,sy(0),769,sy(0),'#899fab');
+const points=y=>y.map((v,j)=>scale(x[j]).toFixed(2)+','+sy(v).toFixed(2));
+g.data.forEach(d=>{
+if(d.b.length===3)parts+='<polygon fill="'+d.c+'" fill-opacity=".17" points="'+[...points(d.b[0]),...points(d.b[2]).reverse()].join(' ')+'"/>';
+parts+='<polyline fill="none" stroke="'+d.c+'" stroke-width="2.55" stroke-linejoin="round" points="'+points(d.b[d.b.length===3?1:0]).join(' ')+'"/>';
+});
+});
+for(let t of ticks)parts+=txt(scale(t),464,fmt(t,0),'middle');
+return svg(500,parts+txt(421,491,xlabel,'middle','lab'),xlabel);
+}
+function signals(i){
+let d=D.signals[i], [e,a,b]=d.series;
+let series=[e,a,b].map((s,k)=>({name:s.label+', '+s.unit,data:[{b:s.bands,c:[slate,teal,blue][k]}]}));
+let info=number('Время минимума на '+(d.day==='19.11'?'спине':'груди')+' относительно рук',(d.dt>0?'+':'')+fmt(d.dt,1)+' мс')+
+makeTable(['Медианы','Размах, мОм','До минимума, мс'],[a,b].map(s=>[s.label,fmt(s.amp,2),fmt(s.t)]))+
+'<p>Положительная разность означает более поздний минимум. В таблице приведены медианы по циклам.</p><h3>Повторяемость</h3>'+
+'<p>Для каждого приращения сравнили оба канала с медианой остальных циклов. Указано число совпадений в пределах допуска.</p>'+
+makeTable(['Допуск','В пределах'],[1,5,10,20,40].map((v,j)=>['±'+v+' мОм',d.test[j]+' из '+d.total]));
+page('Два одновременных отведения',option(D.signals.map(s=>s.name),i),d.day+'.2026 · 100 кГц · Принято циклов — '+d.n+'. Линия показывает медиану, полоса охватывает 25–75-й процентили.',
+traces(d.x,series,[-100,0,100,200,300,400,500,600],'Время от автоматической метки R*, мс'),info,
+'Шкалы по вертикали различаются. Минимум суммарного сигнала не определяет время максимального кровенаполнения ткани. Окно задержки на вдохе выбрано по записи, команда дыхания не размечена. Разные пробы не синхронизированы.');
+}
+function lung(){
+let d=D.lung,flow=d.A_ml_s,ven=d.C_ml_s,vol=d.G_ml,x=d.G_time_ms;
+const peak=y=>x[y.indexOf(Math.max(...y))];
+let graph=traces(x,[{name:'Поток крови, мл/с',data:[{b:[flow],c:teal},{b:[ven],c:blue}]},{name:'Изменение объёма крови, мл',data:[{b:[vol],c:orange}]}],[0,200,400,600,800,1000,1200],'Время от начала опубликованной кривой, мс');
+page('Когда в лёгких накапливается кровь','<a href="https://doi.org/10.1186/s12968-019-0577-9" target="_blank" rel="noreferrer">Wieslander и соавт. · Рис. 1</a>',
+'Один опубликованный пример при свободном дыхании. График перестроен по 35 точкам из работы Wieslander и соавт. (2019), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Изменены оформление и подписи.',
+graph+legend([['Приток',teal],['Отток',blue],['Запас крови относительно начала',orange]]),
+number('Максимальный приток','≈ '+fmt(peak(flow),0)+' мс')+number('Максимальный объём','≈ '+fmt(peak(vol),0)+' мс')+
+'<p>Кровь накапливается, пока приток превышает отток. После пика притока объём ещё может расти.</p><h3>Где находится метка R?</h3><p>На этом рисунке её положение не подтверждено. В <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2773236/" target="_blank" rel="noreferrer">другой работе</a> у 10 участников среднее время максимума составило 310 ± 12 мс после R. Указана стандартная ошибка среднего.</p>',
+'Время максимума объёма и время начала притока определяются разными событиями. Для глубокого вдоха требуется отдельная проверка.');
+}
+function bars(values,precision,unit){
+let n=values.length,h=410/n,extra='',a=Math.min(0,...values.map(r=>r[1])),b=Math.max(0,...values.map(r=>r[1])),m=Math.max(-a,b)||1;
+const x=v=>300+(v-a)/(b-a||1)*330;
+values.forEach(([label,v,color],i)=>{
+let y=42+i*h;
+extra+=txt(4,y+12,label)+line(300,y+29,631,y+29);
+extra+='<rect x="'+Math.min(x(v),x(0))+'" y="'+(y-3)+'" width="'+Math.abs(x(v)-x(0))+'" height="22" fill="'+color+'" rx="3"/>'+txt(780,y+13,fmt(v,precision),'end','lab');
+});
+return svg(452,txt(780,19,unit,'end','lab')+line(x(0),26,x(0),438,'#7f909f')+extra,unit);
+}
+function fat(i){
+let choices=['Формула Фрике','Последовательные слои','Параллельные слои'];
+let rows=D.mixes.filter(r=>r.law===['fricke','series','parallel'][i]);
+let graph=bars(rows.map(v=>[{S:'Мягкие ткани',L:'Лёгкие',F:'Жировая ткань'}[v.region],v.delta_percent,{S:teal,L:slate,F:orange}[v.region]]),4,'Изменение ρ, %');
+page('Одинаковое замещение кровью',option(choices,i),'Математическая проба при 100 кГц. Заменён 1 мл исходной среды на литр. Мягкие ткани взяты без отдельно выделенной жировой ткани.',
+graph,number('Модуль изменения ρ жира относительно мягких тканей',fmt(rows[2].delta_percent/rows[0].delta_percent,2)+' раза')+
+'<p>При одинаковой доле замещения результат зависит от исходного ρ и расположения проводящих областей. Смените закон смешения, чтобы проверить эту зависимость.</p><p>Значение для лёгких оказалось ниже принятого предела глубокого вдоха. В основной расчёт оно не входит.</p>',
+'Заданное количество крови служит для сравнения формул. Для прогноза в мОм нужны измерения пульсового кровенаполнения каждой ткани и электрическая чувствительность конкретного отведения.');
+}
+function arms(i){
+let d=D.hands[i],names=['Уменьшение радиуса','Костный стержень','Жир в смеси, 10 %','Жировой слой, 10 %','Стержень и слой','Радиус, стержень и слой'];
+let graph=bars(names.map((s,k)=>[s,d.values[k][0],k===5?orange:teal]),4,'Сдвиг базы, мОм');
+page('Как влияют продолжения рук',option(D.hands.map(s=>s.name),i),'Электродов ТТРКГ на руках нет. ТЕПС с задней сборкой 100 мм справа. Показан расчёт только канала ТЕПС.',
+graph,number('Радиус, стержень и слой',fmt(d.values[5][0],4)+' мОм')+
+'<p>Каждую замену сравнивали с однородным продолжением исходной формы при тех же контактах. Максимальное уменьшение радиуса составляло 6 %.</p>'+
+number('Изменение отклика на пробу сердца',fmt(d.values[5][1],6)+' мОм')+'<p>Для сравнения в обеих моделях изменяли ln ρ сердца на −0,001 при неизменной форме сердца.</p>',
+(i===2?'Токовые площадки ближе к плечевым костям. ':'Все четыре площадки ближе к грудной клетке. ')+'Сдвиг базы нельзя считать добавкой к пульсу. Масштаб графика зависит от выбранного отведения.');
+}
+function show(index,i=0){
+document.querySelector('nav').innerHTML=tabs.map((s,k)=>'<button aria-pressed="'+(k===index)+'">'+s+'</button>').join('');
+document.querySelectorAll('nav button').forEach((el,k)=>el.onclick=()=>show(k));
+[signals,lung,fat,arms][index](i);
+const pick=document.getElementById('choice');
+if(pick)pick.onchange=()=>{show(index,+pick.value);document.getElementById('choice').focus()};
+}
+show(0);
+</script></body></html>
