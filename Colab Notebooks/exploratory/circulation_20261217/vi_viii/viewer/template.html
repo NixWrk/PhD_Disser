@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Кровь в камерах сердца и тканях · Модель VIII</title>
+<style>
+:root{color-scheme:light;--ink:#172e42;--muted:#4b6170;--paper:#f0f4f4;--teal:#026f67;--line:#d5e0e2}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:24px clamp(10px,2.4vw,36px) 32px;max-width:1320px;background:var(--paper);color:var(--ink);font:15px/1.42 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{margin:0 4px 17px}
+.eyebrow{font-size:12px;letter-spacing:.13em;color:var(--teal);font-weight:750;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font-size:clamp(24px,3vw,36px);line-height:1.16;letter-spacing:-.03em;margin:4px 0 7px}
+h2{font-size:18px;line-height:1.25;letter-spacing:-.015em}
+p{color:var(--muted)}
+button,select{cursor:pointer;border:1px solid #bacbd0;border-radius:7px;background:white;color:var(--ink);font:600 14px/1.35 "Segoe UI",Arial,sans-serif;padding:7px 10px;max-width:100%}
+button:hover,select:hover{background:#e8f5f2}
+:focus-visible{outline:3px solid #d98719;outline-offset:3px}
+#clock{background:#122f43;border-radius:13px;color:white;position:sticky;top:5px;z-index:5;box-shadow:0 4px 15px #1a364219;padding:12px 18px;display:grid;grid-template-columns:104px auto minmax(140px,1fr) auto;align-items:center;gap:14px}
+#clock button{color:white;background:#204359;border-color:#587181;font-weight:600;white-space:nowrap}
+#clock button:hover{background:#365c71}
+#clock #play{background:#91e2c9;border-color:#91e2c9;color:#102f3e;min-width:80px}
+#clock #play:hover{background:#bcf4e3}
+#clock output{display:block;font-size:21px;line-height:1.1;font-weight:650;white-space:nowrap}
+#clock small{font-size:12px;color:#c5d8e1}
+#track{display:flex;flex-direction:column;justify-content:center}
+#time{margin:0;width:100%;height:24px;cursor:ew-resize;accent-color:#91e2c9;touch-action:pan-y}
+.ticks,.row,.jump{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.ticks{color:#d5e2e8;font-size:12px;line-height:1.2;padding:0 4px}
+.row{flex-wrap:wrap}
+.hint{font-size:13px;margin:9px 3px 14px}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+article,details{min-width:0;background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px}
+article{display:flex;flex-direction:column;gap:9px}
+.unit{color:var(--teal);font-size:14px;font-weight:650;white-space:nowrap}
+.title{min-height:32px}
+.title h2{display:flex;gap:9px;align-items:baseline}
+.num{font-size:13px;color:#637c89;font-weight:500;letter-spacing:.02em}
+article p,details{font-size:14px}
+.legend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;row-gap:5px}
+.key{display:flex;align-items:center;gap:6px;min-width:0;font-size:14px}
+.key b{margin-left:auto;color:var(--color);white-space:nowrap}
+.swatch{width:15px;flex-shrink:0;border-top:3px solid var(--color)}
+.plot{position:relative;cursor:crosshair;height:183px;touch-action:pan-y;user-select:none;isolation:isolate}
+canvas{display:block;width:100%;height:100%}
+.pin{position:absolute;height:calc(100% - 39px);width:1px;background:#223649b3;top:12px;pointer-events:none}
+.dot{position:absolute;height:10px;width:10px;border:1.7px solid white;box-shadow:0 0 0 1px var(--color);border-radius:50%;transform:translate(-50%,-50%);background:var(--color);pointer-events:none}
+.strip{display:flex;align-items:center;justify-content:space-evenly;gap:5px;background:#f1f6f7;padding:8px 4px;border-radius:8px}
+.strip span{text-align:center;display:block;font-size:13px;font-weight:600;line-height:1.2;color:var(--color)}
+.strip b{display:block;font-size:clamp(17px,1.8vw,22px);margin-top:4px}
+.strip i{font-style:normal;color:var(--muted)}
+#chamber .legend{min-height:66px}
+#chamber .name{display:block;font-size:13px}
+#chamber .key{line-height:1.2}
+#through .legend,#lungs .legend{min-height:23px}
+#lungs .legend{grid-template-columns:1fr}
+#lungs .key{max-width:235px}
+#wall .legend{grid-template-columns:1fr}
+#wall .key{max-width:300px}
+#balance{border-top:3px solid #118578;padding-top:14px}
+#balance .plot{margin-top:0}
+#props .legend{grid-template-columns:1fr}
+#props .key{max-width:330px;cursor:pointer}
+#props .key.off{color:#687582}
+.off .swatch{opacity:.35}
+input[type=checkbox]{accent-color:var(--color);width:16px;height:16px;margin:2px 3px 2px 0;cursor:pointer}
+#props .row select{font-size:14px}
+.sub{font-size:13px;line-height:1.4;color:var(--muted)}
+#peak{align-self:flex-start;color:var(--teal)}
+details{margin-top:14px;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:650}
+details p{margin:10px 0 0;max-width:92ch}
+#hash{white-space:pre-wrap;font-size:12px}
+@media(min-width:1001px){#through .plot,#lungs .plot{margin-top:auto} #through p,#lungs p{min-height:60px}}
+@media(max-width:1000px){#clock{grid-template-columns:auto auto 1fr;gap:8px 14px}.jump{grid-column:1/-1;justify-content:flex-start}.jump button{flex:1;padding:5px;font-size:13px}article{padding:14px}.legend{column-gap:12px}#chamber .legend{grid-template-columns:1fr}#chamber .name{display:inline}#chamber .name:before{content:" · "}.title{min-height:0}}
+@media(max-width:820px){main{grid-template-columns:1fr}.hint{font-size:13px}body{max-width:720px;padding-top:16px}.plot{height:175px}#clock{padding:10px}#clock #play{min-width:66px}.key{font-size:14px}#through .legend{column-gap:14px}#chamber .key{line-height:1.45}#clock output{font-size:18px}#clock .ticks span:nth-child(even){display:none}}
+@media(max-width:480px){#clock{gap:7px}#clock .jump button{font-size:12px;padding:6px 2px}.jump{gap:4px}#clock output{font-size:16px}#clock small{font-size:11px}#time{height:21px}#clock .ticks span:nth-child(3){display:none}.ticks{font-size:11px}.strip span{font-size:12px}h2{font-size:17px}article{padding:12px}#through .legend{grid-template-columns:1fr}.key{font-size:13px}.strip b{font-size:16px}.swatch{width:11px}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">Модель VIII &nbsp; / &nbsp; Синтетический цикл</div>
+<h1>Кровь в камерах сердца и тканях</h1>
+<p>Один заданный цикл от R до следующей R. Данных человека и приборных измерений здесь нет. Электрический сигнал и ударный объём (УО) не определялись.</p>
+</header>
+<noscript>Для показа графиков включите JavaScript в браузере.</noscript>
+<section id="clock" aria-label="Общее время всех графиков">
+<div><output for="time" id="now"></output><small id="phase"></small></div>
+<button id="play" type="button" title="Один цикл за 12 секунд">Пуск</button>
+<div id="track"><input type="range" min="0" step="1" id="time" aria-label="Время после R">
+<div class="ticks" aria-hidden="true"><span>R · 0</span><span>200</span><span>400</span><span>600</span><span>800 мс</span></div></div>
+<div class="jump"><button id="start">К R</button><button id="early">166,5 мс</button><button id="example">239,5 мс</button></div>
+</section>
+<p class="hint">Переместите ползунок или нажмите на график. Шаг стрелками 0,5 мс. По горизонтали везде время от R в мс. Вертикальные шкалы различаются.</p>
+<main>
+<article id="chamber">
+<div class="row title"><h2><span class="num">01</span>Объём крови в камерах</h2><span class="unit">мл</span>
+<select id="group" aria-label="Группа камер"><option value="all">Все камеры</option><option value="atria">Предсердия</option><option value="ventricles">Желудочки</option></select></div>
+<div class="legend"></div>
+<div class="plot"></div>
+<p id="sums"></p>
+</article>
+<article id="balance">
+<div class="row title"><h2><span class="num">02</span>Изменение объёма от R</h2><span class="unit">мл</span></div>
+<div class="strip"></div>
+<div class="plot"></div>
+<p id="difference"></p>
+</article>
+<article id="through">
+<div class="row title"><h2><span class="num">03</span>Приток и отток</h2><span class="unit">мл/с</span>
+<select id="ventricle" aria-label="Желудочек"><option value="LV">Левый желудочек</option><option value="RV">Правый желудочек</option></select></div>
+<div class="legend"></div>
+<div class="plot"></div>
+<p><span id="interval"></span> Оценка по изменению объёма за шаг при условии, что за этот шаг кровь проходит только через один клапан или оба клапана закрыты.</p>
+</article>
+<article id="lungs">
+<div class="row title"><h2><span class="num">04</span>Кровь в обоих лёгких</h2><span class="unit">Δ от R, мл</span></div>
+<div class="legend"></div>
+<div class="plot"></div>
+<p>Сумма крови в артериях и венах малого круга. Оба лёгких образуют одну область. <span id="lungPeak"></span></p>
+</article>
+<article id="wall">
+<div class="row title"><h2><span class="num">05</span>Грудная стенка и руки</h2><span class="unit">Δ от R, мл</span></div>
+<p class="sub">Мягкие ткани без отдельно выделенной жировой ткани. Кровь в руках учтена отдельно от обеих областей грудной стенки.</p>
+<div class="legend"></div>
+<div class="plot"></div>
+<p>Каждая кривая показывает изменение объёма крови в отдельной ветви. Для сравнения с лёгкими учитывайте разницу в цене деления.</p>
+</article>
+<article id="props">
+<div class="row title"><h2><span class="num">06</span>Удельное сопротивление</h2><span class="unit">Δ от R, %</span>
+<select id="region" aria-label="Область"><option value="soft">Мягкие ткани</option><option value="fat">Жировая ткань</option><option value="arm">Руки</option><option value="lung">Лёгкие</option></select></div>
+<p class="sub">100 × [ρ(t) / ρ(R) − 1], % · Выберите один или несколько законов смеси. Масштаб зависит от выбора.</p>
+<div class="legend"></div>
+<div class="plot"></div>
+<p id="reference"></p>
+<button id="peak"></button>
+</article>
+</main>
+<details>
+<summary>Как читать графики и проверить расчёт</summary>
+<p>Кровь в каждой из четырёх камер учитывается один раз. Переток из предсердия в желудочек меняет оба объёма, но сохраняет их сумму. Для любого объёма ΔV = V(t) − V(R). Сумма крови в камерах не описывает наружную границу сердца.</p>
+<p>Метка R задана в модели. В 166,5 мс выброс обоих желудочков ещё продолжается. В 239,5 мс оба выброса уже завершились. Эти отметки относятся только к данному примеру. Числа округлены отдельно после сложения.</p>
+<p>Для желудочка q = [V(t) − V(t − h)] / h при h = 0,0005 с. Условные средние расходы за предыдущий шаг равны max(q, 0) и max(−q, 0). При t = 0 предыдущего шага нет. Одновременные приток и отток по одному изменению объёма разделить нельзя.</p>
+<p>Свойства смеси показаны для 100 кГц. В исходной таблице d = ln[ρ(t) / ρ(R)]. На графике приведено 100 × (exp(d) − 1), %. Опора закона смеси задана при минимуме объёма крови в соответствующей области. Для лёгких использован только условный внутренний вариант с ρ = 11 Ом·м в этой точке. Граничный вариант вышел за пределы для глубокого вдоха в 1599 из 1600 отсчётов и исключён из ряда.</p>
+<p>Обе границы цикла сохранены. При поиске экстремумов конечная точка исключена. Пуск показывает цикл за 12 секунд. Сводные проверки и версии входов указаны ниже.</p>
+<p id="control"></p>
+<pre id="hash"></pre>
+</details>
+<script type="application/json" id="cycle">__CYCLE_JSON__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const model = JSON.parse($("cycle").textContent);
+const {blood, tissue, step} = model;
+const end = blood.LV.length - 1;
+const slider = $("time");
+slider.max = end;
+let index = 239.5 / step;
+const fmt = (v, n=2, sign=false) => {
+  if (v === null) return "—";
+  if (Math.abs(v) < 0.5 * 10**(-n)) v = 0;
+  return (sign && v > 0 ? "+" : "") + v.toFixed(n).replace(".", ",").replace("-", "−");
+};
+const ms = i => fmt(i * step, 1).replace(/,0$/, "");
+const delta = v => v.map(x => x - v[0]);
+const sum = (...a) => a[0].map((_, i) => a.reduce((s,v) => s + v[i], 0));
+const volumes = sum(blood.LV,blood.RV,blood.LA,blood.RA);
+const atria = delta(sum(blood.LA,blood.RA));
+const changes = Object.fromEntries(Object.entries(blood).map(([k,v])=>[k,delta(v)]));
+const rest = sum(changes.RV,atria);
+const curves = (v, color, label, decimals=2, signed=true, dash=[]) =>
+  ({v, color, label, decimals, signed, dash});
+const red="#bc392f", blue="#21589e", gold="#9e5702", teal="#007669", violet="#7546a4", ink="#142e43";
+const plots = {};
+const chambers = [
+  curves(blood.LV,red,"ЛЖ<span class='name'>Левый желудочек</span>",2,false),
+  curves(blood.RV,blue,"ПЖ<span class='name'>Правый желудочек</span>",2,false),
+  curves(blood.LA,gold,"ЛП<span class='name'>Левое предсердие</span>",2,false,[6,3]),
+  curves(blood.RA,teal,"ПП<span class='name'>Правое предсердие</span>",2,false,[6,3])
+];
+const balance = [curves(changes.LV,red,"ЛЖ"),curves(rest,violet,"ПЖ + ЛП + ПП",2,true,[6,3]),
+                 curves(delta(volumes),ink,"Четыре камеры")];
+const lawNames = {parallel:"Параллельное соединение",fricke:"Закон Фрике",series:"Последовательное соединение"};
+const colors = {parallel:blue,fricke:teal,series:gold};
+const enabled = new Set(Object.keys(lawNames));
+const left=53, right=12, topPad=12, bottom=27;
+function axis(lines) {
+  let lo=Infinity, hi=-Infinity;
+  for (const l of lines) for (const v of l.v) {
+    if (v !== null) {lo=Math.min(lo,v); hi=Math.max(hi,v)}
+  }
+  const span=(hi-lo)/4.3 || 1, scale=10**Math.floor(Math.log10(span));
+  const inc=scale*[1,1.5,2,2.5,3,4,5,6,8,10].find(x=>x>=span/scale);
+  const a=Math.floor(lo/inc), b=Math.ceil(hi/inc);
+  let digits=0;
+  while (Math.abs(inc * 10**digits - Math.round(inc * 10**digits)) > 1e-8 && digits<8) digits++;
+  return {a,b,inc,digits};
+}
+function draw(p) {
+  const box=p.host, w=box.clientWidth, h=box.clientHeight;
+  const canvas=p.canvas, px=window.devicePixelRatio || 1;
+  canvas.width=Math.round(w*px); canvas.height=Math.round(h*px);
+  const ctx=canvas.getContext("2d");
+  ctx.scale(px,px);
+  const {a,b,inc,digits}=axis(p.lines);
+  const x = i=>left+(w-left-right)*i/end, y=v=>topPad+(b-v/inc)*(h-topPad-bottom)/(b-a);
+  p.x=x; p.y=y;
+  ctx.font='12px "Segoe UI", Arial, sans-serif';
+  ctx.textBaseline="middle";
+  ctx.fillStyle="#4a6374";
+  function grid(x1,y1,x2,y2,c) {
+    ctx.strokeStyle=c; ctx.beginPath(); ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();
+  }
+  ctx.textAlign="center";
+  for(let k=0;k<=4;k++) {
+    const xx=x(end*k/4);
+    grid(xx,topPad,xx,h-bottom,"#e8edef");
+    ctx.fillText(k===0?"R":ms(end*k/4),xx,h-10);
+  }
+  ctx.textAlign="right";
+  for(let k=a;k<=b;k++) {
+    const yy=y(k*inc);
+    grid(left,yy,w-right,yy,k===0?"#879eab":"#dce5e9");
+    ctx.fillText(fmt(k*inc,digits),left-7,yy);
+  }
+  ctx.lineJoin="round";
+  for (const l of p.lines) {
+    ctx.strokeStyle=l.color;
+    ctx.lineWidth=l.color===ink?3:2.2;
+    ctx.setLineDash(l.dash);
+    ctx.beginPath();
+    for(let i=0;i<=end;i++){
+      if (l.v[i]===null) continue;
+      if(p.id==="through"){
+        ctx.lineTo(x(i-1),y(l.v[i]));
+      }
+      ctx.lineTo(x(i),y(l.v[i]));
+    }
+    ctx.stroke();
+  }
+  point(p);
+}
+function point(p) {
+  const xx=p.x(index)+"px";
+  p.pin.style.left=xx;
+  for(const l of p.lines) {
+    const value=l.v[index];
+    l.dot.hidden=value===null;
+    l.dot.style.left=xx; l.dot.style.top=p.y(value)+"px";
+    l.value.textContent=fmt(value,l.decimals,l.signed);
+  }
+}
+function chart(id, series) {
+  const section=$(id), host=section.querySelector(".plot");
+  if (!plots[id]) {
+    const canvas=document.createElement("canvas");
+    host.setAttribute("role","img");
+    host.setAttribute("aria-label",section.querySelector("h2").textContent+" по времени после R");
+    const pin=document.createElement("div"); pin.className="pin";
+    host.append(canvas,pin);
+    plots[id]={id,host,canvas,pin};
+    const seek=e=>{
+      const r=host.getBoundingClientRect();
+      jump((e.clientX-r.left-left)/(r.width-left-right)*end);
+    };
+    host.onpointerdown=e=>{
+      if(e.button===0){host.setPointerCapture(e.pointerId); seek(e)}
+    };
+    host.onpointermove=e=>{if(host.hasPointerCapture(e.pointerId)) seek(e)};
+  }
+  const p=plots[id], legend=section.querySelector(".legend,.strip");
+  p.lines=series.filter(l=>!l.law || enabled.has(l.law));
+  host.querySelectorAll(".dot").forEach(d=>d.remove());
+  legend.replaceChildren();
+  for(const l of series){
+    if (id==="balance" && legend.childNodes.length) {
+      const op=document.createElement("i"); op.textContent=l===series[1]?"+":"=";legend.append(op);
+    }
+    const key=document.createElement(id==="balance"?"span":"label");
+    key.style.setProperty("--color",l.color);
+    if(id!=="balance") key.className="key";
+    if(l.law){
+      const input=document.createElement("input");
+      input.type="checkbox";input.value=l.law;input.checked=enabled.has(l.law);
+      input.setAttribute("aria-label",l.label);
+      input.disabled=input.checked && enabled.size===1;
+      input.onchange=()=>{
+        if(input.checked) enabled.add(l.law); else enabled.delete(l.law);
+        properties();
+        const focus=legend.querySelector('input[value="'+l.law+'"]');
+        if(!focus.disabled) focus.focus({preventScroll:true});
+      };
+      key.append(input);
+      if(!input.checked)key.classList.add("off");
+    }
+    if(id!=="balance") {
+      const dash=document.createElement("span"); dash.className="swatch";
+      if(l.dash.length)dash.style.borderTopStyle="dashed";
+      key.append(dash);
+    }
+    const title=document.createElement("span");title.innerHTML=l.label;key.append(title);
+    l.value=document.createElement("b");key.append(l.value);legend.append(key);
+    if (p.lines.includes(l)) {
+      l.dot=document.createElement("div");l.dot.className="dot";
+      l.dot.style.setProperty("--color",l.color);host.append(l.dot);
+    }
+  }
+  draw(p);
+}
+function flow() {
+  const v=blood[$("ventricle").value];
+  const rate=sign=>v.map((q,i)=>i===0?null:Math.max(0,sign*(q-v[i-1])*1000/step));
+  chart("through",[curves(rate(1),teal,"Приток",1,false),curves(rate(-1),red,"Отток",1,false)]);
+}
+function properties() {
+  const r=$("region").value, data=tissue[r];
+  chart("props",Object.entries(lawNames).map(([law,label],i)=>({
+    ...curves(data.curves[law],colors[law],label,r==="lung"?3:5,true,[[],[7,3],[2,3]][i]),law
+  })));
+  $("reference").textContent=(r==="lung"?"Для лёгких взят только условный вариант с ρ = 11 Ом·м":"Опора закона смеси задана")+
+    " при минимуме крови ("+ms(data.ref)+" мс). Проценты отсчитаны от ρ при R.";
+  $("peak").textContent="К максимуму крови · "+ms(data.peak)+" мс";
+  $("peak").onclick=()=>jump(data.peak);
+}
+function show(i) {
+  index=Math.max(0,Math.min(end,Math.round(i)));
+  slider.value=index;
+  $("now").textContent=ms(index)+" мс";
+  slider.setAttribute("aria-valuetext",ms(index)+" мс после R");
+  $("phase").textContent=fmt(100*index/end,1)+" % R–R";
+  for(const p of Object.values(plots))point(p);
+  $("sums").textContent="В четырёх камерах "+fmt(volumes[index])+" мл. При R было "+fmt(volumes[0])+
+    " мл. Переток из предсердия в желудочек сохраняет сумму.";
+  $("difference").textContent="К изменению в ЛЖ прибавляются изменения в ПЖ ("+fmt(changes.RV[index],2,true)+
+    " мл) и двух предсердиях ("+fmt(atria[index],2,true)+" мл). Вместе эти три камеры дают "+fmt(rest[index],2,true)+" мл.";
+  $("interval").textContent=index?"Средние расходы за "+ms(index-1)+"–"+ms(index)+" мс.":"При R предыдущий шаг отсутствует.";
+}
+let frame=null;
+function pause(){
+  cancelAnimationFrame(frame);frame=null;$("play").textContent="Пуск";
+}
+function jump(i){pause();show(i)}
+$("play").onclick=()=>{
+  if(frame!==null){pause();return}
+  if(index===end)show(0);
+  const first=index, start=performance.now();
+  function tick(ts) {
+    show(first+Math.max(0,ts-start)*end/12000);
+    if(index>=end)pause();else frame=requestAnimationFrame(tick);
+  }
+  $("play").textContent="Пауза"; frame=requestAnimationFrame(tick);
+};
+slider.oninput=()=>jump(+slider.value);
+slider.onpointerdown=pause;
+$("start").onclick=()=>jump(0);
+$("example").onclick=()=>jump(239.5/step);
+$("early").onclick=()=>jump(166.5/step);
+$("region").onchange=properties;
+$("ventricle").onchange=flow;
+$("group").onchange=()=>{
+  const group=$("group").value;
+  chart("chamber",group==="all"?chambers:group==="atria"?chambers.slice(2):chambers.slice(0,2));
+};
+chart("chamber",chambers);
+chart("balance",balance);
+flow();
+chart("lungs",[curves(changes.lung,teal,"Лёгкие")]);
+$("lungPeak").textContent="Максимум крови приходится на "+ms(tissue.lung.peak)+" мс после R.";
+chart("wall",[curves(changes.soft,teal,"Мягкие ткани",4),curves(changes.fat,gold,"Жировая ткань",4,true,[6,3]),curves(changes.arm,violet,"Руки",4,true,[3,2])]);
+properties();
+show(index);
+$("control").textContent=(end+1)+" отсчёт, 12 взаимно исключающих запасов. Максимальное отклонение их суммы от 4835 мл составило "+
+  model.maxError.toExponential(3).replace(".",",")+" мл.";
+$("hash").textContent=model.status+"\nSHA-256\n"+Object.entries(model.sha256).map(([n,h])=>n+"  "+h).join("\n");
+const resize=new ResizeObserver(()=>Object.values(plots).forEach(draw));
+for(const p of Object.values(plots))resize.observe(p.host);
+</script>
+</body>
+</html>

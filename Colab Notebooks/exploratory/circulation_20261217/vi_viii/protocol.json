@@ -1,0 +1,77 @@
+{
+  "stage": "VI",
+  "device": "Scorpion",
+  "frequency_hz": 100000,
+  "steps_ml": [
+    0,
+    -3,
+    3,
+    -6,
+    6,
+    -12,
+    12,
+    -24,
+    24
+  ],
+  "shape": "isotropic_about_centroid",
+  "rho": "fixed",
+  "duration": "no_interpolation",
+  "changes": "one_anchor_at_a_time",
+  "posture": "preserve_record_do_not_change_CT_posture",
+  "protocol_role": "exploratory_hypothesis_not_validated",
+  "source": {
+    "records.csv": "4708a5bb73955bb07abf81b6ab8c5f6b145d0b749abaf1f4435dbd5cde957e6e",
+    "coverage.csv": "3cebb500abaa9cc21832e578837e136c415565db2a7e7f81262804245e5134e4"
+  },
+  "delta_mohm": "1000*(Z(step)-Z(0))",
+  "observation_tolerance_mohm": 1.0,
+  "anchors": {
+    "U1_R1": [
+      0,
+      14,
+      822
+    ],
+    "U1_R2": [
+      9,
+      1,
+      787
+    ],
+    "U2_R1": [
+      0,
+      23,
+      491
+    ],
+    "U2_R2": [
+      8,
+      3,
+      1159
+    ],
+    "U3_static": [
+      null,
+      null,
+      null
+    ]
+  },
+  "grids": [
+    1,
+    2
+  ],
+  "points": [
+    1024,
+    4096
+  ],
+  "policy": [
+    "soft",
+    "nearest"
+  ],
+  "prepared_only": true,
+  "sets": 144,
+  "links": 58,
+  "batches": 2024,
+  "digests": {
+    "sets.csv": "bd85606aec076590ced18ae99caef08333c519b95a50a27561ff16ec65f55643",
+    "links.csv": "d7736ce025b1f203c4d07d735421c54f73c4fbd840c3e99019a0179b09b945fa",
+    "batches.csv": "a342bca0cf268c4ad76a08ed96ef90a8c9f638fac9a3a2085f352c63e8716118",
+    "design.py": "23b15c26650c0425e3c8875061354be5ffa411b692874e8d0732c298f5530f94"
+  }
+}
