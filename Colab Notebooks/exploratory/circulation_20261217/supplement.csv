@@ -1,0 +1,4 @@
+topic,query,hits,additional,sha256
+ecg,"(""lumped parameter""[tiab] OR ""circulation model""[tiab] OR ""pulse arrival time""[tiab]) AND (ECG[tiab] OR electrocardiogram[tiab] OR ""R wave""[tiab])",128,124,fe888b6d3af67bf73db0fe934f436e132025d6a398a38e6208815c59b7107ff4
+russian,"(""impedance cardiography""[tiab] OR ""regional rheography""[tiab] OR ""model of blood circulation""[tiab] OR ""impedance plethysmography""[tiab]) AND russian[lang]",52,48,b4fc1ec0fa5954092c5ca410e99b2b7f1d5bf1246606699470fe3d5771399f54
+wall,"(""chest wall""[tiab] OR ""thoracic muscle""[tiab] OR ""thoracic adipose""[tiab] OR ""intercostal muscles""[tiab]) AND (""blood volume""[tiab] OR ""blood pulsation""[tiab] OR ""pulse arrival""[tiab])",46,20,a868a08497b8d842ae2fee3ea9daba7e6e09ccfea617a2e18c09a29dc5d156b3
