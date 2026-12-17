@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Почему по импедансу трудно определить изменение объёма сердца</title>
+<style>
+:root{--ink:#172e42;--faint:#526779;--line:#d6e0e5;--teal:#086956;--rust:#aa3e25;--pale:#f1f5f6}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#f4f6f7;font:16px/1.49 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1110px,100%);margin:0 auto;padding:32px 38px 44px;background:white}
+.info{color:var(--teal);font-weight:700;font-size:13px;letter-spacing:1.2px;text-transform:uppercase}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,38px);line-height:1.17;letter-spacing:-.7px;margin:12px 0}
+h2{font-size:23px;margin:22px 0 6px;line-height:1.26}p{margin:9px 0;max-width:98ch}
+nav{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:20px 0 12px;gap:4px}
+button,select{font:inherit;color:inherit;background:white;cursor:pointer}
+button{border:0;border-bottom:3px solid transparent;font-weight:600;padding:9px 15px}
+button[aria-pressed=true]{color:var(--teal);border-color:var(--teal);background:#eef8f3}
+:focus-visible{outline:2px solid #1666b1;outline-offset:2px}
+.small,footer{font-size:14px;color:var(--faint)}footer{border-top:1px solid var(--line);margin-top:24px;padding-top:12px}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px}
+.graph{padding:10px 16px 14px;border:1px solid var(--line);border-radius:8px}
+.graph h3{font-size:18px}.summary{display:flex;gap:16px;justify-content:space-between;margin:9px 0 0}
+.summary div{font-size:13px;color:var(--faint)}.summary b{display:block;color:var(--ink);font-size:22px}
+.ahead,.ax{font-size:12px;color:var(--faint)}.ahead{margin-top:14px}
+.ax{position:relative;margin:0 75px 0 110px;height:20px}.ax span{position:absolute;transform:translateX(-50%)}
+.bar{display:grid;grid-template-columns:110px 1fr 75px;align-items:center;font-size:14px;min-height:32px}
+.bar strong{text-align:right;font-size:15px}.bline{height:30px;position:relative;background:linear-gradient(to right,transparent 49.75%,#9fb0b9 49.75% 50.25%,transparent 50.25%)}
+.bline em{position:absolute;top:8px;height:14px}
+.callout{background:#edf5f3;border-left:4px solid var(--teal);padding:10px 14px;margin:16px 0;font-size:15px}
+.filt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;margin:15px 0}
+label{color:var(--faint);font-size:13px;font-weight:600}
+select{display:block;width:100%;margin-top:3px;padding:7px;border:1px solid #97acb7;color:var(--ink);border-radius:4px;font-size:15px}
+.leg{display:flex;flex-wrap:wrap;gap:6px 15px;margin-top:14px;font-size:13px}
+.leg i{display:inline-block;width:16px;height:8px;vertical-align:1px;margin-right:5px;border-radius:4px}
+.row{display:grid;grid-template-columns:105px 1fr 190px 110px;gap:10px;align-items:center;min-height:36px;border-top:1px solid #edf1f3;font-size:14px}
+.row strong{text-align:right}.row>span:nth-child(3){text-align:right}
+.track{background:var(--pale);height:22px;position:relative;border-radius:3px}
+.track:before{content:"";position:absolute;left:50%;width:1px;height:100%;background:#758995}
+.seg{position:absolute;height:8px;top:7px;min-width:2px;border-radius:3px}
+.dot{position:absolute;width:10px;height:10px;top:6px;border:1.5px solid white;box-shadow:0 0 0 1px var(--ink);background:var(--ink);transform:translateX(-50%);border-radius:50%}
+.axis{display:flex;justify-content:space-between;color:var(--faint);font-size:12px}
+.head{color:var(--faint);font-size:12px;margin-top:14px;border:0}
+.rr{color:var(--teal);font-size:14px;font-weight:700;margin:8px 0 2px}
+#counts{font-weight:600;margin:12px 0;font-size:15px}
+details{margin-top:14px}summary{cursor:pointer;font-weight:600}
+@media(max-width:850px){main{padding:22px}.plots{gap:12px}.bar{grid-template-columns:86px 1fr 64px;font-size:12px}.bar strong{font-size:13px}.ax{margin:0 64px 0 86px}.summary b{font-size:18px}.row{grid-template-columns:75px 1fr 153px 92px;font-size:13px}}
+@media(max-width:710px){main{padding:16px}body{font-size:15px}.plots,.filt{grid-template-columns:1fr}nav button{font-size:14px;padding:8px}.row{grid-template-columns:70px 1fr 75px;gap:2px 6px;padding:4px 0}.row>span:nth-child(3){grid-column:2;grid-row:2;text-align:center;font-size:12px}.row strong{grid-row:1;grid-column:3}.head>span:nth-child(3){display:none}.axis{font-size:11px}.row .track{height:20px}.rr{margin:14px 0 0}}
+@media print{body{background:white;font-size:10pt}main{padding:0}section[hidden]{display:block!important;break-before:page}nav{display:none}.row{min-height:28px}.plots{grid-template-columns:repeat(2,1fr)}.filt{grid-template-columns:repeat(2,1fr)}*{print-color-adjust:exact}h1{font-size:23pt}}
+#probe .head,#signals .row{grid-template-columns:1.55fr 1fr 1fr 1fr}
+#probe .head>span:nth-child(3),#signals .row>span:nth-child(3){display:block;grid-column:3;grid-row:1;text-align:right}
+#probe .head strong,#signals .row strong{grid-column:4}
+#probe .head span:nth-child(2),#signals .row span:nth-child(2){text-align:right}
+#boxes .row>span:first-child{overflow-wrap:anywhere}
+@media print{section[hidden],#inverse,#probe{display:block!important;break-before:page}}
+</style></head>
+<body><main>
+<div class="info">У1 · Моделирование при 100 кГц · 17.12.2026</div>
+<h1>Почему по импедансу трудно определить изменение объёма сердца</h1>
+<p>На входе модели два фрагмента разных сердечных сокращений одного человека. Импеданс рассчитан по фазам КТ. Свойства тканей во всех фазах одинаковы. Сравнение с объёмом по КТ проверяет метод внутри модели.</p>
+<nav><button id="first" aria-pressed="true">IV. Откуда берётся сигнал</button>
+<button id="third" aria-pressed="false">Проба ±6 мл</button>
+<button id="second" aria-pressed="false">V. Какой объём совместим с сигналом</button></nav>
+<section id="forward">
+<h2>Сердце уменьшилось почти одинаково, а сигнал поменял знак</h2>
+<p>Два соседних перехода первого R–R. Сравниваем ТЕПС‑4 в присутствии задней сборки справа 100 мм. За положительное направление принято конечное значение минус начальное.</p>
+<div class="plots" id="plots"></div>
+<div class="callout">При первом переходе положительный вклад на границе с жиром больше по модулю, чем отрицательный на границе с мягкими тканями. При втором он уменьшается почти вдвое. Поэтому сумма становится отрицательной.</div>
+<p>При сокращении одна часть поверхности сердца освобождает место для окружающих тканей, другая занимает новые участки. Их электрические свойства и чувствительность отведения к этим участкам различаются. Одинаковая потеря объёма может давать разные сигналы.</p>
+<p class="small">Границы разделены по типу соседней ткани. Мягкие ткани указаны без отдельно выделенной жировой ткани. Вклад оценён по полям в начале и конце перехода. Остаток — разница между полным расчётом и суммой оценок. Эти числа не описывают пульсовое кровенаполнение жира.</p>
+</section>
+<section id="probe" hidden>
+<h2>Задали увеличение на 6 мл. Получили уменьшение</h2>
+<p>В начальной фазе второго R–R изменили только размер сердца. Взяли расчёт для +6 мл и сравнили его с расчётом для −6 мл. Допуск каждого отведения ±1 мОм. Сзади установлена сборка 200 мм, замещение мягкими тканями.</p>
+<div class="row head"><span>Отведение</span><span>+6 мл</span><span>−6 мл</span><strong>Разница</strong></div>
+<div id="signals"></div>
+<p>Все три разности меньше 1 мОм. Оба размера допустимы. Ниже те же данные для +6 мл обработаны линейным методом. Точка отмечает заданное изменение, полоса — линейный интервал.</p>
+<div id="boxes"></div>
+<p class="callout">При добавлении ТЕПС‑4 результат становится точнее на вид, но исключает заданный объём. Сигнал ТЕПС‑4 при обоих изменениях отрицательный, а линейная модель предсказывает противоположные знаки.</p>
+<p class="small">В контрольной паре для первой исходной КТ увеличение на 6 мл попало в интервал от +4,36 до +7,56 мл. Условия двух опытов различаются. По ним нельзя сделать вывод, какая сборка лучше.</p>
+</section>
+<section id="inverse" hidden>
+<h2>Сохраняется ли объём по КТ при добавлении отведения?</h2>
+<p>Выберите физическое размещение электродных сборок. Затем меняйте, какие сигналы доступны расчёту. Площадки останутся на тех же местах. Для каждого R–R задана одна исходная КТ. Остальные объёмы открыты только при проверке.</p>
+<div class="filt">
+<label>Размещение электродных сборок<select id="setup"></select></label>
+<label>Доступные сигналы<select id="keep"></select></label>
+<label>Что может меняться в обратной задаче<select id="stage">
+<option value="volume">Только объём</option>
+<option value="common">Объём и одно общее изменение свойств тканей</option>
+<option value="join">Объём и свойства тканей раздельно</option>
+<option value="xyz">Также смещение сердца</option>
+<option value="deform" selected>Также поворот и одна деформация</option>
+<option value="free_heart">Также сопротивление сердца</option>
+</select></label>
+<label>Допустимая ошибка каждого сигнала<select id="tau">
+<option value="1">±1 мОм</option><option value="5">±5 мОм</option><option value="10">±10 мОм</option><option value="20">±20 мОм</option><option value="40">±40 мОм</option>
+</select></label>
+</div>
+<div id="note" class="small"></div>
+<div class="leg"><span>● Изменение по КТ</span><span><i style="background:var(--teal)"></i>КТ внутри</span><span><i style="background:var(--rust)"></i>КТ вне интервала</span><span>Нет полосы — нет решения</span></div>
+<div class="row head"><span>Фазы, %</span><div class="axis"><span>−60</span><span>−30</span><span>0</span><span>+30</span><span>+60 мл</span></div><span>Интервал, мл</span><strong>КТ, мл</strong></div>
+<div id="rows"></div><div id="counts" aria-live="polite"></div>
+<div class="callout">Если полоса проходит через нуль, сигналы допускают неизменный объём. Если полоса узкая, но точка вне её, интервал исключил проверочное значение. Если полосы нет, ни один из проверенных вариантов не объясняет все открытые сигналы с заданным допуском.</div>
+<details><summary>Как читать результат</summary><p>Это диапазон совместимых решений при выбранных ограничениях. Без сигнала разрешено от −60 до +60 мл. Края полосы зависят и от границ для других неизвестных. Совпадение с КТ при широкой полосе само по себе мало говорит о точности. Допуск в мОм задан в вычислительном опыте.</p>
+<p>Показаны исходные диапазоны, сетка L2 и замещение ближайшей тканью. В вариантах с раздельными свойствами учитываются мягкие ткани, жир, лёгкие, продолжения рук и область соединения с туловищем. Изменяемая форма в обратном расчёте ограничена одной деформацией. Полная форма из последующих фаз КТ не используется для оценки.</p></details>
+</section>
+<footer>Изменения относятся к наружному объёму сердца. Границы систолы одного сокращения не подтверждены. Шаг фаз 74–82 мс при временном разрешении 140 мс. По этим данным нельзя определять ударный объём или фракцию выброса.</footer>
+</main><script>
+const data=__DATA__;
+const $=s=>document.getElementById(s);
+const val=(v,n=2)=>(v>0?'+':'')+v.toFixed(n).replace('.',',').replace('-','−');
+const names={A:'ТТРКГ',T4:'ТЕПС‑4',R100:'спина 100',R200:'спина 200'};
+const nav={first:'forward',second:'inverse',third:'probe'};
+for(const id in nav)$(id).onclick=()=>{for(const k in nav){$(nav[k]).hidden=k!==id;$(k).setAttribute('aria-pressed',String(k===id))}};
+function panel(r){
+ let [rr,a,b,h,size,z,s,l,f,e]=r;
+ const bars=[['Мягкие ткани',s,'#396799'],['Жир',f,'#c06127'],['Лёгкие',l,'#728c75'],['Остаток',e,'#8995a0'],['Итого',z,'#162f46']];
+ return '<div class="graph"><h3>'+a+' → '+b+' % R–R</h3><div class="summary"><div>Наружный объём<b>'+val(h)+' мл</b></div><div>Сигнал ТЕПС‑4<b>'+val(z)+' мОм</b></div></div><div class="ahead">Изменение импеданса, мОм</div><div class="ax"><span style="left:0">−100</span><span style="left:50%">0</span><span style="left:100%">+100</span></div>'+
+ bars.map(([k,v,c])=>'<div class="bar"><span>'+k+'</span><div class="bline"><em style="background:'+c+';left:'+(50+Math.min(0,v)/2)+'%;width:'+Math.abs(v)/2+'%"></em></div><strong>'+val(v)+'</strong></div>').join('')+'<p class="small">При изменении только размера получилось бы '+val(size)+' мОм.</p></div>'
+}
+$('plots').innerHTML=data.geometry.slice(0,2).map(panel).join('');
+const choices=Object.keys(data.iv).map(k=>k.split('|'));
+const label=v=>v.split(/[+_]/).map(k=>names[k]).join(' + ');
+function options(id,values){$(id).replaceChildren(...Array.from(new Set(values)).sort((a,b)=>a.length-b.length).map(x=>new Option(label(x),x)))}
+options('setup',choices.map(x=>x[0]));$('setup').value='T4_R100';
+function changeSetup(){
+ options('keep',choices.filter(x=>x[0]===$('setup').value).map(x=>x[1]));$('keep').value=$('setup').value.replaceAll('_','+');paint()
+}
+const pc=h=>(h+60)/1.2;
+$('signals').innerHTML=data.test.direct.map(([k,a,b])=>'<div class="row"><span>'+names[k]+'</span><span>'+val(a,3)+'</span><span>'+val(b,3)+'</span><strong>'+val(Math.abs(a-b),3)+'</strong></div>').join('')+'<div class="small">Импеданс и модуль разности в мОм</div>';
+$('boxes').innerHTML=data.test.lines.map(([k,a,b,ok])=>'<div class="row"><span style="font-size:12px">'+label(k)+'</span><div class="track"><div class="seg" style="background:var(--'+(ok?'teal':'rust')+');left:'+pc(a)+'%;width:'+(b-a)/1.2+'%"></div><span class="dot" style="left:55%"></span></div><span>['+val(a)+' … '+val(b)+']</span><strong>мл</strong></div>').join('');
+function paint(){
+ const key=['setup','keep','stage','tau'].map(k=>$(k).value).join('|'),r=data.iv[key];
+ const notes={volume:'У всех тканей фиксированы свойства. Запрещены смещение, поворот и деформация.',common:'У мягких тканей, жира и продолжений рук общее относительное изменение сопротивления. Лёгкие неизменны.',join:'Свойства мягких тканей, жира, лёгких, продолжений рук и области их соединения с туловищем меняются независимо.',xyz:'Свойства тканей меняются раздельно. Разрешено смещение центра вдоль трёх осей.',deform:'Свойства тканей, смещение и поворот неизвестны. Допускается растяжение сердца по одной оси при сохранении объёма.',free_heart:'Дополнительно к свойствам тканей, смещению, повороту и деформации разрешено изменение сопротивления сердца.'};
+ $('note').textContent=notes[$('stage').value];
+ let s='',summary='';
+ for(let j of [1,2]){
+ let count=0,hit=0,zero=0,bad=0;
+ s+='<div class="rr">Фрагмент '+j+'-го R–R</div>';
+ data.geometry.forEach(([rr,a,b,h],i)=>{
+ if(rr!==j)return;
+ const x=r[i];let seg='',comment='Нет решения';
+ if(x==='failure'){comment='Численный сбой';bad++}
+ else if(x){const [lo,hi,ok,has0]=x;count++;hit+=ok;zero+=has0;
+ const c=ok?'var(--teal)':'var(--rust)';
+ seg='<div class="seg" style="left:'+pc(lo)+'%;width:'+(hi-lo)/1.2+'%;background:'+c+'"></div>';
+ comment='<span style="color:'+c+'">['+val(lo,1)+' … '+val(hi,1)+']</span>'}
+ s+='<div class="row"><span>'+a+' → '+b+'</span><div class="track">'+seg+'<span class="dot" style="left:'+pc(h)+'%"></span></div><span>'+comment+'</span><strong>'+val(h,1)+'</strong></div>'
+ });
+ const n=j===1?8:2;summary+='<div>R–R '+j+' · КТ внутри в '+hit+' из '+n+' · вне интервала в '+(count-hit)+' · нет решения в '+(n-count-bad)+' · нуль допустим в '+zero+(bad?' · сбоев '+bad:'')+'</div>';
+ }
+ $('rows').innerHTML=s;$('counts').innerHTML=summary;
+}
+$('setup').onchange=changeSetup;['keep','stage','tau'].forEach(k=>$(k).onchange=paint);changeSetup();
+</script></body></html>
