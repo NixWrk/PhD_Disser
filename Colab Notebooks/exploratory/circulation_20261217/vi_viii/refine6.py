@@ -28,10 +28,10 @@ def centres(who,group):
     keys=coords(who)
     if group=="all":
         return keys
-    check(group in ("side","front","back"),"group")
-    return {k:v for k,v in keys.items() if k.startswith("A") or
-            (group=="side" and k.startswith("B")) or (group=="front" and k.startswith("T")) or
-            (group=="back" and k.startswith(("L","R"))) or k in ("T4","R100","R200")}
+    check(who=="U2" and group in ("central","lateral"),"group")
+    if group=="central":
+        return {k:v for k,v in keys.items() if k.startswith(("T","R","L")) or k in ("A","B60","BV60")}
+    return {k:v for k,v in keys.items() if k.startswith(("A","B")) and k not in ("B60","BV60")}
 
 def build(who,level,group="all"):
     check(who in ("U1","U2","U3") and level in (1,2),"grid")
@@ -46,13 +46,18 @@ def build(who,level,group="all"):
               versions={Path(x).name:sha(x) for x in [__file__,g.__file__,g.core.__file__,
                           inspect.getsourcefile(g.refine_screened),inspect.getsourcefile(g.volumes)]})
     if level==2:
-        prev=OUT/f"{who}_{group}_L1"
+        prev=OUT/f"{who}_all_L1"
         pm=read(prev/"ready.json")
-        check(pm["spec"]["centres"]==spec["centres"] and pm["spec"]["root"]==proof["mesh"]
+        check(pm["spec"]["centres"]==digest({k:v.tolist() for k,v in coords(who).items()})
+              and pm["spec"]["root"]==proof["mesh"] and pm["quality"]["passed"]
               and pm["sha"]==sha(prev/"mesh.mat"),"L1 identity")
         spec["previous"]=pm["sha"]
     if ready.is_file():
         info=read(ready)
+        # Исходный выпуск 593a53d для общих сеток, до разделения L2 У2.
+        original="36ed6517ff0ebe49ff63bfebf21210376e6fa785c25e1e8ccccdfe78000072ea"
+        if group=="all" and info["spec"]["versions"]["refine6.py"]==original:
+            spec["versions"]["refine6.py"]=original
         check(info["sha"]==sha(path/"mesh.mat") and info["spec"]==spec,"stale grid")
         print(path.name,"verified")
         return info
@@ -98,7 +103,23 @@ def build(who,level,group="all"):
             check(sha(srcfile)==prep["sources"][srcfile],"CT digest")
         ct,hu,masks,lab,_=g.core.load_inputs(cfg)
         del hu,masks
-        frac,_,meta=g.core.integrate_materials(xx,ee[changed],lab,ct.affine)
+        if group=="all":
+            frac,_,meta=g.core.integrate_materials(xx,ee[changed],lab,ct.affine)
+        else:
+            check(level==2,"shared parent level")
+            prev_id=ep[changed]
+            take=np.all(ee[changed]==e[prev_id],axis=1)
+            prev_keys=z["changed"].ravel()-1
+            idx=np.searchsorted(prev_keys,prev_id[take])
+            check(np.array_equal(prev_keys[idx],prev_id[take]),"L1 lookup")
+            fresh,_,meta=g.core.integrate_materials(xx,ee[changed[~take]],lab,ct.affine)
+            frac={}
+            for q,key in ((4096,"frac"),(1024,"low")):
+                f=np.empty((len(changed),5),dtype=fresh[q].dtype)
+                f[take]=z[key][idx]
+                f[~take]=fresh[q]
+                frac[q]=f
+            meta["reused_identical_L1"]=int(take.sum())
         check(set(frac)=={1024,4096},"integration")
         for q,f in frac.items():
             check(np.all(f>=0) and np.all(f*q==np.rint(f*q)) and np.all(f.sum(1)==1),"partition")
@@ -121,6 +142,6 @@ def build(who,level,group="all"):
 if __name__=="__main__":
     for arg in sys.argv[1:]:
         person,group=arg.split(":")
-        for level in (1,2):
+        for level in ((1,2) if group=="all" else (2,)):
             build(person,level,group)
             gc.collect()
