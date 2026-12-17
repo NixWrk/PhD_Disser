@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>У3 · КТ и контактные площадки</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:18px 3%;max-width:1800px;font:16px/1.5 "Segoe UI",sans-serif;background:#0c1722;color:#edf5fa}
+h1,h2,p{margin:0 0 .45em}h2{font-size:21px}h1{font-size:29px}a{color:#74defc;margin-right:15px}
+p,small{color:#b4cad8}button,select{font:inherit;background:#183345;color:#eff8ff;border:1px solid #3c6176;border-radius:6px;padding:5px 12px}
+button,input,select{cursor:pointer}button.active{background:#ffca62;color:#071521}button:hover,select:hover{border-color:white}
+header{margin-bottom:20px}nav,section{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+main{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+article{min-width:0;background:#132433;border-radius:11px;padding:14px;margin-bottom:14px}
+img{display:block;width:100%;height:auto}#plot{height:430px}strong{color:#ffca62}
+table{width:100%;text-align:right;font-size:14px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:5px 8px;border-bottom:1px solid #315164}td:first-child,th:first-child{text-align:left}
+label{font-size:14px;margin-right:6px}.wrap{overflow-x:auto}.mark{color:#ff878b}
+@media(max-width:1050px){main{grid-template-columns:100%}#plot{height:350px}}
+</style>
+<header><h1>У3 · Размещение электродных сборок на КТ</h1>
+<p>17 декабря 2026 г. · ЭС3.1–2 · Одна статическая КТ · Модель v4 и предложения · Только геометрия</p>
+<nav id="links"><a href="pairs.png">Четыре пары 22.10</a><a href="rings.png">Сечения рук</a>
+<a href="passive.png">Пассивные площадки 007</a><a href="model_pairs.png">ТЕПС-4 и спина</a></nav>
+<section id="menu"></section></header>
+<h2 id="title"></h2><p id="subtitle"></p>
+<main><article>
+<section><select id="layer"><option value="raw">Исходные центры</option><option value="model">Центры L0</option><option value="centre">Центры площади в 3D</option></select>
+<a id="full">Открыть проекцию</a></section>
+<img id="sheet" alt="Проекция на КТ">
+<p id="note"></p>
+<small>Жёлтые метки — токовые площадки, голубые — измерительные. Сердце показано розовым, оба лёгких — бирюзовым. Размер меток условный. П и Л обозначают стороны участника.</small>
+</article><article>
+<section><button id="reset">Спереди</button>
+<label><input type="checkbox" checked id="body">Кожа КТ</label><label><input type="checkbox" checked id="model">Сетка с руками</label>
+<label><input type="checkbox" id="near">Ближайшие точки</label></section>
+<div id="plot"></div>
+<small>Поворот мышью, масштаб колёсиком. Лиловая поверхность — граница модели с продолжениями рук за полем КТ. Белые точки — ближайшие на исходной поверхности КТ, зелёные — на L0. Упрощение поверхностей только для просмотра.</small>
+</article></main>
+<article><h2>Площадки выбранной сборки</h2><p>LPS, мм · X растёт влево, Y к спине, Z к голове. Координаты в столбцах приведены в порядке X, Y, Z. В последнем столбце указана длина переноса от исходной точки до центра площади.</p>
+<div class="wrap"><table><thead><tr><th>Площадка</th><th>Исходный центр</th><th>На L0</th><th>Центр площади</th><th>Площадь, мм²</th><th>Перенос, мм</th></tr></thead><tbody id="coords"></tbody></table></div></article>
+<article><h2>Срезы и границы площадок</h2>
+<p>¹ Роли каналов «Скорпиона» 100 кГц восстановлены по записям. ² Проба 004 содержит попеременные отключения. Физические знаки на проводах не сверены. Геометрия установки на человеке не измерена.</p>
+<img id="cuts" alt="Ближайший срез и фактические границы каждой площадки"></article>
+<script>__PLOTLY__</script>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), div=el('plot');
+let current='A22';
+for(const [id,[title,codes]] of Object.entries(data.boards)){
+ const a=document.createElement('a');a.textContent=title;a.href=id+'.png';el('links').append(a);
+ for(const code of codes){
+  const btn=document.createElement('button');btn.id='btn_'+code;btn.textContent=code;btn.onclick=()=>{current=code;refresh()};el('menu').append(btn);
+ }
+}
+const vec=(p,t)=>Object.fromEntries(t.split('').map((x,i)=>[x,p.map(q=>q[i])]));
+const surface=(g,i)=>({type:'mesh3d',...vec(g.p,'xyz'),...vec(g.f,'ijk'),color:['#bb9cee','#ccdce2','#ff878b','#66cbbf'][i],opacity:[.19,.22,.85,.46][i],hoverinfo:'skip'});
+const axes=r=>({visible:false,range:r,autorange:false});
+const camera=()=>({eye:{x:0,y:-1.45,z:0},up:{x:0,y:0,z:1},center:{x:0,y:0,z:0},projection:{type:'orthographic'}});
+const aspect=()=>({x:1.9,y:.95,z:1.045});
+const dots=(color,size)=>({type:'scatter3d',mode:'markers',x:[],y:[],z:[],marker:{color,size},hoverinfo:'skip'});
+const layout={scene:{xaxis:axes([-425,425]),yaxis:axes([-212.5,212.5]),zaxis:axes([-408,59.5]),camera:camera(),aspectmode:'manual',aspectratio:aspect(),dragmode:'orbit',uirevision:'U3'},
+  uirevision:'U3',showlegend:false,paper_bgcolor:'#08111a',margin:{l:0,t:0,r:0,b:0}};
+const num=x=>x.toFixed(3).replace('.',','), xyz=x=>x.map(num).join(' / ');
+function refresh(){
+ const k=current,g=data.leads[k],layer=el('layer').value;
+ for(const btn of el('menu').children)btn.classList.toggle('active',btn.textContent===k);
+ const status={prior:'Сохранённая геометрия модели',proposal:'Предложение',review:'Эскиз · применение запрещено'};
+ el('title').textContent=k+'  ·  '+g.title+'  /  '+status[g.status];
+ el('subtitle').textContent=g.source+'  ·  '+(k==='AE5'?'Условная ось. V− совпадает с I+ ТТРКГ. Сторона, размеры и полярность АЕПС не установлены.':
+  k==='A14'?'Передняя и задняя площадки V на каждой руке совпадают в проекции. См. сечения рук.':
+  k==='A'?'В пробе 007 нижние площадки модели пассивны. Показаны активные верхние.':
+  'Для сравнения показана одна сборка. Согласования расчёта нет.');
+ el('sheet').src=el('full').href='view/'+k+(layer==='raw'?'':'_L0')+'.png';
+ el('cuts').src='details/'+k+'.png';
+ el('note').textContent=layer==='centre'?'На проекции показаны центры L0. В 3D отмечены центры площади.':'';
+ el('coords').innerHTML=g.poles.map((s,i)=>'<tr><td style="color:'+g.colors[i]+'">'+s+'  '+g.ids[i]+'</td>'+
+  [xyz(g.raw[i]),xyz(g.model[i]),xyz(g.centre[i]),num(g.area_mm2[i]),num(g.transfer_mm[i])].map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('');
+ const a=vec(g[layer],'xyz'),b=vec(g.skin,'xyz'),c=vec(g.closest,'xyz');
+ const update={x:[a.x,b.x,c.x],y:[a.y,b.y,c.y],z:[a.z,b.z,c.z],text:[g.poles,[],[]],
+ 'marker.color':[g.colors,'white','#88f492'],visible:[true,el('near').checked,el('near').checked]};
+ return Plotly.restyle(div,update,[4,5,6]);
+}
+el('layer').onchange=el('near').onchange=refresh;
+el('body').onchange=el('model').onchange=()=>Plotly.restyle(div,{visible:[el('model').checked,el('body').checked]},[0,1]);
+el('reset').onclick=()=>Plotly.relayout(div,{'scene.camera':camera(),'scene.aspectratio':aspect()});
+const contact={...dots('white',5),mode:'markers+text',textposition:'top center',textfont:{color:'#fff',size:14},hoverinfo:'x+y+z+text'};
+Plotly.newPlot(div,[...data.surfaces.map(surface),contact,dots('white',3),dots('green',3)],layout,
+  {responsive:true,displaylogo:false,scrollZoom:true,displayModeBar:false}).then(refresh);
+</script></html>

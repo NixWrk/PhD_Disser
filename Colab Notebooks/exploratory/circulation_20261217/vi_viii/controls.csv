@@ -1,0 +1,17 @@
+batch_id,set_id,anchor,level,policy,points,role
+U2_S_A_R1_L2_soft_Q1024_overlap,U2_S_A,U2_R1,2,soft,1024,overlap
+U2_S_A_R1_L2_soft_Q4096_overlap,U2_S_A,U2_R1,2,soft,4096,overlap
+U2_S_A_R1_L2_nearest_Q1024_overlap,U2_S_A,U2_R1,2,nearest,1024,overlap
+U2_S_A_R1_L2_nearest_Q4096_overlap,U2_S_A,U2_R1,2,nearest,4096,overlap
+U2_S_A_R2_L2_soft_Q1024_overlap,U2_S_A,U2_R2,2,soft,1024,overlap
+U2_S_A_R2_L2_soft_Q4096_overlap,U2_S_A,U2_R2,2,soft,4096,overlap
+U2_S_A_R2_L2_nearest_Q1024_overlap,U2_S_A,U2_R2,2,nearest,1024,overlap
+U2_S_A_R2_L2_nearest_Q4096_overlap,U2_S_A,U2_R2,2,nearest,4096,overlap
+U3_P_2026-10-22_unmarked_007_static_L1_soft_Q1024_passive,U3_P_2026-10-22_unmarked_007,U3_static,1,soft,1024,passive
+U3_P_2026-10-22_unmarked_007_static_L1_soft_Q4096_passive,U3_P_2026-10-22_unmarked_007,U3_static,1,soft,4096,passive
+U3_P_2026-10-22_unmarked_007_static_L1_nearest_Q1024_passive,U3_P_2026-10-22_unmarked_007,U3_static,1,nearest,1024,passive
+U3_P_2026-10-22_unmarked_007_static_L1_nearest_Q4096_passive,U3_P_2026-10-22_unmarked_007,U3_static,1,nearest,4096,passive
+U3_P_2026-10-22_unmarked_007_static_L2_soft_Q1024_passive,U3_P_2026-10-22_unmarked_007,U3_static,2,soft,1024,passive
+U3_P_2026-10-22_unmarked_007_static_L2_soft_Q4096_passive,U3_P_2026-10-22_unmarked_007,U3_static,2,soft,4096,passive
+U3_P_2026-10-22_unmarked_007_static_L2_nearest_Q1024_passive,U3_P_2026-10-22_unmarked_007,U3_static,2,nearest,1024,passive
+U3_P_2026-10-22_unmarked_007_static_L2_nearest_Q4096_passive,U3_P_2026-10-22_unmarked_007,U3_static,2,nearest,4096,passive
