@@ -1,0 +1,151 @@
+function batch6(file)
+% VI. Одна факторизация для группы с одинаковыми площадками и одной сеткой.
+maxNumCompThreads(4);
+state=jsondecode(fileread(file));
+assert(strcmp(state.version,'VI.group.1'));
+addpath(fullfile(state.root,'MATLAB_TRKG4_real_subjects','src'));
+assert(strcmp(trkg4_file_sha256(which('batch6')),state.code));
+assert(strcmp(trkg4_file_sha256(which('trkg4_lateral_cem_response')),state.core));
+cache=containers.Map('KeyType','char','ValueType','char');
+requests=cell(1,numel(state.jobs));
+ids=[];
+zones=struct();
+timer=tic;
+for k=1:numel(requests)
+    job=state.jobs(k);
+    assert(strcmp(trkg4_file_sha256(job.file),job.sha));
+    p=jsondecode(fileread(job.file));
+    assert(strcmp(p.study,'VI') && p.confirmed && strcmp(p.device,'Scorpion') && p.frequency==100000);
+    assert(ismember(p.level,[1 2]) && ismember(p.points,[1024 4096]));
+    assert((p.column==1 && strcmp(p.policy,'soft')) || (p.column==2 && strcmp(p.policy,'nearest')));
+    assert(isequal(p.steps(:)',[0 -3 3 -6 6 -12 12 -24 24]));
+    assert(strcmp(p.kernel,state.core) && strcmp(p.driver,state.driver));
+    assert(ismember(string(p.subject),["U1","U2","U3"]) && startsWith(p.anchor,[p.subject '_']));
+    for name=fieldnames(p.files)'
+        f=p.files.(name{1});
+        if ~isKey(cache,f.path),cache(f.path)=trkg4_file_sha256(f.path);end
+        assert(strcmp(cache(f.path),f.sha));
+    end
+    if k==1
+        first=p;
+        n=p.nodes;
+        rho=p.rho(:);
+        base=[repmat(2.763585998155971,1,5),9.315252924705511,48.09767352557847,...
+            4.648809057547718,23.040605218284004]';
+        assert(isequal(size(rho),[9 1]) && max(abs(rho-base))<1e-13);
+        M=load(p.files.mesh.path,'nodes_mm','boundary');
+        assert(isequal(size(M.nodes_mm),[n 3]));
+        C=contacts(load(p.files.pads.path),n,M.boundary,p.ports);
+        P=double(p.ports);
+        assert(size(P,2)==2*numel(p.leads) && numel(unique(string(p.leads)))==numel(p.leads));
+        assert(all(ismember(P,[-1 0 1]),'all') && all(sum(P==1,1)==1) && all(sum(P==-1,1)==1));
+        assert(~any(P(:,1:2:end).*P(:,2:2:end),'all'));
+    end
+    for name={'root','subject','level','nodes','ports','leads','record_id','rho'}
+        assert(isequaln(p.(name{1}),first.(name{1})));
+    end
+    for name={'mesh','parts','pads'}
+        assert(isequal(p.files.(name{1}),first.files.(name{1})));
+    end
+    if ~isfield(zones,p.anchor)
+        s=load(p.files.region.path);
+        [G,idx]=regionGradient(M.nodes_mm,s);
+        assert(all(idx>1));
+        zones.(p.anchor)=struct('G',G,'idx',idx,'original',s.original,'sha',p.files.region.sha);
+        ids=union(ids,idx);
+    end
+    assert(strcmp(zones.(p.anchor).sha,p.files.region.sha));
+    requests{k}=p;
+end
+clear G idx M s
+v=load(first.files.parts.path);
+K=sparse(n,n);
+for j=1:9
+    A=v.(sprintf('k%d',j));
+    assert(issparse(A) && isequal(size(A),[n n]) && norm(A-A',inf)<1.e-10);
+    K=K+A/rho(j);
+end
+clear v A
+assert(norm(K*ones(n,1),inf)<1.e-9);
+ng=size(P,1); np=size(P,2); m=n+ng;
+H=C+blkdiag(K,sparse(ng,ng)); clear C K
+rhs=zeros(m,np); rhs(n+1:end,:)=P;
+id=ids(:);
+free=(2:m)'; outer=setdiff(free,id);
+a=dissect(H(outer,outer));
+b=dissect(H(id,id));
+id=id(b);
+perm=[outer(a(:));id(:)];
+assert(isequal(sort(perm),free));
+[L,flag]=chol((H(perm,perm)+H(perm,perm)')/2,'lower');
+assert(flag==0);
+inside=numel(outer)+1:numel(perm);
+R=L(inside,inside); Rt=R';
+U0=zeros(m,np); U0(perm,:)=L'\(L\rhs(perm,:));
+T0=P'*U0(n+1:end,:);
+qc(H,U0,rhs,T0,id,sparse(numel(id),numel(id)));
+B0=U0(id,:);
+fprintf('FACTORED %.2fs %d %d\n',toc(timer),nnz(L),nnz(R));
+for key=fieldnames(zones)'
+    region=zones.(key{1});
+    [ok,pos]=ismember(region.idx,id);
+    assert(all(ok));
+    region.G=region.G*sparse(1:numel(pos),pos,ones(numel(pos),1),numel(pos),numel(id));
+    zones.(key{1})=region;
+end
+counter=0;
+old={}; solutions={};
+for k=1:numel(requests)
+    job=state.jobs(k);
+    p=requests{k};
+    region=zones.(p.anchor); G=region.G;
+    rows=cell(1,numel(p.steps));
+    for j=1:numel(p.steps)
+        f=p.files.(sprintf('step%d',j-1));
+        data=load(f.path,'counts');
+        assert(isequal(size(data.counts),[size(region.original,1),2,5]) && isa(data.counts,'uint16'));
+        assert(all(sum(data.counts,3)==p.points,'all'));
+        assert(isequal(data.counts(:,1,4),data.counts(:,2,4)));
+        fractions=reshape(double(data.counts(:,p.column,:)),[],5)/p.points;
+        if j==1
+            bone=fractions(:,3);
+            if p.points==4096,assert(isequal(bone,region.original(:,3)));end
+        end
+        assert(isequal(bone,fractions(:,3)));
+        change=(fractions-region.original)*(1./rho(5:9));
+        D=G'*(spdiags(repelem(change,3),0,size(G,1),size(G,1))*G);
+        assert(norm(D*ones(size(D,1),1),inf)<1.e-10);
+        found=0;
+        for oldIndex=1:numel(old)
+            if isequal(D,old{oldIndex}),found=oldIndex;break;end
+        end
+        if found==0
+            [y,it]=iterate(R,Rt,D,B0);
+            du=zeros(size(perm,1),np);
+            du(inside,:)=y;
+            U=U0; U(perm,:)=U(perm,:)+L'\du;
+            T=P'*U(n+1:end,:);
+            test=qc(H,U,rhs,T,id,D);
+            identity=max(abs(T-T0+B0'*(D*U(id,:))),[],'all');
+            assert(identity<1.e-7);
+            counter=counter+1;
+            old{counter}=D;
+            solutions{counter}=struct('T',T,'qc',struct('system_relative_residual',test.residual,...
+                'reciprocity_ohm',test.reciprocity,'factorizations',1,'right_hand_sides',np,...
+                'shared',true,'iterations',it,'identity',identity,'operator',counter));
+            found=counter;
+        end
+        row=solutions{found};
+        row.step_ml=p.steps(j);
+        rows{j}=row;
+    end
+    assert(strcmp(job.sha,trkg4_file_sha256(job.file)));
+    answer=struct('id',p.id,'input_sha',job.sha,'rows',{rows},'group_sha',state.code,'shared',true);
+    out=fullfile(fileparts(job.file),'response.json');
+    assert(~isfile(out) && ~isfile([out '.pending']));
+    fid=fopen([out '.pending'],'w'); assert(fid>0);
+    fprintf(fid,'%s\n',jsonencode(answer)); assert(fclose(fid)==0);
+    movefile([out '.pending'],out);
+    fprintf('VI %d/%d %d %.2fs\n',k,numel(requests),counter,toc(timer));
+end
+end
