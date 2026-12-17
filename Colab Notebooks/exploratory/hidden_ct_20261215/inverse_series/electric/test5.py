@@ -45,6 +45,19 @@ def matlab_example():
 
 
 class Gate(TestCase):
+    def test_interaction_requires_all_four_terms(self):
+        complete = dict.fromkeys(bridge.TERMS, 1.)
+        missing = dict(complete)
+        missing[bridge.iv.SHAPE] = None
+        valid = dict(interaction_mohm="0",interaction_drift_mohm="0.03",interaction_resolved="0")
+        blank = dict.fromkeys(valid, "")
+        self.assertEqual(bridge.interaction(valid, complete, 4.), (0., 0))
+        self.assertEqual(bridge.interaction(blank, missing, 4.), ("", ""))
+        for values, terms, total in ((blank,complete,4.),(valid,missing,4.),(valid,complete,6.),
+                                     (dict(blank,interaction_resolved="0"),missing,4.),(blank,{},4.)):
+            with self.assertRaises(ValueError):
+                bridge.interaction(values, terms, total)
+
     def test_controller_denies_incomplete(self):
         from unittest.mock import patch
         import autonomous5 as auto
