@@ -13,8 +13,8 @@ sys.path.insert(0,str(CODE))
 import inverse5 as v
 from field5 import read, write, sha, check, encode
 
-IDENTITY="49ccd8af150430e7378de5d87ea67dc58931091891d121c14fe7d4a1d4c5a6f3"
-VERSION="b7cc6772f1ca4f2dad45b16f98e23a386b41303fb3f83c42873c9b37c62a147d"
+IDENTITY="e27f7fd0fb3b51a25fcd31e54f5b82af7b05c8af92aef026b12ceee630664d77"
+VERSION="91ea3713aa10fb51abb73d933a989e8cd05757e341e481e8bcb5a54ce6fe4a26"
 CONTROL=CODE/"private/controller"/IDENTITY
 LIMITS=(1.,5.,10.,20.,40.)
 REFERENCE="2_nearest_archive"

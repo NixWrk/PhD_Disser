@@ -83,8 +83,25 @@ def collect(study):
     return out, dict(qc)
 
 
+TERMS = (iv.VOLUME, iv.SHIFT, iv.SHAPE, iv.ROTATE)
+
+
+def interaction(row, components, full):
+    """A missing isolated geometry invalidates only this decomposition."""
+    names = ("interaction_mohm", "interaction_drift_mohm", "interaction_resolved")
+    check(set(components) == set(TERMS), "incomplete isolated catalogue")
+    if any(v is None for v in components.values()):
+        check(all(row[k] == "" for k in names), "unexpected interaction across a conflict")
+        return "", ""
+    x, drift, resolved = (float(row[names[0]]), float(row[names[1]]), int(row[names[2]]))
+    check(math.isfinite(x) and math.isfinite(drift) and drift >= 0 and resolved in (0, 1)
+          and abs(x - (full - sum(components.values()))) < 1.e-6, "invalid interaction")
+    return x, resolved
+
+
 def comparisons(study, summary, full):
     counts, ids, groups, records = collections.Counter(), set(), {}, []
+    terms, native = collections.defaultdict(dict), {}
     worst = dict(residual=0., reciprocity=0., mesh_ohm=0., quadrature_ohm=0.)
     last = {}
     for key, job in study.jobs.items():
@@ -111,6 +128,8 @@ def comparisons(study, summary, full):
                           for a in (p, end))
             check(tag == ("calculated" if allowed else "conflict"), "exclusion mismatch")
             counts[tag] += 1
+            if form in TERMS:
+                terms[key][form] = float(r["B_mohm"]) if allowed else None
             if tag == "conflict":
                 check(not any(list(r.values())[8:]), "fabricated conflict row")
                 continue
@@ -122,12 +141,14 @@ def comparisons(study, summary, full):
                 check(math.isfinite(val) and abs(val-float(r[name+"_mohm"]))<1.e-6, "closure")
             if form == FULL:
                 check(abs(a-b)<1.e-9, "native control")
-                records.append([*key, a, drift, resolved, float(r["interaction_mohm"]),
-                                int(r["interaction_resolved"]), a-c])
+                native[key] = (r, a, drift, resolved, a-c)
             name = (key[0], key[1], rr, key[5], form)
             stats = groups.setdefault(name, [])
             stats.append((abs(a-b), abs(b-c), a*b < 0, bool(int(r["A_B_resolved"])),
                           a*b < 0 and resolved and bool(int(r["B_resolved"]))))
+    check(set(native) == set(full) == set(terms), "reference coverage")
+    for key, (r, a, drift, resolved, error) in native.items():
+        records.append([*key, a, drift, resolved, *interaction(r, terms[key], a), error])
     check(dict(counts) == summary["counts"] and len(records) == 400, "comparison totals")
     lines = []
     for name in itertools.product(study.cases, RR, POLICIES, forms):
