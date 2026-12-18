@@ -54,7 +54,13 @@ def study():
 
 if __name__=="__main__":
     rows=list(study())
-    path=Path(__file__).parent/"joint.csv"
+    if len(sys.argv)==3 and sys.argv[1]=="--output":
+        path=Path(sys.argv[2])
+        prepare.require(not path.exists(),"existing")
+    elif len(sys.argv)==1:
+        path=Path(__file__).parent/"joint.csv"
+    else:
+        raise ValueError("output")
     with path.open("w",encoding="utf-8",newline="") as f:
         writer=csv.DictWriter(f,fieldnames=rows[0],lineterminator="\n")
         writer.writeheader()
