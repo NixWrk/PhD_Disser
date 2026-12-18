@@ -1,0 +1,29 @@
+id	region	n	quantity	unit	stat	value	spread	reference	conditions	role	doi	page	zotero
+UG1	lungs	10	range_B	mL	mean_SEM	48	5	max_minus_min	supine_free	compare	10.1186/1532-429X-11-42	2–3,6 tab.1	GR4U8BLF
+UG2	lungs	10	peak_B	ms	mean_SEM	310	12	R_to_max	supine_free	compare	10.1186/1532-429X-11-42	2–3	GR4U8BLF
+UG3	lungs	10	peak_B	%RR	mean_SEM	32	2	R_to_max	supine_free	compare	10.1186/1532-429X-11-42	2–3	GR4U8BLF
+UG4	lungs	10	shape_B	–	qualitative	integral	–	PA_minus_PV	supine_free	context	10.1186/1532-429X-11-42	5 fig.3C–D	GR4U8BLF
+UG5	lungs	10	cycle_residual	mL	mean_SD	8	8	PA_minus_PV	supine_free	context	10.1186/1532-429X-11-42	7 fig.4	GR4U8BLF
+C1	lungs	8	perfusion	mL/min/100mL	mean_SD	287	106	50_beats	supine_exp_hold	context	10.1002/jmri.22527	226,228	HZ3PBUHK
+C2	lungs	8	perfusion	mL/min/100mL	mean_SD	129	68	50_beats	supine_insp_hold	context	10.1002/jmri.22527	226,228	HZ3PBUHK
+I1	intercostal	15	flow_index	1e-9_cm2/s	median_IQR	4.51	4.06,5.21	rest_2min	before_occlusion	context	10.1113/EP093687	3–5 tab.1	3DNTLTGT
+I2	intercostal	15	flow_index_min	s	approx	10	–	cuff_release_to_min	after_occlusion	context	10.1113/EP093687	5 §3.1	3DNTLTGT
+S1	thigh_muscle	9	plateau_change	%	relative	27	–	baseline_to_60min	insulin	context	10.1152/ajpheart.01174.2010	H453–454 fig.3A–B	C4NFFN5B
+S2	thigh_fat	9	plateau_change	%	relative	30	–	baseline_to_60min	insulin	context	10.1152/ajpheart.01174.2010	H453–454 fig.3C–D	C4NFFN5B
+S3	thigh_fat	9	refill_rate	1/s	fit	0.032	–	bubble_destruction	baseline	context	10.1152/ajpheart.01174.2010	H452,H454 fig.3C	C4NFFN5B
+S4	thigh_muscle	9	refill_rate	1/s	fit	0.150	–	bubble_destruction	baseline	conflict	10.1152/ajpheart.01174.2010	H454 fig.3A	C4NFFN5B
+S5	thigh_muscle	9	refill_rate	1/s	fit	0.111	–	bubble_destruction	baseline	conflict	10.1152/ajpheart.01174.2010	H454 text	C4NFFN5B
+A1	forearm	10	optical_transit	ms	mean_SD	102.2	11.6	carotid_to_tHb_foot	baseline	context	10.1152/japplphysiol.00173.2022	593–605 fig.7	–
+A2	forearm	10	optical_transit	ms	mean_SD	187.6	42.0	carotid_to_tHb_phase	baseline	context	10.1152/japplphysiol.00173.2022	593–605 fig.8	–
+A3	forearm	10	change_transit	ms	mean_SD	14.2	7.3	carotid_to_tHb_foot	reperfusion_5_15s	context	10.1152/japplphysiol.00173.2022	593–605 fig.7	–
+A4	forearm	10	change_transit	ms	mean_SD	64.1	32.2	carotid_to_tHb_phase	reperfusion_5_15s	context	10.1152/japplphysiol.00173.2022	593–605 fig.8	–
+B1	tibia	5	velocity_min	mm/s	mean_SD	-9.9	2.3	axial_towards_heart_positive	ultrasound	context	10.1002/jbm4.10543	5–6 tab.2	CE6VCBSB
+B2	tibia	5	velocity_max	mm/s	mean_SD	7.9	1.6	axial_towards_heart_positive	ultrasound	context	10.1002/jbm4.10543	5–6 tab.2	CE6VCBSB
+L1	right_thumb	18	arrival_lag	beats	median_IQR	2.91	2.00,3.85	RR_crosscorr	breathing_0.1Hz	context	10.3389/fphys.2019.01190	2–3 tab.1	–
+L2	right_thumb	16	amplitude_lag	beats	median_IQR	6.53	5.28,7.39	RR_crosscorr	breathing_0.1Hz	context	10.3389/fphys.2019.01190	2–3 tab.1	–
+P1	sternum	31	inverse_transit_vs_PWV	1	correlation	0.88	–	aortic_open_to_PPG	validation	abstract	10.1109/TBME.2010.2071385	215–223 abstract	–
+G1	fingertips	25	gasp_response	–	qualitative	smaller_shorter_interval	–	successive_inspirations	five_deep_breaths	abstract	10.1046/j.1475-097X.2002.00419.x	206–209 abstract	–
+M1	LV_myocardium	13	fraction	%	mean_SD	10.55	2.12	diastole	end_exp_free	context	10.1016/j.jocmr.2026.102825	2–4,7 §3.4	–
+M2	LV_myocardium	13	fraction	%	mean_SD	7.73	2.76	systole	end_exp_free	context	10.1016/j.jocmr.2026.102825	2–4,7 §3.4	–
+T1	chest	–	front_order	–	qualitative	L3<L1<L2	–	impedance_rise	illustration	context	–	62–63 fig.3.7	UHVBNS3Z
+T2	chest	–	equivalent_resistivity	–	qualitative	unit_conflict	–	array_spacing	equivalent_layer	conflict	–	66–67 tab.8	UHVBNS3Z
