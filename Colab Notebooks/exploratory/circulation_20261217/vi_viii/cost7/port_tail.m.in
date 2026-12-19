@@ -1,0 +1,54 @@
+        assembly=toc(ts);
+        ts=tic;
+        [y,it]=iterate(R,Rt,D,B0);
+        cg=toc(ts);
+
+        % Проверка двух способов чтения при одном и том же y.
+        if mod(k+j,2)
+            [tf,tr,rt,qt]=full_port(H,U0,rhs,T0,id,D,L,perm,inside,y,n,P,B0);
+            [tl,lr,lt]=local_port(tail,T0,B0,R,Rt,y,D,r0,norm_rhs);
+        else
+            [tl,lr,lt]=local_port(tail,T0,B0,R,Rt,y,D,r0,norm_rhs);
+            [tf,tr,rt,qt]=full_port(H,U0,rhs,T0,id,D,L,perm,inside,y,n,P,B0);
+        end
+        ref=answer.rows(j);
+        assert(strcmp(ref.key,p.steps(j).key));
+        assert(abs(region.volume'*fractions(:,4)-ref.volume_ml)<1e-7);
+        if j==2, baseline=tl; end
+        step_err=0;
+        if j>2
+            step_err=max(abs((tl-baseline)-(ref.T-answer.rows(2).T)),[],'all');
+        end
+        err1=max(abs(tf-tl),[],'all');
+        err2=max(abs(tl-ref.T),[],'all');
+        assert(max([err1,err2,step_err,lr,tr])<1e-7);
+        fprintf('CHECK %d %d %d %d %d %d %.12g %.12g %.12g %.12g %.12g %.12g %.12g %.12g %.12g %.12g\n',...
+            k,j,np,size(B0,1),it,ref.qc.iterations,assembly,cg,rt,qt,lt,err1,err2,step_err,tr,lr);
+    end
+end
+fprintf('DONE\n');
+end
+
+function [T,res,elapsed]=local_port(tail,T0,B0,R,Rt,y,D,r0,nrhs)
+ts=tic;
+B=B0+Rt\y;
+T=T0+tail'*y;
+inner=R*y+D*B;
+res=sqrt(r0.outside+norm(r0.inside+inner,'fro')^2)/nrhs;
+assert(all(isfinite(T),'all') && all(diag(T)>0) && max(abs(T-T'),[],'all')<1e-7);
+assert(max(abs(T-T0+B0'*(D*B)),[],'all')<1e-7);
+elapsed=toc(ts);
+end
+
+function [T,res,restore_s,qc_s]=full_port(H,U0,rhs,T0,id,D,L,perm,inside,y,n,P,B0)
+ts=tic;
+du=zeros(numel(perm),size(P,2));
+du(inside,:)=y;
+U=U0; U(perm,:)=U(perm,:)+L'\du;
+T=P'*U(n+1:end,:);
+restore_s=toc(ts);
+ts=tic;
+test=qc(H,U,rhs,T,id,D); res=test.residual;
+assert(max(abs(T-T0+B0'*(D*U(id,:))),[],'all')<1e-7);
+qc_s=toc(ts);
+end
